@@ -1,0 +1,8 @@
+{
+  "title": "Fine-Tuning-Free Tool Calling with BİLGE-9B: Hybrid Selection, Quantization, and Decoding Sensitivity in Turkish — code, data and results",
+  "upload_type": "software",
+  "creators": [{"name": "ÇITAK, Ahmet Can"}],
+  "description": "Code, synthetic Turkish datasets, raw result records and figures for a study of hybrid tool selection, quantization (BF16, INT8, NF4) and decoding sensitivity in Turkish tool calling with a frozen BİLGE-9B base model. Start with 02_results_and_figures.ipynb.",
+  "license": "MIT",
+  "keywords": ["tool calling", "function calling", "Turkish", "large language models", "quantization", "BİLGE-9B"]
+}
