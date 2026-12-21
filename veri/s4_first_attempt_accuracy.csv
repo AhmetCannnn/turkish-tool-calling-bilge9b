@@ -1,0 +1,7 @@
+condition,n,tool_correct,first_json_valid,first_schema_valid,first_strict_correct,first_semantic_correct,first_semantic_pct,wilson_low,wilson_high,block_bootstrap_low,block_bootstrap_high,first_semantic_pct_given_tool_correct,final_semantic_correct,final_semantic_pct,gained_through_fallback,fallback_used
+nf4_hybrid_few_shot,220,173,200,173,157,158,71.8182,65.5383,77.3492,60.0000,82.7273,91.3295,171,77.7273,13,47
+nf4_A5_zero_shot,220,173,165,117,95,100,45.4545,39.0091,52.0560,33.1818,57.7273,57.8035,165,75.0000,65,103
+nf4_A6_no_json_stopping,220,173,42,38,38,38,17.2727,12.8506,22.8181,7.7273,28.1818,21.9653,167,75.9091,129,182
+nf4_A10_penalty_1.1,220,173,2,0,0,0,0.0000,0.0000,1.7162,0.0000,0.0000,0.0000,14,6.3636,14,220
+int8_hybrid_few_shot,220,178,196,176,158,158,71.8182,65.5383,77.3492,59.5455,83.1818,88.7640,170,77.2727,12,44
+bf16_hybrid_few_shot,220,175,191,172,157,158,71.8182,65.5383,77.3492,60.0000,82.7273,90.2857,172,78.1818,14,48

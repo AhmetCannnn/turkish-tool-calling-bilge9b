@@ -1,0 +1,231 @@
+{
+    "timestamp": "2026-12-12T12:03:53.472302+00:00",
+    "model": "BILGEM-AI/Bilge-9B-base",
+    "precision": "NF4",
+    "method": "confidence_threshold_analysis",
+    "split": "development",
+    "dataset_sha256": "de5c70f42566c54dff8f4df0b8bbc85ef456c063e87ea3ad6c436f60ecb9fb34",
+    "confidence_calibrated": false,
+    "thresholds": [
+        0.5,
+        0.6,
+        0.7,
+        0.75,
+        0.8,
+        0.85,
+        0.9,
+        0.95
+    ],
+    "total_questions_per_version": 110,
+    "candidate_operating_points": {
+        "V1": [
+            0.75,
+            0.9
+        ],
+        "V3": [
+            0.6,
+            0.7,
+            0.9
+        ]
+    },
+    "results": [
+        {
+            "version": "V1",
+            "threshold": 0.5,
+            "accepted_count": 100,
+            "flagged_count": 10,
+            "review_rate": 0.09090909090909091,
+            "detected_errors": 5,
+            "missed_errors": 10,
+            "error_recall": 0.3333333333333333,
+            "unnecessary_reviews": 5,
+            "accepted_accuracy": 0.9
+        },
+        {
+            "version": "V1",
+            "threshold": 0.6,
+            "accepted_count": 99,
+            "flagged_count": 11,
+            "review_rate": 0.1,
+            "detected_errors": 6,
+            "missed_errors": 9,
+            "error_recall": 0.4,
+            "unnecessary_reviews": 5,
+            "accepted_accuracy": 0.9090909090909091
+        },
+        {
+            "version": "V1",
+            "threshold": 0.7,
+            "accepted_count": 89,
+            "flagged_count": 21,
+            "review_rate": 0.19090909090909092,
+            "detected_errors": 9,
+            "missed_errors": 6,
+            "error_recall": 0.6,
+            "unnecessary_reviews": 12,
+            "accepted_accuracy": 0.9325842696629213
+        },
+        {
+            "version": "V1",
+            "threshold": 0.75,
+            "accepted_count": 85,
+            "flagged_count": 25,
+            "review_rate": 0.22727272727272727,
+            "detected_errors": 11,
+            "missed_errors": 4,
+            "error_recall": 0.7333333333333333,
+            "unnecessary_reviews": 14,
+            "accepted_accuracy": 0.9529411764705882
+        },
+        {
+            "version": "V1",
+            "threshold": 0.8,
+            "accepted_count": 81,
+            "flagged_count": 29,
+            "review_rate": 0.2636363636363636,
+            "detected_errors": 11,
+            "missed_errors": 4,
+            "error_recall": 0.7333333333333333,
+            "unnecessary_reviews": 18,
+            "accepted_accuracy": 0.9506172839506173
+        },
+        {
+            "version": "V1",
+            "threshold": 0.85,
+            "accepted_count": 72,
+            "flagged_count": 38,
+            "review_rate": 0.34545454545454546,
+            "detected_errors": 12,
+            "missed_errors": 3,
+            "error_recall": 0.8,
+            "unnecessary_reviews": 26,
+            "accepted_accuracy": 0.9583333333333334
+        },
+        {
+            "version": "V1",
+            "threshold": 0.9,
+            "accepted_count": 64,
+            "flagged_count": 46,
+            "review_rate": 0.41818181818181815,
+            "detected_errors": 14,
+            "missed_errors": 1,
+            "error_recall": 0.9333333333333333,
+            "unnecessary_reviews": 32,
+            "accepted_accuracy": 0.984375
+        },
+        {
+            "version": "V1",
+            "threshold": 0.95,
+            "accepted_count": 34,
+            "flagged_count": 76,
+            "review_rate": 0.6909090909090909,
+            "detected_errors": 15,
+            "missed_errors": 0,
+            "error_recall": 1.0,
+            "unnecessary_reviews": 61,
+            "accepted_accuracy": 1.0
+        },
+        {
+            "version": "V3",
+            "threshold": 0.5,
+            "accepted_count": 93,
+            "flagged_count": 17,
+            "review_rate": 0.15454545454545454,
+            "detected_errors": 9,
+            "missed_errors": 6,
+            "error_recall": 0.6,
+            "unnecessary_reviews": 8,
+            "accepted_accuracy": 0.9354838709677419
+        },
+        {
+            "version": "V3",
+            "threshold": 0.6,
+            "accepted_count": 89,
+            "flagged_count": 21,
+            "review_rate": 0.19090909090909092,
+            "detected_errors": 10,
+            "missed_errors": 5,
+            "error_recall": 0.6666666666666666,
+            "unnecessary_reviews": 11,
+            "accepted_accuracy": 0.9438202247191011
+        },
+        {
+            "version": "V3",
+            "threshold": 0.7,
+            "accepted_count": 75,
+            "flagged_count": 35,
+            "review_rate": 0.3181818181818182,
+            "detected_errors": 13,
+            "missed_errors": 2,
+            "error_recall": 0.8666666666666667,
+            "unnecessary_reviews": 22,
+            "accepted_accuracy": 0.9733333333333334
+        },
+        {
+            "version": "V3",
+            "threshold": 0.75,
+            "accepted_count": 70,
+            "flagged_count": 40,
+            "review_rate": 0.36363636363636365,
+            "detected_errors": 13,
+            "missed_errors": 2,
+            "error_recall": 0.8666666666666667,
+            "unnecessary_reviews": 27,
+            "accepted_accuracy": 0.9714285714285714
+        },
+        {
+            "version": "V3",
+            "threshold": 0.8,
+            "accepted_count": 64,
+            "flagged_count": 46,
+            "review_rate": 0.41818181818181815,
+            "detected_errors": 13,
+            "missed_errors": 2,
+            "error_recall": 0.8666666666666667,
+            "unnecessary_reviews": 33,
+            "accepted_accuracy": 0.96875
+        },
+        {
+            "version": "V3",
+            "threshold": 0.85,
+            "accepted_count": 58,
+            "flagged_count": 52,
+            "review_rate": 0.4727272727272727,
+            "detected_errors": 14,
+            "missed_errors": 1,
+            "error_recall": 0.9333333333333333,
+            "unnecessary_reviews": 38,
+            "accepted_accuracy": 0.9827586206896551
+        },
+        {
+            "version": "V3",
+            "threshold": 0.9,
+            "accepted_count": 44,
+            "flagged_count": 66,
+            "review_rate": 0.6,
+            "detected_errors": 15,
+            "missed_errors": 0,
+            "error_recall": 1.0,
+            "unnecessary_reviews": 51,
+            "accepted_accuracy": 1.0
+        },
+        {
+            "version": "V3",
+            "threshold": 0.95,
+            "accepted_count": 25,
+            "flagged_count": 85,
+            "review_rate": 0.7727272727272727,
+            "detected_errors": 15,
+            "missed_errors": 0,
+            "error_recall": 1.0,
+            "unnecessary_reviews": 70,
+            "accepted_accuracy": 1.0
+        }
+    ],
+    "limitations": [
+        "Thresholds evaluated on development set",
+        "Error detection does not imply error correction",
+        "Final threshold depends on fallback performance",
+        "Confidence scores are not calibrated"
+    ]
+}

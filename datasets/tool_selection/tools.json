@@ -1,0 +1,13 @@
+{
+    "get_weather": "Belirli bir konumun hava durumunu veya hava tahminini getirir.",
+    "calculate": "Matematiksel işlemleri ve sayısal hesaplamaları gerçekleştirir.",
+    "search_web": "İnternette bilgi ve güncel kaynak araştırması yapar.",
+    "translate": "Bir metni başka bir dile çevirir.",
+    "summarize": "Verilen metni özetler.",
+    "get_current_time": "Belirli bir konumun güncel saat ve tarih bilgisini getirir.",
+    "convert_currency": "Para birimleri arasında dönüşüm yapar.",
+    "convert_unit": "Ölçü birimleri arasında dönüşüm yapar.",
+    "extract_information": "Verilen metinden istenen bilgileri çıkarır.",
+    "send_email": "Belirtilen alıcıya e-posta gönderir.",
+    "no_tool": "İstek herhangi bir araç kullanılmadan yanıtlanabilir."
+}

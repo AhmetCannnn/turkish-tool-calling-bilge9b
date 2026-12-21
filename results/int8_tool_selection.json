@@ -1,0 +1,122 @@
+{
+    "model": "BILGEM-AI/Bilge-9B-base",
+    "precision": "INT8",
+    "quantization": "bitsandbytes LLM.int8()",
+    "llm_int8_threshold": 6.0,
+    "gpu": "NVIDIA L4",
+    "method": "multiple_choice",
+    "total_questions": 6,
+    "correct_answers": 4,
+    "accuracy": 0.6666666666666666,
+    "response_agreement_with_bf16": 0.8333333333333334,
+    "results": [
+        {
+            "question": "Konya'nın hava durumunu öğren.",
+            "options": [
+                "calculate",
+                "get_weather",
+                "search_web"
+            ],
+            "expected": "B",
+            "response": "B",
+            "correct": true,
+            "metrics": {
+                "generated_text": " B",
+                "generated_tokens": 2,
+                "elapsed_seconds": 0.4628946249999899,
+                "tokens_per_second": 4.320637769341227,
+                "peak_vram_gib": 9.665691375732422
+            }
+        },
+        {
+            "question": "245 ile 18'i çarp.",
+            "options": [
+                "calculate",
+                "search_web",
+                "get_weather"
+            ],
+            "expected": "A",
+            "response": "A",
+            "correct": true,
+            "metrics": {
+                "generated_text": " A",
+                "generated_tokens": 2,
+                "elapsed_seconds": 0.453384159000052,
+                "tokens_per_second": 4.411270134384582,
+                "peak_vram_gib": 9.684024810791016
+            }
+        },
+        {
+            "question": "Türkiye'nin güncel nüfusunu araştır.",
+            "options": [
+                "get_weather",
+                "calculate",
+                "search_web"
+            ],
+            "expected": "C",
+            "response": "A",
+            "correct": false,
+            "metrics": {
+                "generated_text": " A",
+                "generated_tokens": 2,
+                "elapsed_seconds": 0.43520463899994866,
+                "tokens_per_second": 4.59553924929609,
+                "peak_vram_gib": 9.664685726165771
+            }
+        },
+        {
+            "question": "İstanbul'da yarın yağmur yağacak mı?",
+            "options": [
+                "get_weather",
+                "search_web",
+                "calculate"
+            ],
+            "expected": "A",
+            "response": "A",
+            "correct": true,
+            "metrics": {
+                "generated_text": " A",
+                "generated_tokens": 2,
+                "elapsed_seconds": 0.44390141600024435,
+                "tokens_per_second": 4.5055048889479075,
+                "peak_vram_gib": 9.678597927093506
+            }
+        },
+        {
+            "question": "144 sayısının karekökünü hesapla.",
+            "options": [
+                "search_web",
+                "calculate",
+                "get_weather"
+            ],
+            "expected": "B",
+            "response": "A",
+            "correct": false,
+            "metrics": {
+                "generated_text": " A",
+                "generated_tokens": 2,
+                "elapsed_seconds": 0.4419191890001457,
+                "tokens_per_second": 4.5257143156083695,
+                "peak_vram_gib": 9.677256107330322
+            }
+        },
+        {
+            "question": "En son yayımlanan yapay zekâ araştırmalarını bul.",
+            "options": [
+                "calculate",
+                "get_weather",
+                "search_web"
+            ],
+            "expected": "C",
+            "response": "C",
+            "correct": true,
+            "metrics": {
+                "generated_text": " C",
+                "generated_tokens": 2,
+                "elapsed_seconds": 0.4382934820000628,
+                "tokens_per_second": 4.563152504284135,
+                "peak_vram_gib": 9.667938232421875
+            }
+        }
+    ]
+}

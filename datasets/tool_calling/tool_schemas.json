@@ -1,0 +1,343 @@
+{
+    "get_weather": {
+        "type": "object",
+        "properties": {
+            "tool": {
+                "type": "string",
+                "enum": [
+                    "get_weather"
+                ]
+            },
+            "arguments": {
+                "type": "object",
+                "properties": {
+                    "city": {
+                        "type": "string"
+                    },
+                    "date": {
+                        "type": "string"
+                    }
+                },
+                "required": [
+                    "city",
+                    "date"
+                ],
+                "additionalProperties": false
+            }
+        },
+        "required": [
+            "tool",
+            "arguments"
+        ],
+        "additionalProperties": false
+    },
+    "calculate": {
+        "type": "object",
+        "properties": {
+            "tool": {
+                "type": "string",
+                "enum": [
+                    "calculate"
+                ]
+            },
+            "arguments": {
+                "type": "object",
+                "properties": {
+                    "expression": {
+                        "type": "string"
+                    }
+                },
+                "required": [
+                    "expression"
+                ],
+                "additionalProperties": false
+            }
+        },
+        "required": [
+            "tool",
+            "arguments"
+        ],
+        "additionalProperties": false
+    },
+    "search_web": {
+        "type": "object",
+        "properties": {
+            "tool": {
+                "type": "string",
+                "enum": [
+                    "search_web"
+                ]
+            },
+            "arguments": {
+                "type": "object",
+                "properties": {
+                    "query": {
+                        "type": "string"
+                    }
+                },
+                "required": [
+                    "query"
+                ],
+                "additionalProperties": false
+            }
+        },
+        "required": [
+            "tool",
+            "arguments"
+        ],
+        "additionalProperties": false
+    },
+    "translate": {
+        "type": "object",
+        "properties": {
+            "tool": {
+                "type": "string",
+                "enum": [
+                    "translate"
+                ]
+            },
+            "arguments": {
+                "type": "object",
+                "properties": {
+                    "text": {
+                        "type": "string"
+                    },
+                    "target_language": {
+                        "type": "string"
+                    }
+                },
+                "required": [
+                    "text",
+                    "target_language"
+                ],
+                "additionalProperties": false
+            }
+        },
+        "required": [
+            "tool",
+            "arguments"
+        ],
+        "additionalProperties": false
+    },
+    "summarize": {
+        "type": "object",
+        "properties": {
+            "tool": {
+                "type": "string",
+                "enum": [
+                    "summarize"
+                ]
+            },
+            "arguments": {
+                "type": "object",
+                "properties": {
+                    "text": {
+                        "type": "string"
+                    }
+                },
+                "required": [
+                    "text"
+                ],
+                "additionalProperties": false
+            }
+        },
+        "required": [
+            "tool",
+            "arguments"
+        ],
+        "additionalProperties": false
+    },
+    "get_current_time": {
+        "type": "object",
+        "properties": {
+            "tool": {
+                "type": "string",
+                "enum": [
+                    "get_current_time"
+                ]
+            },
+            "arguments": {
+                "type": "object",
+                "properties": {
+                    "location": {
+                        "type": "string"
+                    }
+                },
+                "required": [
+                    "location"
+                ],
+                "additionalProperties": false
+            }
+        },
+        "required": [
+            "tool",
+            "arguments"
+        ],
+        "additionalProperties": false
+    },
+    "convert_currency": {
+        "type": "object",
+        "properties": {
+            "tool": {
+                "type": "string",
+                "enum": [
+                    "convert_currency"
+                ]
+            },
+            "arguments": {
+                "type": "object",
+                "properties": {
+                    "amount": {
+                        "type": "number"
+                    },
+                    "from_currency": {
+                        "type": "string"
+                    },
+                    "to_currency": {
+                        "type": "string"
+                    }
+                },
+                "required": [
+                    "amount",
+                    "from_currency",
+                    "to_currency"
+                ],
+                "additionalProperties": false
+            }
+        },
+        "required": [
+            "tool",
+            "arguments"
+        ],
+        "additionalProperties": false
+    },
+    "convert_unit": {
+        "type": "object",
+        "properties": {
+            "tool": {
+                "type": "string",
+                "enum": [
+                    "convert_unit"
+                ]
+            },
+            "arguments": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "type": "number"
+                    },
+                    "from_unit": {
+                        "type": "string"
+                    },
+                    "to_unit": {
+                        "type": "string"
+                    }
+                },
+                "required": [
+                    "value",
+                    "from_unit",
+                    "to_unit"
+                ],
+                "additionalProperties": false
+            }
+        },
+        "required": [
+            "tool",
+            "arguments"
+        ],
+        "additionalProperties": false
+    },
+    "extract_information": {
+        "type": "object",
+        "properties": {
+            "tool": {
+                "type": "string",
+                "enum": [
+                    "extract_information"
+                ]
+            },
+            "arguments": {
+                "type": "object",
+                "properties": {
+                    "text": {
+                        "type": "string"
+                    },
+                    "fields": {
+                        "type": "array",
+                        "items": {
+                            "type": "string"
+                        }
+                    }
+                },
+                "required": [
+                    "text",
+                    "fields"
+                ],
+                "additionalProperties": false
+            }
+        },
+        "required": [
+            "tool",
+            "arguments"
+        ],
+        "additionalProperties": false
+    },
+    "send_email": {
+        "type": "object",
+        "properties": {
+            "tool": {
+                "type": "string",
+                "enum": [
+                    "send_email"
+                ]
+            },
+            "arguments": {
+                "type": "object",
+                "properties": {
+                    "recipient": {
+                        "type": "string"
+                    },
+                    "subject": {
+                        "type": "string"
+                    },
+                    "body": {
+                        "type": "string"
+                    }
+                },
+                "required": [
+                    "recipient",
+                    "subject",
+                    "body"
+                ],
+                "additionalProperties": false
+            }
+        },
+        "required": [
+            "tool",
+            "arguments"
+        ],
+        "additionalProperties": false
+    },
+    "no_tool": {
+        "type": "object",
+        "properties": {
+            "tool": {
+                "type": "string",
+                "enum": [
+                    "no_tool"
+                ]
+            },
+            "arguments": {
+                "type": "object",
+                "properties": {},
+                "required": [],
+                "additionalProperties": false
+            }
+        },
+        "required": [
+            "tool",
+            "arguments"
+        ],
+        "additionalProperties": false
+    }
+}

@@ -1,0 +1,17 @@
+{
+  "created_at": "2026-12-13T12:32:14.598666+00:00",
+  "precision": "NF4",
+  "dataset_sha256": "de5c70f42566c54dff8f4df0b8bbc85ef456c063e87ea3ad6c436f60ecb9fb34",
+  "architecture_sha256": "a4aa8c1f32f03b6ee0b1766c1c750d27f344222cff74c3d8f24a453b8c54a3b2",
+  "total_samples": 330,
+  "both_correct": 219,
+  "baseline_only_correct": 15,
+  "hybrid_only_correct": 71,
+  "both_wrong": 25,
+  "net_improvement": 56,
+  "statistical_test": "Exact McNemar",
+  "alternative": "two-sided",
+  "p_value": 7.076057190944836e-10,
+  "significance_level": 0.05,
+  "statistically_significant": true
+}

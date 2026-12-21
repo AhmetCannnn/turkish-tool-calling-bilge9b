@@ -1,0 +1,458 @@
+{
+  "created_at": "2026-12-14T21:13:17.841675+00:00",
+  "status": "statistical_analysis_completed",
+  "precision": "NF4",
+  "source_completion_manifest_sha256": "b0c9b827ede0313c2b0a043d01dba37225954b9b3adcd48af4b9bbbf4fd981a4",
+  "source_report_sha256": {
+    "nf4_a0_selection.json": "79c2473e5da9ee4c92ec5716933940ea6415dba73a9c6ebbad0d72eb6da22a33",
+    "nf4_a0_end_to_end.json": "b3e44c4b8ac65ac92fddeb690dcdc3f4477fc8afb542b934e526ba57afc9838f",
+    "nf4_a1_selection.json": "dabd33e18af25fcbb0e19b4d8a1beae654494172d6520b8459800e2f9f598510",
+    "nf4_a2_selection.json": "f6b4a1b34df661f253cc19d881567e65cd11fe46dc46bff574b293cc740c9ed0",
+    "nf4_a3_ablation.json": "2c98e63705c9c3f9295914767170b40af16ab62b534423223b1591ca9dbb54ca",
+    "nf4_a4_selection.json": "ff22fa040287651deb7e4d0359def9600e905dda3c66ee862294d36a6301d089",
+    "nf4_a5_end_to_end.json": "8bf817bee9f542fbc47c857dac2ec50148bfb2690d345c626b57fa74b404d1b8",
+    "nf4_a6_end_to_end.json": "df8d76132bc3ea9f0a92adf2be5ee63078d949fe4446d3d66b8429f00e392dbf",
+    "nf4_a7_ablation.json": "b0b084c2af3a0579f4c8bced723a8e08b538dbcfc46e5ba5fd5b074e96b46964",
+    "nf4_a8_ablation.json": "a034688e26297e78943d7d09497b8d17e27ae86b43726c7c5ab0557caebf0dad",
+    "nf4_a9_ablation.json": "b5a270e7f3cdc6fdf9fd822d182ff7dd26684f57a84c92d09a56dc317e3e3852",
+    "nf4_a10_end_to_end.json": "3af43aba68aaa3aef8b39b0f7e1b75398435222f2db39234d52596386a26be8d"
+  },
+  "main_analysis_sha256": "fd5ef63e056cbd14a4a701b9bbc1111751700a3d011465ee8cb27a79aae4b7c0",
+  "protocol_sha256": "4eea5cb0882e95963a124aac408258857fd14084b4d66a4bba35802293967381",
+  "statistical_method": {
+    "primary_test": "Exact two-sided McNemar test",
+    "multiple_comparison_correction": "Holm",
+    "alpha": 0.05,
+    "families": {
+      "selection": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A9"
+      ],
+      "end_to_end": [
+        "A5",
+        "A6",
+        "A7",
+        "A8",
+        "A10"
+      ]
+    },
+    "total_comparisons": 10,
+    "confidence_intervals": "Marginal 95% Wilson score intervals",
+    "selection_primary_metric": "Tool selection accuracy",
+    "end_to_end_primary_metric": "Semantic tool-call accuracy",
+    "reference": "Original NF4 hybrid test predictions",
+    "paired_by": "Sample ID",
+    "analysis_scope": "Exploratory ablation"
+  },
+  "statistical_results": {
+    "selection": {
+      "A1": {
+        "variant": "A1",
+        "name": "Without candidate filtering",
+        "task": "selection",
+        "execution": "gpu",
+        "total_samples": 330,
+        "reference_correct_count": 290,
+        "ablation_correct_count": 268,
+        "reference_accuracy": 0.8787878787878788,
+        "ablation_accuracy": 0.8121212121212121,
+        "reference_wilson_95_ci": [
+          0.8391488801119483,
+          0.9097095776815599
+        ],
+        "ablation_wilson_95_ci": [
+          0.7664747672037773,
+          0.8505846020180734
+        ],
+        "component_contribution_pp": 6.666666666666665,
+        "both_correct": 244,
+        "reference_only_correct": 46,
+        "ablation_only_correct": 24,
+        "both_wrong": 16,
+        "discordant_pairs": 70,
+        "mcnemar_exact_p_value": 0.011526409654363478,
+        "holm_adjusted_p_value": 0.04610563861745391,
+        "significant_at_0_05": true,
+        "interpretation": "significant_positive_contribution"
+      },
+      "A2": {
+        "variant": "A2",
+        "name": "Without logit selection",
+        "task": "selection",
+        "execution": "gpu",
+        "total_samples": 330,
+        "reference_correct_count": 290,
+        "ablation_correct_count": 282,
+        "reference_accuracy": 0.8787878787878788,
+        "ablation_accuracy": 0.8545454545454545,
+        "reference_wilson_95_ci": [
+          0.8391488801119483,
+          0.9097095776815599
+        ],
+        "ablation_wilson_95_ci": [
+          0.8124274213802974,
+          0.8885040951144262
+        ],
+        "component_contribution_pp": 2.4242424242424288,
+        "both_correct": 277,
+        "reference_only_correct": 13,
+        "ablation_only_correct": 5,
+        "both_wrong": 35,
+        "discordant_pairs": 18,
+        "mcnemar_exact_p_value": 0.09625244140625,
+        "holm_adjusted_p_value": 0.1925048828125,
+        "significant_at_0_05": false,
+        "interpretation": "no_statistically_significant_difference"
+      },
+      "A3": {
+        "variant": "A3",
+        "name": "Model-only scoring",
+        "task": "selection",
+        "execution": "offline_replay",
+        "total_samples": 330,
+        "reference_correct_count": 290,
+        "ablation_correct_count": 281,
+        "reference_accuracy": 0.8787878787878788,
+        "ablation_accuracy": 0.8515151515151516,
+        "reference_wilson_95_ci": [
+          0.8391488801119483,
+          0.9097095776815599
+        ],
+        "ablation_wilson_95_ci": [
+          0.8091134274632542,
+          0.8858272213691215
+        ],
+        "component_contribution_pp": 2.7272727272727226,
+        "both_correct": 277,
+        "reference_only_correct": 13,
+        "ablation_only_correct": 4,
+        "both_wrong": 36,
+        "discordant_pairs": 17,
+        "mcnemar_exact_p_value": 0.049041748046875,
+        "holm_adjusted_p_value": 0.147125244140625,
+        "significant_at_0_05": false,
+        "interpretation": "no_statistically_significant_difference"
+      },
+      "A4": {
+        "variant": "A4",
+        "name": "Without mandatory no_tool",
+        "task": "selection",
+        "execution": "gpu",
+        "total_samples": 330,
+        "reference_correct_count": 290,
+        "ablation_correct_count": 291,
+        "reference_accuracy": 0.8787878787878788,
+        "ablation_accuracy": 0.8818181818181818,
+        "reference_wilson_95_ci": [
+          0.8391488801119483,
+          0.9097095776815599
+        ],
+        "ablation_wilson_95_ci": [
+          0.8425178372160806,
+          0.9123314882397757
+        ],
+        "component_contribution_pp": -0.303030303030305,
+        "both_correct": 286,
+        "reference_only_correct": 4,
+        "ablation_only_correct": 5,
+        "both_wrong": 35,
+        "discordant_pairs": 9,
+        "mcnemar_exact_p_value": 1.0,
+        "holm_adjusted_p_value": 1.0,
+        "significant_at_0_05": false,
+        "interpretation": "no_statistically_significant_difference"
+      },
+      "A9": {
+        "variant": "A9",
+        "name": "Retrieval-only scoring",
+        "task": "selection",
+        "execution": "offline_replay",
+        "total_samples": 330,
+        "reference_correct_count": 290,
+        "ablation_correct_count": 265,
+        "reference_accuracy": 0.8787878787878788,
+        "ablation_accuracy": 0.803030303030303,
+        "reference_wilson_95_ci": [
+          0.8391488801119483,
+          0.9097095776815599
+        ],
+        "ablation_wilson_95_ci": [
+          0.756738884045777,
+          0.8423478821890295
+        ],
+        "component_contribution_pp": 7.57575757575758,
+        "both_correct": 253,
+        "reference_only_correct": 37,
+        "ablation_only_correct": 12,
+        "both_wrong": 28,
+        "discordant_pairs": 49,
+        "mcnemar_exact_p_value": 0.0004697573180081349,
+        "holm_adjusted_p_value": 0.0023487865900406746,
+        "significant_at_0_05": true,
+        "interpretation": "significant_positive_contribution"
+      }
+    },
+    "end_to_end": {
+      "A5": {
+        "variant": "A5",
+        "name": "Without few-shot",
+        "task": "end_to_end",
+        "execution": "gpu",
+        "total_samples": 220,
+        "reference_correct_count": 171,
+        "ablation_correct_count": 165,
+        "reference_accuracy": 0.7772727272727272,
+        "ablation_accuracy": 0.75,
+        "reference_wilson_95_ci": [
+          0.7178001276159891,
+          0.8272284861303447
+        ],
+        "ablation_wilson_95_ci": [
+          0.6888220859459957,
+          0.8025971559564364
+        ],
+        "component_contribution_pp": 2.7272727272727226,
+        "both_correct": 163,
+        "reference_only_correct": 8,
+        "ablation_only_correct": 2,
+        "both_wrong": 47,
+        "discordant_pairs": 10,
+        "mcnemar_exact_p_value": 0.109375,
+        "holm_adjusted_p_value": 0.328125,
+        "significant_at_0_05": false,
+        "interpretation": "no_statistically_significant_difference"
+      },
+      "A6": {
+        "variant": "A6",
+        "name": "Without JSON stopping",
+        "task": "end_to_end",
+        "execution": "gpu",
+        "total_samples": 220,
+        "reference_correct_count": 171,
+        "ablation_correct_count": 167,
+        "reference_accuracy": 0.7772727272727272,
+        "ablation_accuracy": 0.759090909090909,
+        "reference_wilson_95_ci": [
+          0.7178001276159891,
+          0.8272284861303447
+        ],
+        "ablation_wilson_95_ci": [
+          0.6984472788096325,
+          0.8108417537074335
+        ],
+        "component_contribution_pp": 1.8181818181818188,
+        "both_correct": 167,
+        "reference_only_correct": 4,
+        "ablation_only_correct": 0,
+        "both_wrong": 49,
+        "discordant_pairs": 4,
+        "mcnemar_exact_p_value": 0.125,
+        "holm_adjusted_p_value": 0.328125,
+        "significant_at_0_05": false,
+        "interpretation": "no_statistically_significant_difference"
+      },
+      "A7": {
+        "variant": "A7",
+        "name": "Without constrained fallback",
+        "task": "end_to_end",
+        "execution": "offline_replay",
+        "total_samples": 220,
+        "reference_correct_count": 171,
+        "ablation_correct_count": 158,
+        "reference_accuracy": 0.7772727272727272,
+        "ablation_accuracy": 0.7181818181818181,
+        "reference_wilson_95_ci": [
+          0.7178001276159891,
+          0.8272284861303447
+        ],
+        "ablation_wilson_95_ci": [
+          0.6553828164443684,
+          0.7734921583068451
+        ],
+        "component_contribution_pp": 5.909090909090908,
+        "both_correct": 158,
+        "reference_only_correct": 13,
+        "ablation_only_correct": 0,
+        "both_wrong": 49,
+        "discordant_pairs": 13,
+        "mcnemar_exact_p_value": 0.000244140625,
+        "holm_adjusted_p_value": 0.0009765625,
+        "significant_at_0_05": true,
+        "interpretation": "significant_positive_contribution"
+      },
+      "A8": {
+        "variant": "A8",
+        "name": "Without source correction",
+        "task": "end_to_end",
+        "execution": "offline_replay",
+        "total_samples": 220,
+        "reference_correct_count": 171,
+        "ablation_correct_count": 171,
+        "reference_accuracy": 0.7772727272727272,
+        "ablation_accuracy": 0.7772727272727272,
+        "reference_wilson_95_ci": [
+          0.7178001276159891,
+          0.8272284861303447
+        ],
+        "ablation_wilson_95_ci": [
+          0.7178001276159891,
+          0.8272284861303447
+        ],
+        "component_contribution_pp": 0.0,
+        "both_correct": 171,
+        "reference_only_correct": 0,
+        "ablation_only_correct": 0,
+        "both_wrong": 49,
+        "discordant_pairs": 0,
+        "mcnemar_exact_p_value": 1.0,
+        "holm_adjusted_p_value": 1.0,
+        "significant_at_0_05": false,
+        "interpretation": "no_statistically_significant_difference"
+      },
+      "A10": {
+        "variant": "A10",
+        "name": "Repetition penalty 1.1",
+        "task": "end_to_end",
+        "execution": "gpu",
+        "total_samples": 220,
+        "reference_correct_count": 171,
+        "ablation_correct_count": 14,
+        "reference_accuracy": 0.7772727272727272,
+        "ablation_accuracy": 0.06363636363636363,
+        "reference_wilson_95_ci": [
+          0.7178001276159891,
+          0.8272284861303447
+        ],
+        "ablation_wilson_95_ci": [
+          0.03828176888106785,
+          0.10396828161650504
+        ],
+        "component_contribution_pp": 71.36363636363636,
+        "both_correct": 14,
+        "reference_only_correct": 157,
+        "ablation_only_correct": 0,
+        "both_wrong": 49,
+        "discordant_pairs": 157,
+        "mcnemar_exact_p_value": 1.0947644252537633e-47,
+        "holm_adjusted_p_value": 5.473822126268817e-47,
+        "significant_at_0_05": true,
+        "interpretation": "significant_positive_contribution"
+      }
+    }
+  },
+  "significance_summary": {
+    "selection": {
+      "total_comparisons": 5,
+      "significant_count": 2,
+      "significant_variants": [
+        "A1",
+        "A9"
+      ],
+      "not_significant_variants": [
+        "A2",
+        "A3",
+        "A4"
+      ]
+    },
+    "end_to_end": {
+      "total_comparisons": 5,
+      "significant_count": 2,
+      "significant_variants": [
+        "A7",
+        "A10"
+      ],
+      "not_significant_variants": [
+        "A5",
+        "A6",
+        "A8"
+      ]
+    }
+  },
+  "runtime_comparisons": {
+    "A1": {
+      "task": "selection",
+      "reference_mean_latency_seconds": 0.09718222664242658,
+      "ablation_mean_latency_seconds": 0.1586287210575785,
+      "reference_latency_reduction_percent": 38.73604603598127,
+      "reference_speedup_factor": 1.632281195215241,
+      "reference_peak_vram_gib": 6.39094877243042,
+      "ablation_peak_vram_gib": 6.4765167236328125,
+      "reference_session_count": 1,
+      "ablation_session_count": 1
+    },
+    "A2": {
+      "task": "selection",
+      "reference_mean_latency_seconds": 0.09718222664242658,
+      "ablation_mean_latency_seconds": 0.41477910204545576,
+      "reference_latency_reduction_percent": 76.57012463666109,
+      "reference_speedup_factor": 4.26805514110722,
+      "reference_peak_vram_gib": 6.39094877243042,
+      "ablation_peak_vram_gib": 6.403902053833008,
+      "reference_session_count": 1,
+      "ablation_session_count": 1
+    },
+    "A4": {
+      "task": "selection",
+      "reference_mean_latency_seconds": 0.09718222664242658,
+      "ablation_mean_latency_seconds": 0.09807781890000102,
+      "reference_latency_reduction_percent": 0.9131445495209981,
+      "reference_speedup_factor": 1.0092155972189203,
+      "reference_peak_vram_gib": 6.39094877243042,
+      "ablation_peak_vram_gib": 6.3902974128723145,
+      "reference_session_count": 1,
+      "ablation_session_count": 1
+    },
+    "A5": {
+      "task": "end_to_end",
+      "reference_mean_latency_seconds": 4.208681192718183,
+      "ablation_mean_latency_seconds": 7.1591247619363765,
+      "reference_latency_reduction_percent": 41.212350215002644,
+      "reference_speedup_factor": 1.7010375540734757,
+      "reference_peak_vram_gib": 6.60908317565918,
+      "ablation_peak_vram_gib": 6.561789512634277,
+      "reference_session_count": 1,
+      "ablation_session_count": 2
+    },
+    "A6": {
+      "task": "end_to_end",
+      "reference_mean_latency_seconds": 4.208681192718183,
+      "ablation_mean_latency_seconds": 17.110304068145453,
+      "reference_latency_reduction_percent": 75.40265108114849,
+      "reference_speedup_factor": 4.065478776997774,
+      "reference_peak_vram_gib": 6.60908317565918,
+      "ablation_peak_vram_gib": 6.60908317565918,
+      "reference_session_count": 1,
+      "ablation_session_count": 1
+    },
+    "A10": {
+      "task": "end_to_end",
+      "reference_mean_latency_seconds": 4.208681192718183,
+      "ablation_mean_latency_seconds": 10.727531391704558,
+      "reference_latency_reduction_percent": 60.76747725974781,
+      "reference_speedup_factor": 2.5489056786399553,
+      "reference_peak_vram_gib": 6.60908317565918,
+      "ablation_peak_vram_gib": 6.609089374542236,
+      "reference_session_count": 1,
+      "ablation_session_count": 2
+    }
+  },
+  "limitations": [
+    "Ablation protocol was defined after the main test results were observed.",
+    "Synthetic template-based datasets may contain dependent observations.",
+    "McNemar inference assumes independent paired observations across samples.",
+    "Wilson intervals are marginal, not paired-difference intervals.",
+    "Non-significant results do not establish equivalence.",
+    "Offline replay variants have no new runtime measurements.",
+    "A5 and A10 were completed across multiple GPU sessions.",
+    "GPU type and software versions were preserved across resumed sessions.",
+    "Runtime comparisons are descriptive and may be affected by session differences.",
+    "Peak VRAM denotes PyTorch allocated GPU memory.",
+    "No external tools were actually executed.",
+    "A10 requires qualitative inspection of stored predictions before causal interpretation."
+  ],
+  "new_model_inference": false,
+  "original_reports_modified": false
+}

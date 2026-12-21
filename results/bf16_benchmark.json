@@ -1,0 +1,52 @@
+{
+    "model": "BILGEM-AI/Bilge-9B-base",
+    "precision": "BF16",
+    "quantization": null,
+    "gpu": "NVIDIA L4",
+    "torch_version": "2.14.1+cu130",
+    "transformers_version": "5.24.1",
+    "prompt": "Yapay zekânın eğitim alanındaki en önemli avantajları",
+    "max_new_tokens": 100,
+    "warmup_runs": 1,
+    "test_runs": 5,
+    "mean_tokens_per_second": 13.751085470405785,
+    "std_tokens_per_second": 0.019331047642029482,
+    "peak_vram_gib": 16.847912311553955,
+    "results": [
+        {
+            "generated_text": " nelerdir?\nHarika bir soru! Yapay zekâ, eğitimi her seviyede ve boyutta dönüştürme potansiyeline sahip. İşte yapay zekanın eğitimdeki **en öneml avantajlarına** detaylı bakış:\n\n### 1- Kişiselleştirilmiş Öğrenme Deneyimi\nBu belki de YZ'nin eğitime getirdiği *devrim niteliğindeki* avantajdır.\n    -   Her öğrencinin öğrenme hızı farklıdır (hızlı öğrenen veya daha fazla zamana ihtiyaç duyan). Geleneksel sınıflarda bu hıza ayak uydurmak zordur.\n\nYZ ile:\n     • Öğrenci seviyesine uygun içerikler sunar: Anlamakta zorlanan öğrenciye ek alıştırmalar",
+            "generated_tokens": 100,
+            "elapsed_seconds": 7.258782784999994,
+            "tokens_per_second": 13.77641444329293,
+            "peak_vram_gib": 16.847912311553955
+        },
+        {
+            "generated_text": " nelerdir?\nHarika bir soru! Yapay zekâ, eğitimi her seviyede ve boyutta dönüştürme potansiyeline sahip. İşte yapay zekanın eğitimdeki **en öneml avantajlarına** detaylı bakış:\n\n### 1- Kişiselleştirilmiş Öğrenme Deneyimi\nBu belki de YZ'nin eğitime getirdiği *devrim niteliğindeki* avantajdır.\n    -   Her öğrencinin öğrenme hızı farklıdır (hızlı öğrenen veya daha fazla zamana ihtiyaç duyan). Geleneksel sınıflarda bu hıza ayak uydurmak zordur.\n\nYZ ile:\n     • Öğrenci seviyesine uygun içerikler sunar: Anlamakta zorlanan öğrenciye ek alıştırmalar",
+            "generated_tokens": 100,
+            "elapsed_seconds": 7.266360717999987,
+            "tokens_per_second": 13.762047313765105,
+            "peak_vram_gib": 16.847912311553955
+        },
+        {
+            "generated_text": " nelerdir?\nHarika bir soru! Yapay zekâ, eğitimi her seviyede ve boyutta dönüştürme potansiyeline sahip. İşte yapay zekanın eğitimdeki **en öneml avantajlarına** detaylı bakış:\n\n### 1- Kişiselleştirilmiş Öğrenme Deneyimi\nBu belki de YZ'nin eğitime getirdiği *devrim niteliğindeki* avantajdır.\n    -   Her öğrencinin öğrenme hızı farklıdır (hızlı öğrenen veya daha fazla zamana ihtiyaç duyan). Geleneksel sınıflarda bu hıza ayak uydurmak zordur.\n\nYZ ile:\n     • Öğrenci seviyesine uygun içerikler sunar: Anlamakta zorlanan öğrenciye ek alıştırmalar",
+            "generated_tokens": 100,
+            "elapsed_seconds": 7.27190960300004,
+            "tokens_per_second": 13.75154608065326,
+            "peak_vram_gib": 16.847912311553955
+        },
+        {
+            "generated_text": " nelerdir?\nHarika bir soru! Yapay zekâ, eğitimi her seviyede ve boyutta dönüştürme potansiyeline sahip. İşte yapay zekanın eğitimdeki **en öneml avantajlarına** detaylı bakış:\n\n### 1- Kişiselleştirilmiş Öğrenme Deneyimi\nBu belki de YZ'nin eğitime getirdiği *devrim niteliğindeki* avantajdır.\n    -   Her öğrencinin öğrenme hızı farklıdır (hızlı öğrenen veya daha fazla zamana ihtiyaç duyan). Geleneksel sınıflarda bu hıza ayak uydurmak zordur.\n\nYZ ile:\n     • Öğrenci seviyesine uygun içerikler sunar: Anlamakta zorlanan öğrenciye ek alıştırmalar",
+            "generated_tokens": 100,
+            "elapsed_seconds": 7.279042130999869,
+            "tokens_per_second": 13.738071328660345,
+            "peak_vram_gib": 16.847912311553955
+        },
+        {
+            "generated_text": " nelerdir?\nHarika bir soru! Yapay zekâ, eğitimi her seviyede ve boyutta dönüştürme potansiyeline sahip. İşte yapay zekanın eğitimdeki **en öneml avantajlarına** detaylı bakış:\n\n### 1- Kişiselleştirilmiş Öğrenme Deneyimi\nBu belki de YZ'nin eğitime getirdiği *devrim niteliğindeki* avantajdır.\n    -   Her öğrencinin öğrenme hızı farklıdır (hızlı öğrenen veya daha fazla zamana ihtiyaç duyan). Geleneksel sınıflarda bu hıza ayak uydurmak zordur.\n\nYZ ile:\n     • Öğrenci seviyesine uygun içerikler sunar: Anlamakta zorlanan öğrenciye ek alıştırmalar",
+            "generated_tokens": 100,
+            "elapsed_seconds": 7.284728167999901,
+            "tokens_per_second": 13.72734818565729,
+            "peak_vram_gib": 16.847912311553955
+        }
+    ]
+}

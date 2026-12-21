@@ -1,0 +1,62 @@
+{
+  "architecture_version": "1.0",
+  "frozen_at": "2026-12-12T16:14:59.340109+00:00",
+  "model": "BILGEM-AI/Bilge-9B-base",
+  "precision_configurations": [
+    "BF16",
+    "INT8",
+    "NF4"
+  ],
+  "tool_selection": {
+    "retrieval_method": "TF-IDF",
+    "analyzer": "char",
+    "ngram_range": [
+      3,
+      5
+    ],
+    "sublinear_tf": true,
+    "top_k": 3,
+    "mandatory_no_tool": true,
+    "selection_method": "logit_based",
+    "hybrid_alpha": 0.75,
+    "seed": 42
+  },
+  "argument_generation": {
+    "few_shot_k": 3,
+    "seed": 42,
+    "do_sample": false,
+    "repetition_penalty": 1.0,
+    "max_new_tokens": 256,
+    "json_stopping": true,
+    "adaptive_constrained_decoding": true,
+    "source_grounded_correction": "v2"
+  },
+  "evaluation": {
+    "tool_selection_test_samples": 330,
+    "tool_calling_test_samples": 220,
+    "tool_selection_dataset_sha256": "de5c70f42566c54dff8f4df0b8bbc85ef456c063e87ea3ad6c436f60ecb9fb34",
+    "tool_calling_dataset_sha256": "913863fd3d70acfa964329f0c3a3deee8fff415c78399937e657a5152fd156de",
+    "metrics": [
+      "retrieval_recall",
+      "tool_selection_accuracy",
+      "json_validity",
+      "schema_compliance",
+      "strict_call_accuracy",
+      "semantic_call_accuracy",
+      "latency",
+      "peak_allocated_vram",
+      "generated_tokens"
+    ],
+    "semantic_expression_normalization": true,
+    "test_based_optimization": false,
+    "actual_tool_execution": false
+  },
+  "experimental_rules": {
+    "same_architecture_across_precisions": true,
+    "same_test_samples_across_precisions": true,
+    "same_hardware_across_precisions": true,
+    "same_prompt_and_seed_across_precisions": true,
+    "no_additional_training": true,
+    "no_new_methods": true
+  }
+}

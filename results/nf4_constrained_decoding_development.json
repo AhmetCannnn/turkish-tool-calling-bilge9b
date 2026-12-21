@@ -1,0 +1,3194 @@
+{
+    "timestamp": "2026-12-12T15:05:22.324120+00:00",
+    "model": "BILGEM-AI/Bilge-9B-base",
+    "precision": "NF4",
+    "gpu": "NVIDIA L4",
+    "torch_version": "2.14.1+cu130",
+    "transformers_version": "5.24.1",
+    "bitsandbytes_version": "0.50.2",
+    "lm_format_enforcer_version": "0.11.3",
+    "compatibility_patch": "transformers.tokenization_utils.PreTrainedTokenizerBase assigned from transformers.tokenization_utils_base",
+    "dataset_sha256": "913863fd3d70acfa964329f0c3a3deee8fff415c78399937e657a5152fd156de",
+    "split": "development",
+    "method": "three_shot_stopping_constrained",
+    "tool_selection": "oracle",
+    "few_shot_k": 3,
+    "seed": 42,
+    "repetition_penalty": 1.0,
+    "do_sample": false,
+    "max_new_tokens": 256,
+    "warmup_runs": 1,
+    "total_questions": 110,
+    "metrics": {
+        "json_valid": 1.0,
+        "schema_valid": 1.0,
+        "arguments_correct": 0.9363636363636364,
+        "call_correct": 0.9363636363636364
+    },
+    "mean_latency_seconds": 2.4336855784546723,
+    "mean_generated_tokens": 26.318181818181817,
+    "peak_vram_gib": 6.6089301109313965,
+    "token_limit_reached": 0,
+    "paired_analysis": {
+        "fixed_ids": [
+            "TC_0011",
+            "TC_0015"
+        ],
+        "introduced_ids": [
+            "TC_0221",
+            "TC_0222",
+            "TC_0225"
+        ],
+        "fixed_errors": 2,
+        "introduced_errors": 3,
+        "net_improvement": -1
+    },
+    "per_tool": {
+        "get_weather": {
+            "total": 10,
+            "correct": 10,
+            "accuracy": 1.0
+        },
+        "calculate": {
+            "total": 10,
+            "correct": 9,
+            "accuracy": 0.9
+        },
+        "search_web": {
+            "total": 10,
+            "correct": 10,
+            "accuracy": 1.0
+        },
+        "translate": {
+            "total": 10,
+            "correct": 7,
+            "accuracy": 0.7
+        },
+        "summarize": {
+            "total": 10,
+            "correct": 10,
+            "accuracy": 1.0
+        },
+        "get_current_time": {
+            "total": 10,
+            "correct": 10,
+            "accuracy": 1.0
+        },
+        "convert_currency": {
+            "total": 10,
+            "correct": 10,
+            "accuracy": 1.0
+        },
+        "convert_unit": {
+            "total": 10,
+            "correct": 10,
+            "accuracy": 1.0
+        },
+        "extract_information": {
+            "total": 10,
+            "correct": 7,
+            "accuracy": 0.7
+        },
+        "send_email": {
+            "total": 10,
+            "correct": 10,
+            "accuracy": 1.0
+        },
+        "no_tool": {
+            "total": 10,
+            "correct": 10,
+            "accuracy": 1.0
+        }
+    },
+    "error_analysis": {
+        "equivalent_expression": [
+            "TC_0042"
+        ],
+        "missing_punctuation": [
+            "TC_0221",
+            "TC_0222"
+        ],
+        "unrequested_text_addition": [
+            "TC_0225"
+        ],
+        "source_text_extraction": [
+            "TC_0287",
+            "TC_0288",
+            "TC_0290"
+        ]
+    },
+    "results": [
+        {
+            "id": "TC_0006",
+            "query": "Adana için yarının hava tahminini getir.",
+            "expected_tool": "get_weather",
+            "expected_call": {
+                "tool": "get_weather",
+                "arguments": {
+                    "city": "Adana",
+                    "date": "tomorrow"
+                }
+            },
+            "response": " {\"tool\": \"get_weather\", \"arguments\": {\"city\": \"Adana\", \"date\": \"tomorrow\"}}\n\n",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "get_weather",
+                "arguments": {
+                    "city": "Adana",
+                    "date": "tomorrow"
+                }
+            },
+            "elapsed_seconds": 2.3788848250005685,
+            "generated_tokens": 25,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.580955982208252
+        },
+        {
+            "id": "TC_0007",
+            "query": "Mersin için yarının hava tahminini getir.",
+            "expected_tool": "get_weather",
+            "expected_call": {
+                "tool": "get_weather",
+                "arguments": {
+                    "city": "Mersin",
+                    "date": "tomorrow"
+                }
+            },
+            "response": " {\"tool\": \"get_weather\", \"arguments\": {\"city\": \"Mersin\", \"date\": \"tomorrow\"}}\n\n",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "get_weather",
+                "arguments": {
+                    "city": "Mersin",
+                    "date": "tomorrow"
+                }
+            },
+            "elapsed_seconds": 2.3304535309980565,
+            "generated_tokens": 25,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.580955982208252
+        },
+        {
+            "id": "TC_0008",
+            "query": "Samsun için yarının hava tahminini getir.",
+            "expected_tool": "get_weather",
+            "expected_call": {
+                "tool": "get_weather",
+                "arguments": {
+                    "city": "Samsun",
+                    "date": "tomorrow"
+                }
+            },
+            "response": " {\"tool\": \"get_weather\", \"arguments\": {\"city\": \"Samsun\", \"date\": \"tomorrow\"}}\n\n",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "get_weather",
+                "arguments": {
+                    "city": "Samsun",
+                    "date": "tomorrow"
+                }
+            },
+            "elapsed_seconds": 2.3067360050008574,
+            "generated_tokens": 25,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.580955982208252
+        },
+        {
+            "id": "TC_0009",
+            "query": "Trabzon için yarının hava tahminini getir.",
+            "expected_tool": "get_weather",
+            "expected_call": {
+                "tool": "get_weather",
+                "arguments": {
+                    "city": "Trabzon",
+                    "date": "tomorrow"
+                }
+            },
+            "response": " {\"tool\": \"get_weather\", \"arguments\": {\"city\": \"Trabzon\", \"date\": \"tomorrow\"}}\n\n",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "get_weather",
+                "arguments": {
+                    "city": "Trabzon",
+                    "date": "tomorrow"
+                }
+            },
+            "elapsed_seconds": 2.2883066200010944,
+            "generated_tokens": 25,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.580955982208252
+        },
+        {
+            "id": "TC_0010",
+            "query": "Van için yarının hava tahminini getir.",
+            "expected_tool": "get_weather",
+            "expected_call": {
+                "tool": "get_weather",
+                "arguments": {
+                    "city": "Van",
+                    "date": "tomorrow"
+                }
+            },
+            "response": " {\"tool\": \"get_weather\", \"arguments\": {\"city\": \"Van\", \"date\": \"tomorrow\"}}\n\n",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "get_weather",
+                "arguments": {
+                    "city": "Van",
+                    "date": "tomorrow"
+                }
+            },
+            "elapsed_seconds": 2.27122531400164,
+            "generated_tokens": 25,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.580955982208252
+        },
+        {
+            "id": "TC_0011",
+            "query": "15 Ocak 2027 tarihinde Kayseri için hava nasıl olacak?",
+            "expected_tool": "get_weather",
+            "expected_call": {
+                "tool": "get_weather",
+                "arguments": {
+                    "city": "Kayseri",
+                    "date": "2027-01-15"
+                }
+            },
+            "response": " {\"tool\": \"get_weather\", \"arguments\": {\"city\": \"Kayseri\", \"date\": \"2027-01-15\"}}\n\n",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "get_weather",
+                "arguments": {
+                    "city": "Kayseri",
+                    "date": "2027-01-15"
+                }
+            },
+            "elapsed_seconds": 2.7199851330005913,
+            "generated_tokens": 29,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.582225322723389
+        },
+        {
+            "id": "TC_0012",
+            "query": "15 Ocak 2027 tarihinde Sivas için hava nasıl olacak?",
+            "expected_tool": "get_weather",
+            "expected_call": {
+                "tool": "get_weather",
+                "arguments": {
+                    "city": "Sivas",
+                    "date": "2027-01-15"
+                }
+            },
+            "response": " {\"tool\": \"get_weather\", \"arguments\": {\"city\": \"Sivas\", \"date\": \"2027-01-15\"}}\n\n",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "get_weather",
+                "arguments": {
+                    "city": "Sivas",
+                    "date": "2027-01-15"
+                }
+            },
+            "elapsed_seconds": 2.7076250259997323,
+            "generated_tokens": 29,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.582225322723389
+        },
+        {
+            "id": "TC_0013",
+            "query": "15 Ocak 2027 tarihinde Malatya için hava nasıl olacak?",
+            "expected_tool": "get_weather",
+            "expected_call": {
+                "tool": "get_weather",
+                "arguments": {
+                    "city": "Malatya",
+                    "date": "2027-01-15"
+                }
+            },
+            "response": " {\"tool\": \"get_weather\", \"arguments\": {\"city\": \"Malatya\", \"date\": \"2027-01-15\"}}\n\n",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "get_weather",
+                "arguments": {
+                    "city": "Malatya",
+                    "date": "2027-01-15"
+                }
+            },
+            "elapsed_seconds": 2.6951721559998987,
+            "generated_tokens": 29,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.582225322723389
+        },
+        {
+            "id": "TC_0014",
+            "query": "15 Ocak 2027 tarihinde Erzurum için hava nasıl olacak?",
+            "expected_tool": "get_weather",
+            "expected_call": {
+                "tool": "get_weather",
+                "arguments": {
+                    "city": "Erzurum",
+                    "date": "2027-01-15"
+                }
+            },
+            "response": " {\"tool\": \"get_weather\", \"arguments\": {\"city\": \"Erzurum\", \"date\": \"2027-01-15\"}}\n\n",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "get_weather",
+                "arguments": {
+                    "city": "Erzurum",
+                    "date": "2027-01-15"
+                }
+            },
+            "elapsed_seconds": 2.7070916170014243,
+            "generated_tokens": 29,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.582225322723389
+        },
+        {
+            "id": "TC_0015",
+            "query": "15 Ocak 2027 tarihinde Kars için hava nasıl olacak?",
+            "expected_tool": "get_weather",
+            "expected_call": {
+                "tool": "get_weather",
+                "arguments": {
+                    "city": "Kars",
+                    "date": "2027-01-15"
+                }
+            },
+            "response": " {\"tool\": \"get_weather\", \"arguments\": {\"city\": \"Kars\", \"date\": \"2027-01-15\"}}\n\n",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "get_weather",
+                "arguments": {
+                    "city": "Kars",
+                    "date": "2027-01-15"
+                }
+            },
+            "elapsed_seconds": 2.721021788998769,
+            "generated_tokens": 29,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.582225322723389
+        },
+        {
+            "id": "TC_0041",
+            "query": "21 sayısının 8 katını hesapla.",
+            "expected_tool": "calculate",
+            "expected_call": {
+                "tool": "calculate",
+                "arguments": {
+                    "expression": "21*8"
+                }
+            },
+            "response": " {\"tool\": \"calculate\", \"arguments\": {\"expression\": \"21*8\"}}\n\n",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "calculate",
+                "arguments": {
+                    "expression": "21*8"
+                }
+            },
+            "elapsed_seconds": 1.7003615329995228,
+            "generated_tokens": 18,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.571991443634033
+        },
+        {
+            "id": "TC_0042",
+            "query": "22 sayısının 8 katını hesapla.",
+            "expected_tool": "calculate",
+            "expected_call": {
+                "tool": "calculate",
+                "arguments": {
+                    "expression": "22*8"
+                }
+            },
+            "response": " {\"tool\": \"calculate\", \"arguments\": {\"expression\": \"8*22\"}}\n\n",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": false,
+            "call_correct": false,
+            "parsed_output": {
+                "tool": "calculate",
+                "arguments": {
+                    "expression": "8*22"
+                }
+            },
+            "elapsed_seconds": 1.6972063159992103,
+            "generated_tokens": 18,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.571991443634033
+        },
+        {
+            "id": "TC_0043",
+            "query": "23 sayısının 8 katını hesapla.",
+            "expected_tool": "calculate",
+            "expected_call": {
+                "tool": "calculate",
+                "arguments": {
+                    "expression": "23*8"
+                }
+            },
+            "response": " {\"tool\": \"calculate\", \"arguments\": {\"expression\": \"23*8\"}}\n\n",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "calculate",
+                "arguments": {
+                    "expression": "23*8"
+                }
+            },
+            "elapsed_seconds": 1.6879006279996247,
+            "generated_tokens": 18,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.571991443634033
+        },
+        {
+            "id": "TC_0044",
+            "query": "24 sayısının 8 katını hesapla.",
+            "expected_tool": "calculate",
+            "expected_call": {
+                "tool": "calculate",
+                "arguments": {
+                    "expression": "24*8"
+                }
+            },
+            "response": " {\"tool\": \"calculate\", \"arguments\": {\"expression\": \"24*8\"}}\n\n",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "calculate",
+                "arguments": {
+                    "expression": "24*8"
+                }
+            },
+            "elapsed_seconds": 1.6915324649999093,
+            "generated_tokens": 18,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.571991443634033
+        },
+        {
+            "id": "TC_0045",
+            "query": "25 sayısının 8 katını hesapla.",
+            "expected_tool": "calculate",
+            "expected_call": {
+                "tool": "calculate",
+                "arguments": {
+                    "expression": "25*8"
+                }
+            },
+            "response": " {\"tool\": \"calculate\", \"arguments\": {\"expression\": \"25*8\"}}\n\n",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "calculate",
+                "arguments": {
+                    "expression": "25*8"
+                }
+            },
+            "elapsed_seconds": 1.6927104960013821,
+            "generated_tokens": 18,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.571991443634033
+        },
+        {
+            "id": "TC_0046",
+            "query": "31 sayısından 9 çıkarırsak sonuç nedir?",
+            "expected_tool": "calculate",
+            "expected_call": {
+                "tool": "calculate",
+                "arguments": {
+                    "expression": "31-9"
+                }
+            },
+            "response": " {\"tool\": \"calculate\", \"arguments\": {\"expression\": \"31-9\"}}\n\n",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "calculate",
+                "arguments": {
+                    "expression": "31-9"
+                }
+            },
+            "elapsed_seconds": 1.6952718200009258,
+            "generated_tokens": 18,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.572434902191162
+        },
+        {
+            "id": "TC_0047",
+            "query": "32 sayısından 9 çıkarırsak sonuç nedir?",
+            "expected_tool": "calculate",
+            "expected_call": {
+                "tool": "calculate",
+                "arguments": {
+                    "expression": "32-9"
+                }
+            },
+            "response": " {\"tool\": \"calculate\", \"arguments\": {\"expression\": \"32-9\"}}\n\n",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "calculate",
+                "arguments": {
+                    "expression": "32-9"
+                }
+            },
+            "elapsed_seconds": 1.690492068999447,
+            "generated_tokens": 18,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.572434902191162
+        },
+        {
+            "id": "TC_0048",
+            "query": "33 sayısından 9 çıkarırsak sonuç nedir?",
+            "expected_tool": "calculate",
+            "expected_call": {
+                "tool": "calculate",
+                "arguments": {
+                    "expression": "33-9"
+                }
+            },
+            "response": " {\"tool\": \"calculate\", \"arguments\": {\"expression\": \"33-9\"}}\n\n",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "calculate",
+                "arguments": {
+                    "expression": "33-9"
+                }
+            },
+            "elapsed_seconds": 1.6922492269986833,
+            "generated_tokens": 18,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.572434902191162
+        },
+        {
+            "id": "TC_0049",
+            "query": "34 sayısından 9 çıkarırsak sonuç nedir?",
+            "expected_tool": "calculate",
+            "expected_call": {
+                "tool": "calculate",
+                "arguments": {
+                    "expression": "34-9"
+                }
+            },
+            "response": " {\"tool\": \"calculate\", \"arguments\": {\"expression\": \"34-9\"}}\n\n",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "calculate",
+                "arguments": {
+                    "expression": "34-9"
+                }
+            },
+            "elapsed_seconds": 1.6973859469981107,
+            "generated_tokens": 18,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.572434902191162
+        },
+        {
+            "id": "TC_0050",
+            "query": "35 sayısından 9 çıkarırsak sonuç nedir?",
+            "expected_tool": "calculate",
+            "expected_call": {
+                "tool": "calculate",
+                "arguments": {
+                    "expression": "35-9"
+                }
+            },
+            "response": " {\"tool\": \"calculate\", \"arguments\": {\"expression\": \"35-9\"}}\n\n",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "calculate",
+                "arguments": {
+                    "expression": "35-9"
+                }
+            },
+            "elapsed_seconds": 1.698433808000118,
+            "generated_tokens": 18,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.572434902191162
+        },
+        {
+            "id": "TC_0076",
+            "query": "200 euroyu Amerikan dolarına dönüştür.",
+            "expected_tool": "convert_currency",
+            "expected_call": {
+                "tool": "convert_currency",
+                "arguments": {
+                    "amount": 200,
+                    "from_currency": "EUR",
+                    "to_currency": "USD"
+                }
+            },
+            "response": " {\"tool\": \"convert_currency\", \"arguments\": {\"amount\": 200, \"from_currency\": \"EUR\", \"to_currency\": \"USD\"}}\n\n",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "convert_currency",
+                "arguments": {
+                    "amount": 200,
+                    "from_currency": "EUR",
+                    "to_currency": "USD"
+                }
+            },
+            "elapsed_seconds": 2.965270683002018,
+            "generated_tokens": 34,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.5929436683654785
+        },
+        {
+            "id": "TC_0077",
+            "query": "201 euroyu Amerikan dolarına dönüştür.",
+            "expected_tool": "convert_currency",
+            "expected_call": {
+                "tool": "convert_currency",
+                "arguments": {
+                    "amount": 201,
+                    "from_currency": "EUR",
+                    "to_currency": "USD"
+                }
+            },
+            "response": " {\"tool\": \"convert_currency\", \"arguments\": {\"amount\": 201, \"from_currency\": \"EUR\", \"to_currency\": \"USD\"}}\n\n",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "convert_currency",
+                "arguments": {
+                    "amount": 201,
+                    "from_currency": "EUR",
+                    "to_currency": "USD"
+                }
+            },
+            "elapsed_seconds": 2.961550799001998,
+            "generated_tokens": 34,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.5929436683654785
+        },
+        {
+            "id": "TC_0078",
+            "query": "202 euroyu Amerikan dolarına dönüştür.",
+            "expected_tool": "convert_currency",
+            "expected_call": {
+                "tool": "convert_currency",
+                "arguments": {
+                    "amount": 202,
+                    "from_currency": "EUR",
+                    "to_currency": "USD"
+                }
+            },
+            "response": " {\"tool\": \"convert_currency\", \"arguments\": {\"amount\": 202, \"from_currency\": \"EUR\", \"to_currency\": \"USD\"}}\n\n",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "convert_currency",
+                "arguments": {
+                    "amount": 202,
+                    "from_currency": "EUR",
+                    "to_currency": "USD"
+                }
+            },
+            "elapsed_seconds": 2.9796970290008176,
+            "generated_tokens": 34,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.5929436683654785
+        },
+        {
+            "id": "TC_0079",
+            "query": "203 euroyu Amerikan dolarına dönüştür.",
+            "expected_tool": "convert_currency",
+            "expected_call": {
+                "tool": "convert_currency",
+                "arguments": {
+                    "amount": 203,
+                    "from_currency": "EUR",
+                    "to_currency": "USD"
+                }
+            },
+            "response": " {\"tool\": \"convert_currency\", \"arguments\": {\"amount\": 203, \"from_currency\": \"EUR\", \"to_currency\": \"USD\"}}\n\n",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "convert_currency",
+                "arguments": {
+                    "amount": 203,
+                    "from_currency": "EUR",
+                    "to_currency": "USD"
+                }
+            },
+            "elapsed_seconds": 3.00273018399821,
+            "generated_tokens": 34,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.5929436683654785
+        },
+        {
+            "id": "TC_0080",
+            "query": "204 euroyu Amerikan dolarına dönüştür.",
+            "expected_tool": "convert_currency",
+            "expected_call": {
+                "tool": "convert_currency",
+                "arguments": {
+                    "amount": 204,
+                    "from_currency": "EUR",
+                    "to_currency": "USD"
+                }
+            },
+            "response": " {\"tool\": \"convert_currency\", \"arguments\": {\"amount\": 204, \"from_currency\": \"EUR\", \"to_currency\": \"USD\"}}\n\n",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "convert_currency",
+                "arguments": {
+                    "amount": 204,
+                    "from_currency": "EUR",
+                    "to_currency": "USD"
+                }
+            },
+            "elapsed_seconds": 2.9587487220014737,
+            "generated_tokens": 34,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.5929436683654785
+        },
+        {
+            "id": "TC_0081",
+            "query": "300 İngiliz sterlininin Türk lirası karşılığını hesapla.",
+            "expected_tool": "convert_currency",
+            "expected_call": {
+                "tool": "convert_currency",
+                "arguments": {
+                    "amount": 300,
+                    "from_currency": "GBP",
+                    "to_currency": "TRY"
+                }
+            },
+            "response": " {\"tool\": \"convert_currency\", \"arguments\": {\"amount\": 300, \"from_currency\": \"GBP\", \"to_currency\": \"TRY\"}}\n\n",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "convert_currency",
+                "arguments": {
+                    "amount": 300,
+                    "from_currency": "GBP",
+                    "to_currency": "TRY"
+                }
+            },
+            "elapsed_seconds": 3.0819480380014284,
+            "generated_tokens": 35,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.593013286590576
+        },
+        {
+            "id": "TC_0082",
+            "query": "301 İngiliz sterlininin Türk lirası karşılığını hesapla.",
+            "expected_tool": "convert_currency",
+            "expected_call": {
+                "tool": "convert_currency",
+                "arguments": {
+                    "amount": 301,
+                    "from_currency": "GBP",
+                    "to_currency": "TRY"
+                }
+            },
+            "response": " {\"tool\": \"convert_currency\", \"arguments\": {\"amount\": 301, \"from_currency\": \"GBP\", \"to_currency\": \"TRY\"}}\n\n",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "convert_currency",
+                "arguments": {
+                    "amount": 301,
+                    "from_currency": "GBP",
+                    "to_currency": "TRY"
+                }
+            },
+            "elapsed_seconds": 3.0842609310020634,
+            "generated_tokens": 35,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.593013286590576
+        },
+        {
+            "id": "TC_0083",
+            "query": "302 İngiliz sterlininin Türk lirası karşılığını hesapla.",
+            "expected_tool": "convert_currency",
+            "expected_call": {
+                "tool": "convert_currency",
+                "arguments": {
+                    "amount": 302,
+                    "from_currency": "GBP",
+                    "to_currency": "TRY"
+                }
+            },
+            "response": " {\"tool\": \"convert_currency\", \"arguments\": {\"amount\": 302, \"from_currency\": \"GBP\", \"to_currency\": \"TRY\"}}\n\n",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "convert_currency",
+                "arguments": {
+                    "amount": 302,
+                    "from_currency": "GBP",
+                    "to_currency": "TRY"
+                }
+            },
+            "elapsed_seconds": 3.079756972998439,
+            "generated_tokens": 35,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.593013286590576
+        },
+        {
+            "id": "TC_0084",
+            "query": "303 İngiliz sterlininin Türk lirası karşılığını hesapla.",
+            "expected_tool": "convert_currency",
+            "expected_call": {
+                "tool": "convert_currency",
+                "arguments": {
+                    "amount": 303,
+                    "from_currency": "GBP",
+                    "to_currency": "TRY"
+                }
+            },
+            "response": " {\"tool\": \"convert_currency\", \"arguments\": {\"amount\": 303, \"from_currency\": \"GBP\", \"to_currency\": \"TRY\"}}\n\n",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "convert_currency",
+                "arguments": {
+                    "amount": 303,
+                    "from_currency": "GBP",
+                    "to_currency": "TRY"
+                }
+            },
+            "elapsed_seconds": 3.0747315359985805,
+            "generated_tokens": 35,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.593013286590576
+        },
+        {
+            "id": "TC_0085",
+            "query": "304 İngiliz sterlininin Türk lirası karşılığını hesapla.",
+            "expected_tool": "convert_currency",
+            "expected_call": {
+                "tool": "convert_currency",
+                "arguments": {
+                    "amount": 304,
+                    "from_currency": "GBP",
+                    "to_currency": "TRY"
+                }
+            },
+            "response": " {\"tool\": \"convert_currency\", \"arguments\": {\"amount\": 304, \"from_currency\": \"GBP\", \"to_currency\": \"TRY\"}}\n\n",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "convert_currency",
+                "arguments": {
+                    "amount": 304,
+                    "from_currency": "GBP",
+                    "to_currency": "TRY"
+                }
+            },
+            "elapsed_seconds": 3.0677083769987803,
+            "generated_tokens": 35,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.593013286590576
+        },
+        {
+            "id": "TC_0111",
+            "query": "11 kilogramı gram cinsinden yaz.",
+            "expected_tool": "convert_unit",
+            "expected_call": {
+                "tool": "convert_unit",
+                "arguments": {
+                    "value": 11,
+                    "from_unit": "kg",
+                    "to_unit": "g"
+                }
+            },
+            "response": " {\"tool\": \"convert_unit\", \"arguments\": {\"value\": 11, \"from_unit\": \"kg\", \"to_unit\": \"g\"}}\n\n",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "convert_unit",
+                "arguments": {
+                    "value": 11,
+                    "from_unit": "kg",
+                    "to_unit": "g"
+                }
+            },
+            "elapsed_seconds": 2.7154568480000307,
+            "generated_tokens": 31,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.589025020599365
+        },
+        {
+            "id": "TC_0112",
+            "query": "12 kilogramı gram cinsinden yaz.",
+            "expected_tool": "convert_unit",
+            "expected_call": {
+                "tool": "convert_unit",
+                "arguments": {
+                    "value": 12,
+                    "from_unit": "kg",
+                    "to_unit": "g"
+                }
+            },
+            "response": " {\"tool\": \"convert_unit\", \"arguments\": {\"value\": 12, \"from_unit\": \"kg\", \"to_unit\": \"g\"}}\n\n",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "convert_unit",
+                "arguments": {
+                    "value": 12,
+                    "from_unit": "kg",
+                    "to_unit": "g"
+                }
+            },
+            "elapsed_seconds": 2.733982981000736,
+            "generated_tokens": 31,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.589025020599365
+        },
+        {
+            "id": "TC_0113",
+            "query": "13 kilogramı gram cinsinden yaz.",
+            "expected_tool": "convert_unit",
+            "expected_call": {
+                "tool": "convert_unit",
+                "arguments": {
+                    "value": 13,
+                    "from_unit": "kg",
+                    "to_unit": "g"
+                }
+            },
+            "response": " {\"tool\": \"convert_unit\", \"arguments\": {\"value\": 13, \"from_unit\": \"kg\", \"to_unit\": \"g\"}}\n\n",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "convert_unit",
+                "arguments": {
+                    "value": 13,
+                    "from_unit": "kg",
+                    "to_unit": "g"
+                }
+            },
+            "elapsed_seconds": 2.715795817999606,
+            "generated_tokens": 31,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.589025020599365
+        },
+        {
+            "id": "TC_0114",
+            "query": "14 kilogramı gram cinsinden yaz.",
+            "expected_tool": "convert_unit",
+            "expected_call": {
+                "tool": "convert_unit",
+                "arguments": {
+                    "value": 14,
+                    "from_unit": "kg",
+                    "to_unit": "g"
+                }
+            },
+            "response": " {\"tool\": \"convert_unit\", \"arguments\": {\"value\": 14, \"from_unit\": \"kg\", \"to_unit\": \"g\"}}\n\n",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "convert_unit",
+                "arguments": {
+                    "value": 14,
+                    "from_unit": "kg",
+                    "to_unit": "g"
+                }
+            },
+            "elapsed_seconds": 2.7202756449987646,
+            "generated_tokens": 31,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.589025020599365
+        },
+        {
+            "id": "TC_0115",
+            "query": "15 kilogramı gram cinsinden yaz.",
+            "expected_tool": "convert_unit",
+            "expected_call": {
+                "tool": "convert_unit",
+                "arguments": {
+                    "value": 15,
+                    "from_unit": "kg",
+                    "to_unit": "g"
+                }
+            },
+            "response": " {\"tool\": \"convert_unit\", \"arguments\": {\"value\": 15, \"from_unit\": \"kg\", \"to_unit\": \"g\"}}\n\n",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "convert_unit",
+                "arguments": {
+                    "value": 15,
+                    "from_unit": "kg",
+                    "to_unit": "g"
+                }
+            },
+            "elapsed_seconds": 2.7178864310008066,
+            "generated_tokens": 31,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.589025020599365
+        },
+        {
+            "id": "TC_0116",
+            "query": "21 litreyi mililitreye dönüştür.",
+            "expected_tool": "convert_unit",
+            "expected_call": {
+                "tool": "convert_unit",
+                "arguments": {
+                    "value": 21,
+                    "from_unit": "L",
+                    "to_unit": "mL"
+                }
+            },
+            "response": " {\"tool\": \"convert_unit\", \"arguments\": {\"value\": 21, \"from_unit\": \"L\", \"to_unit\": \"mL\"}}\n\n",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "convert_unit",
+                "arguments": {
+                    "value": 21,
+                    "from_unit": "L",
+                    "to_unit": "mL"
+                }
+            },
+            "elapsed_seconds": 2.712462879000668,
+            "generated_tokens": 31,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.589053630828857
+        },
+        {
+            "id": "TC_0117",
+            "query": "22 litreyi mililitreye dönüştür.",
+            "expected_tool": "convert_unit",
+            "expected_call": {
+                "tool": "convert_unit",
+                "arguments": {
+                    "value": 22,
+                    "from_unit": "L",
+                    "to_unit": "mL"
+                }
+            },
+            "response": " {\"tool\": \"convert_unit\", \"arguments\": {\"value\": 22, \"from_unit\": \"L\", \"to_unit\": \"mL\"}}\n\n",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "convert_unit",
+                "arguments": {
+                    "value": 22,
+                    "from_unit": "L",
+                    "to_unit": "mL"
+                }
+            },
+            "elapsed_seconds": 2.7511052720001317,
+            "generated_tokens": 31,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.589053630828857
+        },
+        {
+            "id": "TC_0118",
+            "query": "23 litreyi mililitreye dönüştür.",
+            "expected_tool": "convert_unit",
+            "expected_call": {
+                "tool": "convert_unit",
+                "arguments": {
+                    "value": 23,
+                    "from_unit": "L",
+                    "to_unit": "mL"
+                }
+            },
+            "response": " {\"tool\": \"convert_unit\", \"arguments\": {\"value\": 23, \"from_unit\": \"L\", \"to_unit\": \"mL\"}}\n\n",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "convert_unit",
+                "arguments": {
+                    "value": 23,
+                    "from_unit": "L",
+                    "to_unit": "mL"
+                }
+            },
+            "elapsed_seconds": 2.7176780730005703,
+            "generated_tokens": 31,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.589053630828857
+        },
+        {
+            "id": "TC_0119",
+            "query": "24 litreyi mililitreye dönüştür.",
+            "expected_tool": "convert_unit",
+            "expected_call": {
+                "tool": "convert_unit",
+                "arguments": {
+                    "value": 24,
+                    "from_unit": "L",
+                    "to_unit": "mL"
+                }
+            },
+            "response": " {\"tool\": \"convert_unit\", \"arguments\": {\"value\": 24, \"from_unit\": \"L\", \"to_unit\": \"mL\"}}\n\n",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "convert_unit",
+                "arguments": {
+                    "value": 24,
+                    "from_unit": "L",
+                    "to_unit": "mL"
+                }
+            },
+            "elapsed_seconds": 2.729307505000179,
+            "generated_tokens": 31,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.589053630828857
+        },
+        {
+            "id": "TC_0120",
+            "query": "25 litreyi mililitreye dönüştür.",
+            "expected_tool": "convert_unit",
+            "expected_call": {
+                "tool": "convert_unit",
+                "arguments": {
+                    "value": 25,
+                    "from_unit": "L",
+                    "to_unit": "mL"
+                }
+            },
+            "response": " {\"tool\": \"convert_unit\", \"arguments\": {\"value\": 25, \"from_unit\": \"L\", \"to_unit\": \"mL\"}}\n\n",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "convert_unit",
+                "arguments": {
+                    "value": 25,
+                    "from_unit": "L",
+                    "to_unit": "mL"
+                }
+            },
+            "elapsed_seconds": 2.733602627999062,
+            "generated_tokens": 31,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.589053630828857
+        },
+        {
+            "id": "TC_0146",
+            "query": "Tokyo için güncel yerel saati getir.",
+            "expected_tool": "get_current_time",
+            "expected_call": {
+                "tool": "get_current_time",
+                "arguments": {
+                    "location": "Tokyo"
+                }
+            },
+            "response": " {\"tool\": \"get_current_time\", \"arguments\": {\"location\": \"Tokyo\"}}\n\n",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "get_current_time",
+                "arguments": {
+                    "location": "Tokyo"
+                }
+            },
+            "elapsed_seconds": 1.634822723997786,
+            "generated_tokens": 18,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.573100566864014
+        },
+        {
+            "id": "TC_0147",
+            "query": "Seul için güncel yerel saati getir.",
+            "expected_tool": "get_current_time",
+            "expected_call": {
+                "tool": "get_current_time",
+                "arguments": {
+                    "location": "Seul"
+                }
+            },
+            "response": " {\"tool\": \"get_current_time\", \"arguments\": {\"location\": \"Seul\"}}\n\n",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "get_current_time",
+                "arguments": {
+                    "location": "Seul"
+                }
+            },
+            "elapsed_seconds": 1.7636381709999114,
+            "generated_tokens": 19,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.572878360748291
+        },
+        {
+            "id": "TC_0148",
+            "query": "Pekin için güncel yerel saati getir.",
+            "expected_tool": "get_current_time",
+            "expected_call": {
+                "tool": "get_current_time",
+                "arguments": {
+                    "location": "Pekin"
+                }
+            },
+            "response": " {\"tool\": \"get_current_time\", \"arguments\": {\"location\": \"Pekin\"}}\n\n",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "get_current_time",
+                "arguments": {
+                    "location": "Pekin"
+                }
+            },
+            "elapsed_seconds": 1.763178211000195,
+            "generated_tokens": 19,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.573100566864014
+        },
+        {
+            "id": "TC_0149",
+            "query": "Bangkok için güncel yerel saati getir.",
+            "expected_tool": "get_current_time",
+            "expected_call": {
+                "tool": "get_current_time",
+                "arguments": {
+                    "location": "Bangkok"
+                }
+            },
+            "response": " {\"tool\": \"get_current_time\", \"arguments\": {\"location\": \"Bangkok\"}}\n\n",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "get_current_time",
+                "arguments": {
+                    "location": "Bangkok"
+                }
+            },
+            "elapsed_seconds": 1.753376799999387,
+            "generated_tokens": 19,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.573100566864014
+        },
+        {
+            "id": "TC_0150",
+            "query": "Singapur için güncel yerel saati getir.",
+            "expected_tool": "get_current_time",
+            "expected_call": {
+                "tool": "get_current_time",
+                "arguments": {
+                    "location": "Singapur"
+                }
+            },
+            "response": " {\"tool\": \"get_current_time\", \"arguments\": {\"location\": \"Singapur\"}}\n\n",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "get_current_time",
+                "arguments": {
+                    "location": "Singapur"
+                }
+            },
+            "elapsed_seconds": 1.7389223159989342,
+            "generated_tokens": 19,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.573100566864014
+        },
+        {
+            "id": "TC_0151",
+            "query": "New York şehrinin şu anki saat bilgisini öğrenmek istiyorum.",
+            "expected_tool": "get_current_time",
+            "expected_call": {
+                "tool": "get_current_time",
+                "arguments": {
+                    "location": "New York"
+                }
+            },
+            "response": " {\"tool\": \"get_current_time\", \"arguments\": {\"location\": \"New York\"}}\n\n",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "get_current_time",
+                "arguments": {
+                    "location": "New York"
+                }
+            },
+            "elapsed_seconds": 1.7355368909993558,
+            "generated_tokens": 19,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.573765277862549
+        },
+        {
+            "id": "TC_0152",
+            "query": "Boston şehrinin şu anki saat bilgisini öğrenmek istiyorum.",
+            "expected_tool": "get_current_time",
+            "expected_call": {
+                "tool": "get_current_time",
+                "arguments": {
+                    "location": "Boston"
+                }
+            },
+            "response": " {\"tool\": \"get_current_time\", \"arguments\": {\"location\": \"Boston\"}}",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "get_current_time",
+                "arguments": {
+                    "location": "Boston"
+                }
+            },
+            "elapsed_seconds": 1.6116020340014074,
+            "generated_tokens": 18,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.57332181930542
+        },
+        {
+            "id": "TC_0153",
+            "query": "Chicago şehrinin şu anki saat bilgisini öğrenmek istiyorum.",
+            "expected_tool": "get_current_time",
+            "expected_call": {
+                "tool": "get_current_time",
+                "arguments": {
+                    "location": "Chicago"
+                }
+            },
+            "response": " {\"tool\": \"get_current_time\", \"arguments\": {\"location\": \"Chicago\"}}",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "get_current_time",
+                "arguments": {
+                    "location": "Chicago"
+                }
+            },
+            "elapsed_seconds": 1.6213802180027415,
+            "generated_tokens": 18,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.57332181930542
+        },
+        {
+            "id": "TC_0154",
+            "query": "Miami şehrinin şu anki saat bilgisini öğrenmek istiyorum.",
+            "expected_tool": "get_current_time",
+            "expected_call": {
+                "tool": "get_current_time",
+                "arguments": {
+                    "location": "Miami"
+                }
+            },
+            "response": " {\"tool\": \"get_current_time\", \"arguments\": {\"location\": \"Miami\"}}",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "get_current_time",
+                "arguments": {
+                    "location": "Miami"
+                }
+            },
+            "elapsed_seconds": 1.6293493939992914,
+            "generated_tokens": 18,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.573544025421143
+        },
+        {
+            "id": "TC_0155",
+            "query": "Seattle şehrinin şu anki saat bilgisini öğrenmek istiyorum.",
+            "expected_tool": "get_current_time",
+            "expected_call": {
+                "tool": "get_current_time",
+                "arguments": {
+                    "location": "Seattle"
+                }
+            },
+            "response": " {\"tool\": \"get_current_time\", \"arguments\": {\"location\": \"Seattle\"}}",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "get_current_time",
+                "arguments": {
+                    "location": "Seattle"
+                }
+            },
+            "elapsed_seconds": 1.6322810820020095,
+            "generated_tokens": 18,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.57332181930542
+        },
+        {
+            "id": "TC_0181",
+            "query": "'kuantum bilgisayarlar' hakkında web kaynakları bul.",
+            "expected_tool": "search_web",
+            "expected_call": {
+                "tool": "search_web",
+                "arguments": {
+                    "query": "kuantum bilgisayarlar"
+                }
+            },
+            "response": " {\"tool\": \"search_web\", \"arguments\": {\"query\": \"kuantum bilgisayarlar\"}}",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "search_web",
+                "arguments": {
+                    "query": "kuantum bilgisayarlar"
+                }
+            },
+            "elapsed_seconds": 1.764878663001582,
+            "generated_tokens": 19,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.576310634613037
+        },
+        {
+            "id": "TC_0182",
+            "query": "'otonom robotlar' hakkında web kaynakları bul.",
+            "expected_tool": "search_web",
+            "expected_call": {
+                "tool": "search_web",
+                "arguments": {
+                    "query": "otonom robotlar"
+                }
+            },
+            "response": " {\"tool\": \"search_web\", \"arguments\": {\"query\": \"otonom robotlar\"}}",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "search_web",
+                "arguments": {
+                    "query": "otonom robotlar"
+                }
+            },
+            "elapsed_seconds": 1.756717544998537,
+            "generated_tokens": 19,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.575989246368408
+        },
+        {
+            "id": "TC_0183",
+            "query": "'akıllı şehirler' hakkında web kaynakları bul.",
+            "expected_tool": "search_web",
+            "expected_call": {
+                "tool": "search_web",
+                "arguments": {
+                    "query": "akıllı şehirler"
+                }
+            },
+            "response": " {\"tool\": \"search_web\", \"arguments\": {\"query\": \"akıllı şehirler\"}}\n\n",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "search_web",
+                "arguments": {
+                    "query": "akıllı şehirler"
+                }
+            },
+            "elapsed_seconds": 1.7767570270007127,
+            "generated_tokens": 19,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.576310634613037
+        },
+        {
+            "id": "TC_0184",
+            "query": "'nesnelerin interneti' hakkında web kaynakları bul.",
+            "expected_tool": "search_web",
+            "expected_call": {
+                "tool": "search_web",
+                "arguments": {
+                    "query": "nesnelerin interneti"
+                }
+            },
+            "response": " {\"tool\": \"search_web\", \"arguments\": {\"query\": \"nesnelerin interneti\"}}\n\n",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "search_web",
+                "arguments": {
+                    "query": "nesnelerin interneti"
+                }
+            },
+            "elapsed_seconds": 1.868038243999763,
+            "generated_tokens": 20,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.5761494636535645
+        },
+        {
+            "id": "TC_0185",
+            "query": "'dijital ikiz teknolojisi' hakkında web kaynakları bul.",
+            "expected_tool": "search_web",
+            "expected_call": {
+                "tool": "search_web",
+                "arguments": {
+                    "query": "dijital ikiz teknolojisi"
+                }
+            },
+            "response": " {\"tool\": \"search_web\", \"arguments\": {\"query\": \"dijital ikiz teknolojisi\"}}",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "search_web",
+                "arguments": {
+                    "query": "dijital ikiz teknolojisi"
+                }
+            },
+            "elapsed_seconds": 1.7466793640014657,
+            "generated_tokens": 19,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.575989246368408
+        },
+        {
+            "id": "TC_0186",
+            "query": "'doğal dil işleme' konusuyla ilgili çevrimiçi kaynakları araştır.",
+            "expected_tool": "search_web",
+            "expected_call": {
+                "tool": "search_web",
+                "arguments": {
+                    "query": "doğal dil işleme"
+                }
+            },
+            "response": " {\"tool\": \"search_web\", \"arguments\": {\"query\": \"doğal dil işleme\"}}",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "search_web",
+                "arguments": {
+                    "query": "doğal dil işleme"
+                }
+            },
+            "elapsed_seconds": 1.775088352002058,
+            "generated_tokens": 19,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.5761494636535645
+        },
+        {
+            "id": "TC_0187",
+            "query": "'bilgisayarlı görü' konusuyla ilgili çevrimiçi kaynakları araştır.",
+            "expected_tool": "search_web",
+            "expected_call": {
+                "tool": "search_web",
+                "arguments": {
+                    "query": "bilgisayarlı görü"
+                }
+            },
+            "response": " {\"tool\": \"search_web\", \"arguments\": {\"query\": \"bilgisayarlı görü\"}}",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "search_web",
+                "arguments": {
+                    "query": "bilgisayarlı görü"
+                }
+            },
+            "elapsed_seconds": 1.8650141430007352,
+            "generated_tokens": 20,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.576632022857666
+        },
+        {
+            "id": "TC_0188",
+            "query": "'pekiştirmeli öğrenme' konusuyla ilgili çevrimiçi kaynakları araştır.",
+            "expected_tool": "search_web",
+            "expected_call": {
+                "tool": "search_web",
+                "arguments": {
+                    "query": "pekiştirmeli öğrenme"
+                }
+            },
+            "response": " {\"tool\": \"search_web\", \"arguments\": {\"query\": \"pekiştirmeli öğrenme\"}}\n\n",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "search_web",
+                "arguments": {
+                    "query": "pekiştirmeli öğrenme"
+                }
+            },
+            "elapsed_seconds": 1.8560357360001944,
+            "generated_tokens": 20,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.576632022857666
+        },
+        {
+            "id": "TC_0189",
+            "query": "'federe öğrenme' konusuyla ilgili çevrimiçi kaynakları araştır.",
+            "expected_tool": "search_web",
+            "expected_call": {
+                "tool": "search_web",
+                "arguments": {
+                    "query": "federe öğrenme"
+                }
+            },
+            "response": " {\"tool\": \"search_web\", \"arguments\": {\"query\": \"federe öğrenme\"}}",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "search_web",
+                "arguments": {
+                    "query": "federe öğrenme"
+                }
+            },
+            "elapsed_seconds": 1.7553827359988645,
+            "generated_tokens": 19,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.576470851898193
+        },
+        {
+            "id": "TC_0190",
+            "query": "'graf sinir ağları' konusuyla ilgili çevrimiçi kaynakları araştır.",
+            "expected_tool": "search_web",
+            "expected_call": {
+                "tool": "search_web",
+                "arguments": {
+                    "query": "graf sinir ağları"
+                }
+            },
+            "response": " {\"tool\": \"search_web\", \"arguments\": {\"query\": \"graf sinir ağları\"}}",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "search_web",
+                "arguments": {
+                    "query": "graf sinir ağları"
+                }
+            },
+            "elapsed_seconds": 1.772911133000889,
+            "generated_tokens": 19,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.5758280754089355
+        },
+        {
+            "id": "TC_0216",
+            "query": "Şu metnin Türkçe karşılığını yaz: 'The system is ready.'",
+            "expected_tool": "translate",
+            "expected_call": {
+                "tool": "translate",
+                "arguments": {
+                    "text": "The system is ready.",
+                    "target_language": "tr"
+                }
+            },
+            "response": " {\"tool\": \"translate\", \"arguments\": {\"text\": \"The system is ready.\" , \"target_language\": \"tr\"}}\n\n",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "translate",
+                "arguments": {
+                    "text": "The system is ready.",
+                    "target_language": "tr"
+                }
+            },
+            "elapsed_seconds": 2.488174586000241,
+            "generated_tokens": 27,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.585498332977295
+        },
+        {
+            "id": "TC_0217",
+            "query": "Şu metnin Türkçe karşılığını yaz: 'Research requires patience.'",
+            "expected_tool": "translate",
+            "expected_call": {
+                "tool": "translate",
+                "arguments": {
+                    "text": "Research requires patience.",
+                    "target_language": "tr"
+                }
+            },
+            "response": " {\"tool\": \"translate\", \"arguments\": {\"text\": \"Research requires patience.\" , \"target_language\": \"tr\"}}\n\n",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "translate",
+                "arguments": {
+                    "text": "Research requires patience.",
+                    "target_language": "tr"
+                }
+            },
+            "elapsed_seconds": 2.3796146139975463,
+            "generated_tokens": 26,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.585567951202393
+        },
+        {
+            "id": "TC_0218",
+            "query": "Şu metnin Türkçe karşılığını yaz: 'The results are promising.'",
+            "expected_tool": "translate",
+            "expected_call": {
+                "tool": "translate",
+                "arguments": {
+                    "text": "The results are promising.",
+                    "target_language": "tr"
+                }
+            },
+            "response": " {\"tool\": \"translate\", \"arguments\": {\"text\": \"The results are promising.\" , \"target_language\": \"tr\"}}\n\n",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "translate",
+                "arguments": {
+                    "text": "The results are promising.",
+                    "target_language": "tr"
+                }
+            },
+            "elapsed_seconds": 2.497095332000754,
+            "generated_tokens": 27,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.585498332977295
+        },
+        {
+            "id": "TC_0219",
+            "query": "Şu metnin Türkçe karşılığını yaz: 'We need more information.'",
+            "expected_tool": "translate",
+            "expected_call": {
+                "tool": "translate",
+                "arguments": {
+                    "text": "We need more information.",
+                    "target_language": "tr"
+                }
+            },
+            "response": " {\"tool\": \"translate\", \"arguments\": {\"text\": \"We need more information.\" , \"target_language\": \"tr\"}}\n\n",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "translate",
+                "arguments": {
+                    "text": "We need more information.",
+                    "target_language": "tr"
+                }
+            },
+            "elapsed_seconds": 2.5002675659998204,
+            "generated_tokens": 27,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.585498332977295
+        },
+        {
+            "id": "TC_0220",
+            "query": "Şu metnin Türkçe karşılığını yaz: 'The experiment was successful.'",
+            "expected_tool": "translate",
+            "expected_call": {
+                "tool": "translate",
+                "arguments": {
+                    "text": "The experiment was successful.",
+                    "target_language": "tr"
+                }
+            },
+            "response": " {\"tool\": \"translate\", \"arguments\": {\"text\": \"The experiment was successful.\" , \"target_language\": \"tr\"}}\n\n",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "translate",
+                "arguments": {
+                    "text": "The experiment was successful.",
+                    "target_language": "tr"
+                }
+            },
+            "elapsed_seconds": 2.48053997900206,
+            "generated_tokens": 27,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.585498332977295
+        },
+        {
+            "id": "TC_0221",
+            "query": "'Bilgisayarımı güncelledim.' ifadesini Almanca olarak yaz.",
+            "expected_tool": "translate",
+            "expected_call": {
+                "tool": "translate",
+                "arguments": {
+                    "text": "Bilgisayarımı güncelledim.",
+                    "target_language": "de"
+                }
+            },
+            "response": " {\"tool\": \"translate\", \"arguments\": {\"text\": \"Bilgisayarımı güncelledim\", \"target_language\": \"de\"}}\n\n",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": false,
+            "call_correct": false,
+            "parsed_output": {
+                "tool": "translate",
+                "arguments": {
+                    "text": "Bilgisayarımı güncelledim",
+                    "target_language": "de"
+                }
+            },
+            "elapsed_seconds": 2.4091982480022125,
+            "generated_tokens": 26,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.585521221160889
+        },
+        {
+            "id": "TC_0222",
+            "query": "'Bugün üniversiteye gideceğim.' ifadesini Almanca olarak yaz.",
+            "expected_tool": "translate",
+            "expected_call": {
+                "tool": "translate",
+                "arguments": {
+                    "text": "Bugün üniversiteye gideceğim.",
+                    "target_language": "de"
+                }
+            },
+            "response": " {\"tool\": \"translate\", \"arguments\": {\"text\": \"Bugün üniversiteye gideceğim\", \"target_language\": \"de\"}}\n\n",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": false,
+            "call_correct": false,
+            "parsed_output": {
+                "tool": "translate",
+                "arguments": {
+                    "text": "Bugün üniversiteye gideceğim",
+                    "target_language": "de"
+                }
+            },
+            "elapsed_seconds": 2.2934742479992565,
+            "generated_tokens": 25,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.585498332977295
+        },
+        {
+            "id": "TC_0223",
+            "query": "'Kahve içmek istiyorum.' ifadesini Almanca olarak yaz.",
+            "expected_tool": "translate",
+            "expected_call": {
+                "tool": "translate",
+                "arguments": {
+                    "text": "Kahve içmek istiyorum.",
+                    "target_language": "de"
+                }
+            },
+            "response": " {\"tool\": \"translate\", \"arguments\": {\"text\": \"Kahve içmek istiyorum.\" , \"target_language\": \"de\"}}",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "translate",
+                "arguments": {
+                    "text": "Kahve içmek istiyorum.",
+                    "target_language": "de"
+                }
+            },
+            "elapsed_seconds": 2.4080732539987366,
+            "generated_tokens": 26,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.585498332977295
+        },
+        {
+            "id": "TC_0224",
+            "query": "'Tren biraz gecikti.' ifadesini Almanca olarak yaz.",
+            "expected_tool": "translate",
+            "expected_call": {
+                "tool": "translate",
+                "arguments": {
+                    "text": "Tren biraz gecikti.",
+                    "target_language": "de"
+                }
+            },
+            "response": " {\"tool\": \"translate\", \"arguments\": {\"text\": \"Tren biraz gecikti.\" , \"target_language\": \"de\"}}\n\n",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "translate",
+                "arguments": {
+                    "text": "Tren biraz gecikti.",
+                    "target_language": "de"
+                }
+            },
+            "elapsed_seconds": 2.6083427000012307,
+            "generated_tokens": 28,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.585545063018799
+        },
+        {
+            "id": "TC_0225",
+            "query": "'Bu soruyu anlamadım.' ifadesini Almanca olarak yaz.",
+            "expected_tool": "translate",
+            "expected_call": {
+                "tool": "translate",
+                "arguments": {
+                    "text": "Bu soruyu anlamadım.",
+                    "target_language": "de"
+                }
+            },
+            "response": " {\"tool\": \"translate\", \"arguments\": {\"text\": \"Bu soruyu anlamadım. (I didn't understand this question.)\", \"target_language\": \"de\"}}\n\n",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": false,
+            "call_correct": false,
+            "parsed_output": {
+                "tool": "translate",
+                "arguments": {
+                    "text": "Bu soruyu anlamadım. (I didn't understand this question.)",
+                    "target_language": "de"
+                }
+            },
+            "elapsed_seconds": 3.262185113999294,
+            "generated_tokens": 34,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.584434986114502
+        },
+        {
+            "id": "TC_0251",
+            "query": "Aşağıdaki metnin kısa bir özetini çıkar: 'Araştırmacılar yeni bir algoritma geliştirdi. Algoritma işlem süresini azalttı.'",
+            "expected_tool": "summarize",
+            "expected_call": {
+                "tool": "summarize",
+                "arguments": {
+                    "text": "Araştırmacılar yeni bir algoritma geliştirdi. Algoritma işlem süresini azalttı."
+                }
+            },
+            "response": " {\"tool\": \"summarize\", \"arguments\": {\"text\": \"Araştırmacılar yeni bir algoritma geliştirdi. Algoritma işlem süresini azalttı.\"}}\n\n",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "summarize",
+                "arguments": {
+                    "text": "Araştırmacılar yeni bir algoritma geliştirdi. Algoritma işlem süresini azalttı."
+                }
+            },
+            "elapsed_seconds": 2.7893262920006237,
+            "generated_tokens": 29,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.58687162399292
+        },
+        {
+            "id": "TC_0252",
+            "query": "Aşağıdaki metnin kısa bir özetini çıkar: 'Üniversite yeni laboratuvar açtı. Öğrenciler deney yapabilecek.'",
+            "expected_tool": "summarize",
+            "expected_call": {
+                "tool": "summarize",
+                "arguments": {
+                    "text": "Üniversite yeni laboratuvar açtı. Öğrenciler deney yapabilecek."
+                }
+            },
+            "response": " {\"tool\": \"summarize\", \"arguments\": {\"text\": \"Üniversite yeni laboratuvar açtı. Öğrenciler deney yapabilecek.\"}}\n\n",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "summarize",
+                "arguments": {
+                    "text": "Üniversite yeni laboratuvar açtı. Öğrenciler deney yapabilecek."
+                }
+            },
+            "elapsed_seconds": 2.4068193410021195,
+            "generated_tokens": 25,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.585498332977295
+        },
+        {
+            "id": "TC_0253",
+            "query": "Aşağıdaki metnin kısa bir özetini çıkar: 'Belediye bisiklet yollarını genişletti. Ulaşım seçenekleri arttı.'",
+            "expected_tool": "summarize",
+            "expected_call": {
+                "tool": "summarize",
+                "arguments": {
+                    "text": "Belediye bisiklet yollarını genişletti. Ulaşım seçenekleri arttı."
+                }
+            },
+            "response": " {\"tool\": \"summarize\", \"arguments\": {\"text\": \"Belediye bisiklet yollarını genişletti. Ulaşım seçenekleri arttı.\"}}\n\n",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "summarize",
+                "arguments": {
+                    "text": "Belediye bisiklet yollarını genişletti. Ulaşım seçenekleri arttı."
+                }
+            },
+            "elapsed_seconds": 2.5249372639991634,
+            "generated_tokens": 26,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.5856146812438965
+        },
+        {
+            "id": "TC_0254",
+            "query": "Aşağıdaki metnin kısa bir özetini çıkar: 'Fabrika enerji tüketimini azalttı. Üretim kapasitesi değişmedi.'",
+            "expected_tool": "summarize",
+            "expected_call": {
+                "tool": "summarize",
+                "arguments": {
+                    "text": "Fabrika enerji tüketimini azalttı. Üretim kapasitesi değişmedi."
+                }
+            },
+            "response": " {\"tool\": \"summarize\", \"arguments\": {\"text\": \"Fabrika enerji tüketimini azalttı. Üretim kapasitesi değişmedi.\"}}\n\n",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "summarize",
+                "arguments": {
+                    "text": "Fabrika enerji tüketimini azalttı. Üretim kapasitesi değişmedi."
+                }
+            },
+            "elapsed_seconds": 2.610152540000854,
+            "generated_tokens": 27,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.586227893829346
+        },
+        {
+            "id": "TC_0255",
+            "query": "Aşağıdaki metnin kısa bir özetini çıkar: 'Hastane randevu sistemini yeniledi. Bekleme süreleri kısaldı.'",
+            "expected_tool": "summarize",
+            "expected_call": {
+                "tool": "summarize",
+                "arguments": {
+                    "text": "Hastane randevu sistemini yeniledi. Bekleme süreleri kısaldı."
+                }
+            },
+            "response": " {\"tool\": \"summarize\", \"arguments\": {\"text\": \"Hastane randevu sistemini yeniledi. Bekleme süreleri kısaldı.\"}}\n\n",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "summarize",
+                "arguments": {
+                    "text": "Hastane randevu sistemini yeniledi. Bekleme süreleri kısaldı."
+                }
+            },
+            "elapsed_seconds": 2.690834460001497,
+            "generated_tokens": 28,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.587892055511475
+        },
+        {
+            "id": "TC_0256",
+            "query": "'Tarım alanlarında damla sulama kullanıldı. Su tüketimi azaldı.' metnini ana düşüncesini koruyarak kısalt.",
+            "expected_tool": "summarize",
+            "expected_call": {
+                "tool": "summarize",
+                "arguments": {
+                    "text": "Tarım alanlarında damla sulama kullanıldı. Su tüketimi azaldı."
+                }
+            },
+            "response": " {\"tool\": \"summarize\", \"arguments\": {\"text\": \"Tarım alanlarında damla sulama kullanıldı. Su tüketimi azaldı.\"}}",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "summarize",
+                "arguments": {
+                    "text": "Tarım alanlarında damla sulama kullanıldı. Su tüketimi azaldı."
+                }
+            },
+            "elapsed_seconds": 2.4997670490010933,
+            "generated_tokens": 26,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.585638523101807
+        },
+        {
+            "id": "TC_0257",
+            "query": "'Müze yeni eserler satın aldı. Sergi koleksiyonu genişledi.' metnini ana düşüncesini koruyarak kısalt.",
+            "expected_tool": "summarize",
+            "expected_call": {
+                "tool": "summarize",
+                "arguments": {
+                    "text": "Müze yeni eserler satın aldı. Sergi koleksiyonu genişledi."
+                }
+            },
+            "response": " {\"tool\": \"summarize\", \"arguments\": {\"text\": \"Müze yeni eserler satın aldı. Sergi koleksiyonu genişledi.\"}}",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "summarize",
+                "arguments": {
+                    "text": "Müze yeni eserler satın aldı. Sergi koleksiyonu genişledi."
+                }
+            },
+            "elapsed_seconds": 2.718625161000091,
+            "generated_tokens": 28,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.58687162399292
+        },
+        {
+            "id": "TC_0258",
+            "query": "'Yazılım güncellendi. Bazı güvenlik açıkları giderildi.' metnini ana düşüncesini koruyarak kısalt.",
+            "expected_tool": "summarize",
+            "expected_call": {
+                "tool": "summarize",
+                "arguments": {
+                    "text": "Yazılım güncellendi. Bazı güvenlik açıkları giderildi."
+                }
+            },
+            "response": " {\"tool\": \"summarize\", \"arguments\": {\"text\": \"Yazılım güncellendi. Bazı güvenlik açıkları giderildi.\"}}",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "summarize",
+                "arguments": {
+                    "text": "Yazılım güncellendi. Bazı güvenlik açıkları giderildi."
+                }
+            },
+            "elapsed_seconds": 2.425313223997364,
+            "generated_tokens": 25,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.5856146812438965
+        },
+        {
+            "id": "TC_0259",
+            "query": "'Tren hattı yenilendi. Yolculuk süresi kısaldı.' metnini ana düşüncesini koruyarak kısalt.",
+            "expected_tool": "summarize",
+            "expected_call": {
+                "tool": "summarize",
+                "arguments": {
+                    "text": "Tren hattı yenilendi. Yolculuk süresi kısaldı."
+                }
+            },
+            "response": " {\"tool\": \"summarize\", \"arguments\": {\"text\": \"Tren hattı yenilendi. Yolculuk süresi kısaldı.\"}}",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "summarize",
+                "arguments": {
+                    "text": "Tren hattı yenilendi. Yolculuk süresi kısaldı."
+                }
+            },
+            "elapsed_seconds": 2.517552691999299,
+            "generated_tokens": 26,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.585921764373779
+        },
+        {
+            "id": "TC_0260",
+            "query": "'Kurs çevrimiçi olarak düzenlendi. Katılım oranı yükseldi.' metnini ana düşüncesini koruyarak kısalt.",
+            "expected_tool": "summarize",
+            "expected_call": {
+                "tool": "summarize",
+                "arguments": {
+                    "text": "Kurs çevrimiçi olarak düzenlendi. Katılım oranı yükseldi."
+                }
+            },
+            "response": " {\"tool\": \"summarize\", \"arguments\": {\"text\": \"Kurs çevrimiçi olarak düzenlendi. Katılım oranı yükseldi.\"}}",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "summarize",
+                "arguments": {
+                    "text": "Kurs çevrimiçi olarak düzenlendi. Katılım oranı yükseldi."
+                }
+            },
+            "elapsed_seconds": 2.4074400270001206,
+            "generated_tokens": 25,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.5856146812438965
+        },
+        {
+            "id": "TC_0286",
+            "query": "Şu kayıttaki ad ve meslek bilgilerini belirle: 'Deniz meslek olarak mühendis unvanıyla çalışıyor.'",
+            "expected_tool": "extract_information",
+            "expected_call": {
+                "tool": "extract_information",
+                "arguments": {
+                    "text": "Deniz meslek olarak mühendis unvanıyla çalışıyor.",
+                    "fields": [
+                        "ad",
+                        "meslek"
+                    ]
+                }
+            },
+            "response": " {\"tool\": \"extract_information\", \"arguments\": {\"text\": \"Deniz meslek olarak mühendis unvanıyla çalışıyor.\" , \"fields\": [\"ad\", \"meslek\"]}}\n\n",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "extract_information",
+                "arguments": {
+                    "text": "Deniz meslek olarak mühendis unvanıyla çalışıyor.",
+                    "fields": [
+                        "ad",
+                        "meslek"
+                    ]
+                }
+            },
+            "elapsed_seconds": 3.281154165000771,
+            "generated_tokens": 35,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.596912860870361
+        },
+        {
+            "id": "TC_0287",
+            "query": "Şu kayıttaki ad ve meslek bilgilerini belirle: 'Ece meslek olarak öğretmen unvanıyla çalışıyor.'",
+            "expected_tool": "extract_information",
+            "expected_call": {
+                "tool": "extract_information",
+                "arguments": {
+                    "text": "Ece meslek olarak öğretmen unvanıyla çalışıyor.",
+                    "fields": [
+                        "ad",
+                        "meslek"
+                    ]
+                }
+            },
+            "response": " {\"tool\": \"extract_information\", \"arguments\": {\"text\": \"Şu kayıttaki ad ve meslek bilgilerini belirle: 'Ece meslek olarak öğretmen unvanıyla çalışıyor.'\", \"fields\": [\"ad\", \"meslek\"]}}\n\n",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": false,
+            "call_correct": false,
+            "parsed_output": {
+                "tool": "extract_information",
+                "arguments": {
+                    "text": "Şu kayıttaki ad ve meslek bilgilerini belirle: 'Ece meslek olarak öğretmen unvanıyla çalışıyor.'",
+                    "fields": [
+                        "ad",
+                        "meslek"
+                    ]
+                }
+            },
+            "elapsed_seconds": 4.54038222699819,
+            "generated_tokens": 46,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.596912860870361
+        },
+        {
+            "id": "TC_0288",
+            "query": "Şu kayıttaki ad ve meslek bilgilerini belirle: 'Burak meslek olarak doktor unvanıyla çalışıyor.'",
+            "expected_tool": "extract_information",
+            "expected_call": {
+                "tool": "extract_information",
+                "arguments": {
+                    "text": "Burak meslek olarak doktor unvanıyla çalışıyor.",
+                    "fields": [
+                        "ad",
+                        "meslek"
+                    ]
+                }
+            },
+            "response": " {\"tool\": \"extract_information\", \"arguments\": {\"text\": \"Şu kayıttaki ad ve meslek bilgilerini belirle: \\\"Burak meslek olarak doktor unvanıyla çalışıyor.\\\"\", \"fields\": [\"ad\", \"meslek\"]}}\n\n",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": false,
+            "call_correct": false,
+            "parsed_output": {
+                "tool": "extract_information",
+                "arguments": {
+                    "text": "Şu kayıttaki ad ve meslek bilgilerini belirle: \"Burak meslek olarak doktor unvanıyla çalışıyor.\"",
+                    "fields": [
+                        "ad",
+                        "meslek"
+                    ]
+                }
+            },
+            "elapsed_seconds": 4.612994554001489,
+            "generated_tokens": 47,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.596912860870361
+        },
+        {
+            "id": "TC_0289",
+            "query": "Şu kayıttaki ad ve meslek bilgilerini belirle: 'Selin meslek olarak mimar unvanıyla çalışıyor.'",
+            "expected_tool": "extract_information",
+            "expected_call": {
+                "tool": "extract_information",
+                "arguments": {
+                    "text": "Selin meslek olarak mimar unvanıyla çalışıyor.",
+                    "fields": [
+                        "ad",
+                        "meslek"
+                    ]
+                }
+            },
+            "response": " {\"tool\": \"extract_information\", \"arguments\": {\"text\": \"Selin meslek olarak mimar unvanıyla çalışıyor.\" , \"fields\": [\"ad\", \"meslek\"]}}\n\n",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "extract_information",
+                "arguments": {
+                    "text": "Selin meslek olarak mimar unvanıyla çalışıyor.",
+                    "fields": [
+                        "ad",
+                        "meslek"
+                    ]
+                }
+            },
+            "elapsed_seconds": 3.38314727100078,
+            "generated_tokens": 36,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.596953868865967
+        },
+        {
+            "id": "TC_0290",
+            "query": "Şu kayıttaki ad ve meslek bilgilerini belirle: 'Kerem meslek olarak avukat unvanıyla çalışıyor.'",
+            "expected_tool": "extract_information",
+            "expected_call": {
+                "tool": "extract_information",
+                "arguments": {
+                    "text": "Kerem meslek olarak avukat unvanıyla çalışıyor.",
+                    "fields": [
+                        "ad",
+                        "meslek"
+                    ]
+                }
+            },
+            "response": " {\"tool\": \"extract_information\", \"arguments\": {\"text\": \"Şu kayıttaki ad ve meslek bilgilerini belirle: 'Kerem meslek olarak avukat unvanıyla çalışıyor.'\", \"fields\": [\"ad\", \"meslek\"]}}\n\n",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": false,
+            "call_correct": false,
+            "parsed_output": {
+                "tool": "extract_information",
+                "arguments": {
+                    "text": "Şu kayıttaki ad ve meslek bilgilerini belirle: 'Kerem meslek olarak avukat unvanıyla çalışıyor.'",
+                    "fields": [
+                        "ad",
+                        "meslek"
+                    ]
+                }
+            },
+            "elapsed_seconds": 4.525650438001321,
+            "generated_tokens": 46,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.596912860870361
+        },
+        {
+            "id": "TC_0291",
+            "query": "'Monitör ürününün satış fiyatı 4500 TL.' açıklamasından urun ve fiyat alanlarını elde et.",
+            "expected_tool": "extract_information",
+            "expected_call": {
+                "tool": "extract_information",
+                "arguments": {
+                    "text": "Monitör ürününün satış fiyatı 4500 TL.",
+                    "fields": [
+                        "urun",
+                        "fiyat"
+                    ]
+                }
+            },
+            "response": " {\"tool\": \"extract_information\", \"arguments\": {\"text\": \"Monitör ürününün satış fiyatı 4500 TL.\" , \"fields\": [\"urun\", \"fiyat\"]}}\n\n",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "extract_information",
+                "arguments": {
+                    "text": "Monitör ürününün satış fiyatı 4500 TL.",
+                    "fields": [
+                        "urun",
+                        "fiyat"
+                    ]
+                }
+            },
+            "elapsed_seconds": 3.4375084070015873,
+            "generated_tokens": 36,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.596953868865967
+        },
+        {
+            "id": "TC_0292",
+            "query": "'Klavye ürününün satış fiyatı 1200 TL.' açıklamasından urun ve fiyat alanlarını elde et.",
+            "expected_tool": "extract_information",
+            "expected_call": {
+                "tool": "extract_information",
+                "arguments": {
+                    "text": "Klavye ürününün satış fiyatı 1200 TL.",
+                    "fields": [
+                        "urun",
+                        "fiyat"
+                    ]
+                }
+            },
+            "response": " {\"tool\": \"extract_information\", \"arguments\": {\"text\": \"Klavye ürününün satış fiyatı 1200 TL.\" , \"fields\": [\"urun\", \"fiyat\"]}}\n\n",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "extract_information",
+                "arguments": {
+                    "text": "Klavye ürününün satış fiyatı 1200 TL.",
+                    "fields": [
+                        "urun",
+                        "fiyat"
+                    ]
+                }
+            },
+            "elapsed_seconds": 3.4113764920002723,
+            "generated_tokens": 36,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.596953868865967
+        },
+        {
+            "id": "TC_0293",
+            "query": "'Kulaklık ürününün satış fiyatı 1800 TL.' açıklamasından urun ve fiyat alanlarını elde et.",
+            "expected_tool": "extract_information",
+            "expected_call": {
+                "tool": "extract_information",
+                "arguments": {
+                    "text": "Kulaklık ürününün satış fiyatı 1800 TL.",
+                    "fields": [
+                        "urun",
+                        "fiyat"
+                    ]
+                }
+            },
+            "response": " {\"tool\": \"extract_information\", \"arguments\": {\"text\": \"Kulaklık ürününün satış fiyatı 1800 TL.\" , \"fields\": [\"urun\", \"fiyat\"]}}\n\n",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "extract_information",
+                "arguments": {
+                    "text": "Kulaklık ürününün satış fiyatı 1800 TL.",
+                    "fields": [
+                        "urun",
+                        "fiyat"
+                    ]
+                }
+            },
+            "elapsed_seconds": 3.402036360999773,
+            "generated_tokens": 36,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.596953868865967
+        },
+        {
+            "id": "TC_0294",
+            "query": "'Tablet ürününün satış fiyatı 9500 TL.' açıklamasından urun ve fiyat alanlarını elde et.",
+            "expected_tool": "extract_information",
+            "expected_call": {
+                "tool": "extract_information",
+                "arguments": {
+                    "text": "Tablet ürününün satış fiyatı 9500 TL.",
+                    "fields": [
+                        "urun",
+                        "fiyat"
+                    ]
+                }
+            },
+            "response": " {\"tool\": \"extract_information\", \"arguments\": {\"text\": \"Tablet ürününün satış fiyatı 9500 TL.\" , \"fields\": [\"urun\", \"fiyat\"]}}\n\n",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "extract_information",
+                "arguments": {
+                    "text": "Tablet ürününün satış fiyatı 9500 TL.",
+                    "fields": [
+                        "urun",
+                        "fiyat"
+                    ]
+                }
+            },
+            "elapsed_seconds": 3.319633609000448,
+            "generated_tokens": 35,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.596912860870361
+        },
+        {
+            "id": "TC_0295",
+            "query": "'Yazıcı ürününün satış fiyatı 6200 TL.' açıklamasından urun ve fiyat alanlarını elde et.",
+            "expected_tool": "extract_information",
+            "expected_call": {
+                "tool": "extract_information",
+                "arguments": {
+                    "text": "Yazıcı ürününün satış fiyatı 6200 TL.",
+                    "fields": [
+                        "urun",
+                        "fiyat"
+                    ]
+                }
+            },
+            "response": " {\"tool\": \"extract_information\", \"arguments\": {\"text\": \"Yazıcı ürününün satış fiyatı 6200 TL.\" , \"fields\": [\"urun\", \"fiyat\"]}}\n\n",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "extract_information",
+                "arguments": {
+                    "text": "Yazıcı ürününün satış fiyatı 6200 TL.",
+                    "fields": [
+                        "urun",
+                        "fiyat"
+                    ]
+                }
+            },
+            "elapsed_seconds": 3.396839565000846,
+            "generated_tokens": 36,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.596953868865967
+        },
+        {
+            "id": "TC_0321",
+            "query": "arastirma1@example.com adresine 'Deney' konulu ve 'Deney sonuçları hazır.' içerikli bir e-posta gönder.",
+            "expected_tool": "send_email",
+            "expected_call": {
+                "tool": "send_email",
+                "arguments": {
+                    "recipient": "arastirma1@example.com",
+                    "subject": "Deney",
+                    "body": "Deney sonuçları hazır."
+                }
+            },
+            "response": " {\"tool\": \"send_email\", \"arguments\": {\"recipient\": \"arastirma1@example.com\", \"subject\": \"Deney\", \"body\": \"Deney sonuçları hazır.\"}}",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "send_email",
+                "arguments": {
+                    "recipient": "arastirma1@example.com",
+                    "subject": "Deney",
+                    "body": "Deney sonuçları hazır."
+                }
+            },
+            "elapsed_seconds": 3.4952458329971705,
+            "generated_tokens": 37,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.608818531036377
+        },
+        {
+            "id": "TC_0322",
+            "query": "arastirma2@example.com adresine 'Veri' konulu ve 'Veri seti güncellendi.' içerikli bir e-posta gönder.",
+            "expected_tool": "send_email",
+            "expected_call": {
+                "tool": "send_email",
+                "arguments": {
+                    "recipient": "arastirma2@example.com",
+                    "subject": "Veri",
+                    "body": "Veri seti güncellendi."
+                }
+            },
+            "response": " {\"tool\": \"send_email\", \"arguments\": {\"recipient\": \"arastirma2@example.com\", \"subject\": \"Veri\", \"body\": \"Veri seti güncellendi.\"}}",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "send_email",
+                "arguments": {
+                    "recipient": "arastirma2@example.com",
+                    "subject": "Veri",
+                    "body": "Veri seti güncellendi."
+                }
+            },
+            "elapsed_seconds": 3.46703563200208,
+            "generated_tokens": 37,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.608818531036377
+        },
+        {
+            "id": "TC_0323",
+            "query": "arastirma3@example.com adresine 'Rapor' konulu ve 'Rapor tamamlandı.' içerikli bir e-posta gönder.",
+            "expected_tool": "send_email",
+            "expected_call": {
+                "tool": "send_email",
+                "arguments": {
+                    "recipient": "arastirma3@example.com",
+                    "subject": "Rapor",
+                    "body": "Rapor tamamlandı."
+                }
+            },
+            "response": " {\"tool\": \"send_email\", \"arguments\": {\"recipient\": \"arastirma3@example.com\", \"subject\": \"Rapor\", \"body\": \"Rapor tamamlandı.\"}}",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "send_email",
+                "arguments": {
+                    "recipient": "arastirma3@example.com",
+                    "subject": "Rapor",
+                    "body": "Rapor tamamlandı."
+                }
+            },
+            "elapsed_seconds": 3.3734163739973155,
+            "generated_tokens": 36,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.606663227081299
+        },
+        {
+            "id": "TC_0324",
+            "query": "arastirma4@example.com adresine 'Analiz' konulu ve 'Analiz süreci başladı.' içerikli bir e-posta gönder.",
+            "expected_tool": "send_email",
+            "expected_call": {
+                "tool": "send_email",
+                "arguments": {
+                    "recipient": "arastirma4@example.com",
+                    "subject": "Analiz",
+                    "body": "Analiz süreci başladı."
+                }
+            },
+            "response": " {\"tool\": \"send_email\", \"arguments\": {\"recipient\": \"arastirma4@example.com\", \"subject\": \"Analiz\", \"body\": \"Analiz süreci başladı.\"}}",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "send_email",
+                "arguments": {
+                    "recipient": "arastirma4@example.com",
+                    "subject": "Analiz",
+                    "body": "Analiz süreci başladı."
+                }
+            },
+            "elapsed_seconds": 3.4501468000016757,
+            "generated_tokens": 37,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.606773853302002
+        },
+        {
+            "id": "TC_0325",
+            "query": "arastirma5@example.com adresine 'Makale' konulu ve 'Makale taslağı hazır.' içerikli bir e-posta gönder.",
+            "expected_tool": "send_email",
+            "expected_call": {
+                "tool": "send_email",
+                "arguments": {
+                    "recipient": "arastirma5@example.com",
+                    "subject": "Makale",
+                    "body": "Makale taslağı hazır."
+                }
+            },
+            "response": " {\"tool\": \"send_email\", \"arguments\": {\"recipient\": \"arastirma5@example.com\", \"subject\": \"Makale\", \"body\": \"Makale taslağı hazır.\"}}",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "send_email",
+                "arguments": {
+                    "recipient": "arastirma5@example.com",
+                    "subject": "Makale",
+                    "body": "Makale taslağı hazır."
+                }
+            },
+            "elapsed_seconds": 3.4446282950011664,
+            "generated_tokens": 37,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.606773853302002
+        },
+        {
+            "id": "TC_0326",
+            "query": "Bir e-posta gönder. Alıcısı destek1@example.com, başlığı 'Bakım', içeriği 'Sistem bakımı tamamlandı.' olsun.",
+            "expected_tool": "send_email",
+            "expected_call": {
+                "tool": "send_email",
+                "arguments": {
+                    "recipient": "destek1@example.com",
+                    "subject": "Bakım",
+                    "body": "Sistem bakımı tamamlandı."
+                }
+            },
+            "response": " {\"tool\": \"send_email\", \"arguments\": {\"recipient\": \"destek1@example.com\", \"subject\": \"Bakım\", \"body\": \"Sistem bakımı tamamlandı.\"}}",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "send_email",
+                "arguments": {
+                    "recipient": "destek1@example.com",
+                    "subject": "Bakım",
+                    "body": "Sistem bakımı tamamlandı."
+                }
+            },
+            "elapsed_seconds": 3.3625395609997213,
+            "generated_tokens": 36,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.608874797821045
+        },
+        {
+            "id": "TC_0327",
+            "query": "Bir e-posta gönder. Alıcısı destek2@example.com, başlığı 'Güncelleme', içeriği 'Yeni sürüm yayımlandı.' olsun.",
+            "expected_tool": "send_email",
+            "expected_call": {
+                "tool": "send_email",
+                "arguments": {
+                    "recipient": "destek2@example.com",
+                    "subject": "Güncelleme",
+                    "body": "Yeni sürüm yayımlandı."
+                }
+            },
+            "response": " {\"tool\": \"send_email\", \"arguments\": {\"recipient\": \"destek2@example.com\", \"subject\": \"Güncelleme\", \"body\": \"Yeni sürüm yayımlandı.\"}}",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "send_email",
+                "arguments": {
+                    "recipient": "destek2@example.com",
+                    "subject": "Güncelleme",
+                    "body": "Yeni sürüm yayımlandı."
+                }
+            },
+            "elapsed_seconds": 3.3713932290011144,
+            "generated_tokens": 36,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.608874797821045
+        },
+        {
+            "id": "TC_0328",
+            "query": "Bir e-posta gönder. Alıcısı destek3@example.com, başlığı 'Erişim', içeriği 'Hesap erişimi sağlandı.' olsun.",
+            "expected_tool": "send_email",
+            "expected_call": {
+                "tool": "send_email",
+                "arguments": {
+                    "recipient": "destek3@example.com",
+                    "subject": "Erişim",
+                    "body": "Hesap erişimi sağlandı."
+                }
+            },
+            "response": " {\"tool\": \"send_email\", \"arguments\": {\"recipient\": \"destek3@example.com\", \"subject\": \"Erişim\", \"body\": \"Hesap erişimi sağlandı.\"}}",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "send_email",
+                "arguments": {
+                    "recipient": "destek3@example.com",
+                    "subject": "Erişim",
+                    "body": "Hesap erişimi sağlandı."
+                }
+            },
+            "elapsed_seconds": 3.3173736369972175,
+            "generated_tokens": 36,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.607665538787842
+        },
+        {
+            "id": "TC_0329",
+            "query": "Bir e-posta gönder. Alıcısı destek4@example.com, başlığı 'Onarım', içeriği 'Cihaz onarıldı.' olsun.",
+            "expected_tool": "send_email",
+            "expected_call": {
+                "tool": "send_email",
+                "arguments": {
+                    "recipient": "destek4@example.com",
+                    "subject": "Onarım",
+                    "body": "Cihaz onarıldı."
+                }
+            },
+            "response": " {\"tool\": \"send_email\", \"arguments\": {\"recipient\": \"destek4@example.com\", \"subject\": \"Onarım\", \"body\": \"Cihaz onarıldı.\"}}",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "send_email",
+                "arguments": {
+                    "recipient": "destek4@example.com",
+                    "subject": "Onarım",
+                    "body": "Cihaz onarıldı."
+                }
+            },
+            "elapsed_seconds": 3.4826294209997286,
+            "generated_tokens": 37,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.6089301109313965
+        },
+        {
+            "id": "TC_0330",
+            "query": "Bir e-posta gönder. Alıcısı destek5@example.com, başlığı 'Kontrol', içeriği 'Kontroller tamamlandı.' olsun.",
+            "expected_tool": "send_email",
+            "expected_call": {
+                "tool": "send_email",
+                "arguments": {
+                    "recipient": "destek5@example.com",
+                    "subject": "Kontrol",
+                    "body": "Kontroller tamamlandı."
+                }
+            },
+            "response": " {\"tool\": \"send_email\", \"arguments\": {\"recipient\": \"destek5@example.com\", \"subject\": \"Kontrol\", \"body\": \"Kontroller tamamlandı.\"}}",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "send_email",
+                "arguments": {
+                    "recipient": "destek5@example.com",
+                    "subject": "Kontrol",
+                    "body": "Kontroller tamamlandı."
+                }
+            },
+            "elapsed_seconds": 3.3497923569993873,
+            "generated_tokens": 36,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.607665538787842
+        },
+        {
+            "id": "TC_0356",
+            "query": "Veri tabanı kavramını açıkla.",
+            "expected_tool": "no_tool",
+            "expected_call": {
+                "tool": "no_tool",
+                "arguments": {}
+            },
+            "response": " {\"tool\": \"no_tool\", \"arguments\": {}}\n\n",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "no_tool",
+                "arguments": {}
+            },
+            "elapsed_seconds": 1.109425396000006,
+            "generated_tokens": 12,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.563787937164307
+        },
+        {
+            "id": "TC_0357",
+            "query": "Algoritma ne demektir?",
+            "expected_tool": "no_tool",
+            "expected_call": {
+                "tool": "no_tool",
+                "arguments": {}
+            },
+            "response": " {\"tool\": \"no_tool\", \"arguments\": {}}\n\n",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "no_tool",
+                "arguments": {}
+            },
+            "elapsed_seconds": 1.1063274690022808,
+            "generated_tokens": 12,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.562899112701416
+        },
+        {
+            "id": "TC_0358",
+            "query": "Empati kurmak neden önemlidir?",
+            "expected_tool": "no_tool",
+            "expected_call": {
+                "tool": "no_tool",
+                "arguments": {}
+            },
+            "response": " {\"tool\": \"no_tool\", \"arguments\": {}}\n\n",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "no_tool",
+                "arguments": {}
+            },
+            "elapsed_seconds": 1.1053406869978062,
+            "generated_tokens": 12,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.563787937164307
+        },
+        {
+            "id": "TC_0359",
+            "query": "Bana bir bilim kurgu hikâyesi yaz.",
+            "expected_tool": "no_tool",
+            "expected_call": {
+                "tool": "no_tool",
+                "arguments": {}
+            },
+            "response": " {\"tool\": \"no_tool\", \"arguments\": {}}\n\n",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "no_tool",
+                "arguments": {}
+            },
+            "elapsed_seconds": 1.0807399289988098,
+            "generated_tokens": 12,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.563120365142822
+        },
+        {
+            "id": "TC_0360",
+            "query": "Düzenli çalışmanın faydaları nelerdir?",
+            "expected_tool": "no_tool",
+            "expected_call": {
+                "tool": "no_tool",
+                "arguments": {}
+            },
+            "response": " {\"tool\": \"no_tool\", \"arguments\": {}}\n\n",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "no_tool",
+                "arguments": {}
+            },
+            "elapsed_seconds": 1.102512776000367,
+            "generated_tokens": 12,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.563120365142822
+        },
+        {
+            "id": "TC_0361",
+            "query": "Bir yazılım projesine isim öner.",
+            "expected_tool": "no_tool",
+            "expected_call": {
+                "tool": "no_tool",
+                "arguments": {}
+            },
+            "response": " {\"tool\": \"no_tool\", \"arguments\": {}}\n\n",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "no_tool",
+                "arguments": {}
+            },
+            "elapsed_seconds": 1.0926038479992712,
+            "generated_tokens": 12,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.563563823699951
+        },
+        {
+            "id": "TC_0362",
+            "query": "Nesne yönelimli programlamayı açıkla.",
+            "expected_tool": "no_tool",
+            "expected_call": {
+                "tool": "no_tool",
+                "arguments": {}
+            },
+            "response": " {\"tool\": \"no_tool\", \"arguments\": {}}\n\n",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "no_tool",
+                "arguments": {}
+            },
+            "elapsed_seconds": 1.0933572230023856,
+            "generated_tokens": 12,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.563563823699951
+        },
+        {
+            "id": "TC_0363",
+            "query": "Yeni bir hobi edinmek istiyorum, önerin nedir?",
+            "expected_tool": "no_tool",
+            "expected_call": {
+                "tool": "no_tool",
+                "arguments": {}
+            },
+            "response": " {\"tool\": \"no_tool\", \"arguments\": {}}\n\n",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "no_tool",
+                "arguments": {}
+            },
+            "elapsed_seconds": 1.0935688249992381,
+            "generated_tokens": 12,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.564452648162842
+        },
+        {
+            "id": "TC_0364",
+            "query": "Takım çalışması neden önemlidir?",
+            "expected_tool": "no_tool",
+            "expected_call": {
+                "tool": "no_tool",
+                "arguments": {}
+            },
+            "response": " {\"tool\": \"no_tool\", \"arguments\": {}}",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "no_tool",
+                "arguments": {}
+            },
+            "elapsed_seconds": 1.0925897269989946,
+            "generated_tokens": 12,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.563563823699951
+        },
+        {
+            "id": "TC_0365",
+            "query": "Bana yaratıcı bir slogan üret.",
+            "expected_tool": "no_tool",
+            "expected_call": {
+                "tool": "no_tool",
+                "arguments": {}
+            },
+            "response": " {\"tool\": \"no_tool\", \"arguments\": {}}\n\n",
+            "json_valid": true,
+            "schema_valid": true,
+            "arguments_correct": true,
+            "call_correct": true,
+            "parsed_output": {
+                "tool": "no_tool",
+                "arguments": {}
+            },
+            "elapsed_seconds": 1.0906953699995938,
+            "generated_tokens": 12,
+            "reached_token_limit": false,
+            "peak_vram_gib": 6.564009189605713
+        }
+    ],
+    "limitations": [
+        "Development evaluation, not held-out test",
+        "Oracle tool selection",
+        "Synthetic template-based dataset",
+        "Strict argument matching",
+        "Batch size 1",
+        "No actual external tool execution",
+        "Schema compliance does not guarantee semantic correctness",
+        "One-time tokenizer enforcer setup excluded from latency",
+        "Per-request parser setup included in latency",
+        "Temporary Transformers compatibility patch"
+    ]
+}

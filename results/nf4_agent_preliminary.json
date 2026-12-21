@@ -1,0 +1,59 @@
+{
+    "model": "BILGEM-AI/Bilge-9B-base",
+    "precision": "4-bit NF4",
+    "quantization": "bitsandbytes NF4",
+    "compute_dtype": "bfloat16",
+    "double_quantization": false,
+    "gpu": "NVIDIA L4",
+    "experiment_type": "preliminary",
+    "field_evaluation": "manual_semantic",
+    "tests": {
+        "zero_shot": {
+            "prompt": "Aşağıdaki metinden kişi adı, şehir ve meslek bilgilerini çıkar.\nSadece geçerli bir JSON nesnesi döndür.\nAnahtarlar: ad, sehir, meslek.\n\nMetin: Ahmet, Konya'da yaşayan bir bilgisayar mühendisidir.\n\nJSON:\n",
+            "result": {
+                "generated_text": "{\n  \"ad\": \"\",\n  \t\"sehır\":\"\",\n   \tmeslek:\"\"\n}",
+                "generated_tokens": 22,
+                "elapsed_seconds": 1.6109382640001968,
+                "tokens_per_second": 13.656637558146246,
+                "peak_vram_gib": 6.395451545715332
+            },
+            "valid_json": false,
+            "correct_fields": 0
+        },
+        "one_shot": {
+            "prompt": "Metinden kişi adı, şehir ve meslek bilgilerini çıkar.\nSadece geçerli JSON nesnesi döndür.\n\nMetin: Ayşe, Ankara'da yaşayan bir öğretmendir.\nJSON: {\"ad\": \"Ayşe\", \"sehir\": \"Ankara\", \"meslek\": \"öğretmen\"}\n\nMetin: Ahmet, Konya'da yaşayan bir bilgisayar mühendisidir.\nJSON:",
+            "result": {
+                "generated_text": " {'Ad': 'Ahmet', \n    `Sehir`: 0,\n\t`Meslek' : ''}\n",
+                "generated_tokens": 23,
+                "elapsed_seconds": 1.7138496210000085,
+                "tokens_per_second": 13.420080570767817,
+                "peak_vram_gib": 6.399859428405762
+            },
+            "valid_json": false,
+            "correct_fields": 1
+        },
+        "three_shot": {
+            "prompt": "Metinden kişi adı, şehir ve meslek bilgilerini çıkar.\n\nMetin: Ayşe, Ankara'da yaşayan bir öğretmendir.\nJSON: {\"ad\": \"Ayşe\", \"sehir\": \"Ankara\", \"meslek\": \"öğretmen\"}\n\nMetin: Mehmet, İstanbul'da yaşayan bir doktordur.\nJSON: {\"ad\": \"Mehmet\", \"sehir\": \"İstanbul\", \"meslek\": \"doktor\"}\n\nMetin: Zeynep, İzmir'de yaşayan bir avukattır.\nJSON: {\"ad\": \"Zeynep\", \"sehir\": \"İzmir\", \"meslek\": \"avukat\"}\n\nMetin: Ahmet, Konya'da yaşayan bir bilgisayar mühendisidir.\nJSON:",
+            "result": {
+                "generated_text": " {'name': 'Ahmet', \n'city':'Konya',\n'skill\":\"bilgisayar mühendisi\"}",
+                "generated_tokens": 20,
+                "elapsed_seconds": 1.523415315999955,
+                "tokens_per_second": 13.128396301354101,
+                "peak_vram_gib": 6.493142127990723
+            },
+            "valid_json": false,
+            "correct_fields": 3
+        },
+        "free_tool_selection": {
+            "prompt": "Kullanılabilir araçlar:\n\nget_weather(city): Bir şehrin hava durumunu getirir.\ncalculate(expression): Matematiksel işlem yapar.\nsearch_web(query): İnternette bilgi arar.\n\nKullanıcı: Ankara'da hava nasıl?\nAraç: get_weather\nParametre: Ankara\n\nKullanıcı: 125 ile 48'i çarp.\nAraç: calculate\nParametre: 125*48\n\nKullanıcı: Türkiye'nin güncel nüfusunu araştır.\nAraç: search_web\nParametre: Türkiye güncel nüfusu\n\nKullanıcı: Konya'nın hava durumunu öğren.\nAraç:",
+            "result": {
+                "generated_text": " \nTamam, kullanıcı \"Konya\" için bir istekte bulundu. Ancak araç listesi sadece iki seçenek sunuyor ve her biri belirli parametrelere sahip (örneğin `city` parametresi). Kullanıcının isteği doğrudan bu araçlardan birine uymuyor gibi görünüyor - çünkü şehir bilgisi yok ama genel olarak 'hava durumu' istiyor ki o",
+                "generated_tokens": 60,
+                "elapsed_seconds": 4.315159816000005,
+                "tokens_per_second": 13.904467634669857,
+                "peak_vram_gib": 6.407018661499023
+            },
+            "correct": false
+        }
+    }
+}

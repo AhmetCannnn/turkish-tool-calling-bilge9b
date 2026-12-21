@@ -1,0 +1,13 @@
+condition,subset,n,first_json_valid,first_schema_valid,final_json_valid,final_schema_valid,fallback_used,first_schema_valid_pct
+bf16_hybrid,tool_correct,175,164,161,175,175,14,92.0000
+bf16_hybrid,tool_wrong,45,27,11,45,45,34,24.4444
+int8_hybrid,tool_correct,178,168,165,178,178,13,92.6966
+int8_hybrid,tool_wrong,42,28,11,42,42,31,26.1905
+nf4_hybrid,tool_correct,173,165,160,173,173,13,92.4855
+nf4_hybrid,tool_wrong,47,35,13,47,47,34,27.6596
+nf4_A5_zero_shot,tool_correct,173,138,105,173,173,68,60.6936
+nf4_A5_zero_shot,tool_wrong,47,27,12,47,47,35,25.5319
+nf4_A6_no_json_stopping,tool_correct,173,38,38,173,173,135,21.9653
+nf4_A6_no_json_stopping,tool_wrong,47,4,0,47,47,47,0.0000
+nf4_A10_penalty_1.1,tool_correct,173,0,0,167,167,173,0.0000
+nf4_A10_penalty_1.1,tool_wrong,47,2,0,47,47,47,0.0000

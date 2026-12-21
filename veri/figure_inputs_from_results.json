@@ -1,0 +1,35 @@
+{
+ "source": "results/*_hybrid_agent_end_to_end_test.json (read-only)",
+ "precisions": {
+  "bf16": {
+   "file": "bf16_hybrid_agent_end_to_end_test.json",
+   "sha256": "102da63be00064db7be234f1637f172efb3e717d5b6540bfed6840a167907210",
+   "peak_vram_gib": 16.997684478759766,
+   "mean_latency_s": 4.658791648254559,
+   "median_latency_s": 2.759119353999722,
+   "p95_latency_s": 21.740613045100325,
+   "semantic_correct": 172,
+   "n": 220
+  },
+  "int8": {
+   "file": "int8_hybrid_agent_end_to_end_test.json",
+   "sha256": "b804d8fa816b81df2426e47ae54df2d53a13eb999a596dffe70189fbaaf058a9",
+   "peak_vram_gib": 10.050117492675781,
+   "mean_latency_s": 11.507728359463592,
+   "median_latency_s": 6.607947899999999,
+   "p95_latency_s": 55.65278470604994,
+   "semantic_correct": 170,
+   "n": 220
+  },
+  "nf4": {
+   "file": "nf4_hybrid_agent_end_to_end_test.json",
+   "sha256": "2d7ee9cd1d9de48878b11b76d026acda15597e19cb51aee313b289a56691a2fc",
+   "peak_vram_gib": 6.60908317565918,
+   "mean_latency_s": 4.291132913077296,
+   "median_latency_s": 2.821195773999989,
+   "p95_latency_s": 21.647351929800312,
+   "semantic_correct": 171,
+   "n": 220
+  }
+ }
+}

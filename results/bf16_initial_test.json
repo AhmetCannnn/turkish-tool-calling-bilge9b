@@ -1,0 +1,17 @@
+{
+    "timestamp": "2026-12-11T15:43:14.909546+00:00",
+    "model": "BILGEM-AI/Bilge-9B-base",
+    "precision": "BF16",
+    "quantization": null,
+    "gpu": "NVIDIA L4",
+    "torch_version": "2.14.1+cu130",
+    "transformers_version": "5.24.1",
+    "prompt": "Yapay zekânın eğitim alanındaki en önemli avantajları",
+    "generated_text": " nelerdir?\nHarika bir soru! Yapay zekâ, eğitimi her seviyede ve boyutta dönüştürme potansiyeline sahip. İşte yapay zekanın eğitimdeki **en öneml avantajlarına** detaylı bakış:\n\n### 1- Kişiselleştirilmiş Öğrenme Deneyimi\nBu belki de YZ'nin eğitime getirdiği *devrim niteliğindeki* avantajdır.\n    -   Her öğrencinin öğrenme hızı farklıdır (hızlı öğrenen veya daha fazla zamana ihtiyaç duyan). Geleneksel sınıflarda bu hıza ayak uydurmak zordur.\n\nYZ ile:\n     • Öğrenci seviyesine uygun içerikler sunar: Anlamakta zorlanan öğrenciye ek alıştırmalar",
+    "do_sample": false,
+    "max_new_tokens": 100,
+    "generated_tokens": 100,
+    "elapsed_seconds": 8.682964289999973,
+    "tokens_per_second": 11.51680424566163,
+    "vram_allocated_gib": 16.83079433441162
+}

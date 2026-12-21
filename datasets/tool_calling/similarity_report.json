@@ -1,0 +1,2015 @@
+{
+    "timestamp": "2026-12-12T12:38:23.262816+00:00",
+    "dataset": "tool_calling",
+    "method": "char_tfidf_cosine_similarity",
+    "ngram_range": [
+        3,
+        5
+    ],
+    "sublinear_tf": true,
+    "reference_splits": [
+        "example_pool",
+        "development"
+    ],
+    "evaluated_split": "test",
+    "reference_count": 165,
+    "test_count": 220,
+    "mean_similarity": 0.3155709905414684,
+    "max_similarity": 0.6033914307067231,
+    "threshold_counts": {
+        "0.6": 1,
+        "0.7": 0,
+        "0.8": 0,
+        "0.9": 0
+    },
+    "results": [
+        {
+            "test_id": "TC_0016",
+            "test_query": "Bolu şehrinin güncel hava durumunu öğrenmek istiyorum.",
+            "test_tool": "get_weather",
+            "nearest_id": "TC_0154",
+            "nearest_query": "Miami şehrinin şu anki saat bilgisini öğrenmek istiyorum.",
+            "nearest_split": "development",
+            "similarity": 0.5083262875324838
+        },
+        {
+            "test_id": "TC_0017",
+            "test_query": "Düzce şehrinin güncel hava durumunu öğrenmek istiyorum.",
+            "test_tool": "get_weather",
+            "nearest_id": "TC_0155",
+            "nearest_query": "Seattle şehrinin şu anki saat bilgisini öğrenmek istiyorum.",
+            "nearest_split": "development",
+            "similarity": 0.5111622154308589
+        },
+        {
+            "test_id": "TC_0018",
+            "test_query": "Yalova şehrinin güncel hava durumunu öğrenmek istiyorum.",
+            "test_tool": "get_weather",
+            "nearest_id": "TC_0154",
+            "nearest_query": "Miami şehrinin şu anki saat bilgisini öğrenmek istiyorum.",
+            "nearest_split": "development",
+            "similarity": 0.496871870712791
+        },
+        {
+            "test_id": "TC_0019",
+            "test_query": "Sinop şehrinin güncel hava durumunu öğrenmek istiyorum.",
+            "test_tool": "get_weather",
+            "nearest_id": "TC_0154",
+            "nearest_query": "Miami şehrinin şu anki saat bilgisini öğrenmek istiyorum.",
+            "nearest_split": "development",
+            "similarity": 0.5135813931870967
+        },
+        {
+            "test_id": "TC_0020",
+            "test_query": "Rize şehrinin güncel hava durumunu öğrenmek istiyorum.",
+            "test_tool": "get_weather",
+            "nearest_id": "TC_0155",
+            "nearest_query": "Seattle şehrinin şu anki saat bilgisini öğrenmek istiyorum.",
+            "nearest_split": "development",
+            "similarity": 0.518245390839884
+        },
+        {
+            "test_id": "TC_0021",
+            "test_query": "Yarın Aydın şehrine gideceğim, hava tahminine bak.",
+            "test_tool": "get_weather",
+            "nearest_id": "TC_0010",
+            "nearest_query": "Van için yarının hava tahminini getir.",
+            "nearest_split": "development",
+            "similarity": 0.34909931390855653
+        },
+        {
+            "test_id": "TC_0022",
+            "test_query": "Yarın Muğla şehrine gideceğim, hava tahminine bak.",
+            "test_tool": "get_weather",
+            "nearest_id": "TC_0010",
+            "nearest_query": "Van için yarının hava tahminini getir.",
+            "nearest_split": "development",
+            "similarity": 0.3523447327121227
+        },
+        {
+            "test_id": "TC_0023",
+            "test_query": "Yarın Denizli şehrine gideceğim, hava tahminine bak.",
+            "test_tool": "get_weather",
+            "nearest_id": "TC_0010",
+            "nearest_query": "Van için yarının hava tahminini getir.",
+            "nearest_split": "development",
+            "similarity": 0.33487335182108247
+        },
+        {
+            "test_id": "TC_0024",
+            "test_query": "Yarın Uşak şehrine gideceğim, hava tahminine bak.",
+            "test_tool": "get_weather",
+            "nearest_id": "TC_0010",
+            "nearest_query": "Van için yarının hava tahminini getir.",
+            "nearest_split": "development",
+            "similarity": 0.35191219797253803
+        },
+        {
+            "test_id": "TC_0025",
+            "test_query": "Yarın Manisa şehrine gideceğim, hava tahminine bak.",
+            "test_tool": "get_weather",
+            "nearest_id": "TC_0010",
+            "nearest_query": "Van için yarının hava tahminini getir.",
+            "nearest_split": "development",
+            "similarity": 0.3433949686321942
+        },
+        {
+            "test_id": "TC_0026",
+            "test_query": "10 Şubat 2027 için Aksaray hava tahminini kontrol et.",
+            "test_tool": "get_weather",
+            "nearest_id": "TC_0010",
+            "nearest_query": "Van için yarının hava tahminini getir.",
+            "nearest_split": "development",
+            "similarity": 0.42811626953106896
+        },
+        {
+            "test_id": "TC_0027",
+            "test_query": "10 Şubat 2027 için Niğde hava tahminini kontrol et.",
+            "test_tool": "get_weather",
+            "nearest_id": "TC_0010",
+            "nearest_query": "Van için yarının hava tahminini getir.",
+            "nearest_split": "development",
+            "similarity": 0.4209305776174511
+        },
+        {
+            "test_id": "TC_0028",
+            "test_query": "10 Şubat 2027 için Nevşehir hava tahminini kontrol et.",
+            "test_tool": "get_weather",
+            "nearest_id": "TC_0010",
+            "nearest_query": "Van için yarının hava tahminini getir.",
+            "nearest_split": "development",
+            "similarity": 0.3968763144427334
+        },
+        {
+            "test_id": "TC_0029",
+            "test_query": "10 Şubat 2027 için Karaman hava tahminini kontrol et.",
+            "test_tool": "get_weather",
+            "nearest_id": "TC_0010",
+            "nearest_query": "Van için yarının hava tahminini getir.",
+            "nearest_split": "development",
+            "similarity": 0.4435395719668515
+        },
+        {
+            "test_id": "TC_0030",
+            "test_query": "10 Şubat 2027 için Kırşehir hava tahminini kontrol et.",
+            "test_tool": "get_weather",
+            "nearest_id": "TC_0010",
+            "nearest_query": "Van için yarının hava tahminini getir.",
+            "nearest_split": "development",
+            "similarity": 0.40187210504504356
+        },
+        {
+            "test_id": "TC_0031",
+            "test_query": "20 Mart 2027 günü Edirne şehrinde açık hava etkinliği planlıyorum. O günün hava tahminini getir.",
+            "test_tool": "get_weather",
+            "nearest_id": "TC_0010",
+            "nearest_query": "Van için yarının hava tahminini getir.",
+            "nearest_split": "development",
+            "similarity": 0.4485354098462535
+        },
+        {
+            "test_id": "TC_0032",
+            "test_query": "20 Mart 2027 günü Tekirdağ şehrinde açık hava etkinliği planlıyorum. O günün hava tahminini getir.",
+            "test_tool": "get_weather",
+            "nearest_id": "TC_0010",
+            "nearest_query": "Van için yarının hava tahminini getir.",
+            "nearest_split": "development",
+            "similarity": 0.45122425487808276
+        },
+        {
+            "test_id": "TC_0033",
+            "test_query": "20 Mart 2027 günü Çanakkale şehrinde açık hava etkinliği planlıyorum. O günün hava tahminini getir.",
+            "test_tool": "get_weather",
+            "nearest_id": "TC_0010",
+            "nearest_query": "Van için yarının hava tahminini getir.",
+            "nearest_split": "development",
+            "similarity": 0.43442297415575215
+        },
+        {
+            "test_id": "TC_0034",
+            "test_query": "20 Mart 2027 günü Balıkesir şehrinde açık hava etkinliği planlıyorum. O günün hava tahminini getir.",
+            "test_tool": "get_weather",
+            "nearest_id": "TC_0010",
+            "nearest_query": "Van için yarının hava tahminini getir.",
+            "nearest_split": "development",
+            "similarity": 0.447824026616732
+        },
+        {
+            "test_id": "TC_0035",
+            "test_query": "20 Mart 2027 günü Bilecik şehrinde açık hava etkinliği planlıyorum. O günün hava tahminini getir.",
+            "test_tool": "get_weather",
+            "nearest_id": "TC_0010",
+            "nearest_query": "Van için yarının hava tahminini getir.",
+            "nearest_split": "development",
+            "similarity": 0.43505912334166585
+        },
+        {
+            "test_id": "TC_0051",
+            "test_query": "Elimde 41 kitap var, 12 kitap daha alırsam toplam kaç olur?",
+            "test_tool": "calculate",
+            "nearest_id": "TC_0212",
+            "nearest_query": "'Kitap okumayı seviyorum.' cümlesini İngilizce diline çevir.",
+            "nearest_split": "example_pool",
+            "similarity": 0.18411757942032186
+        },
+        {
+            "test_id": "TC_0052",
+            "test_query": "Elimde 42 kitap var, 12 kitap daha alırsam toplam kaç olur?",
+            "test_tool": "calculate",
+            "nearest_id": "TC_0212",
+            "nearest_query": "'Kitap okumayı seviyorum.' cümlesini İngilizce diline çevir.",
+            "nearest_split": "example_pool",
+            "similarity": 0.18171465986120908
+        },
+        {
+            "test_id": "TC_0053",
+            "test_query": "Elimde 43 kitap var, 12 kitap daha alırsam toplam kaç olur?",
+            "test_tool": "calculate",
+            "nearest_id": "TC_0212",
+            "nearest_query": "'Kitap okumayı seviyorum.' cümlesini İngilizce diline çevir.",
+            "nearest_split": "example_pool",
+            "similarity": 0.18411757942032186
+        },
+        {
+            "test_id": "TC_0054",
+            "test_query": "Elimde 44 kitap var, 12 kitap daha alırsam toplam kaç olur?",
+            "test_tool": "calculate",
+            "nearest_id": "TC_0212",
+            "nearest_query": "'Kitap okumayı seviyorum.' cümlesini İngilizce diline çevir.",
+            "nearest_split": "example_pool",
+            "similarity": 0.18411757942032186
+        },
+        {
+            "test_id": "TC_0055",
+            "test_query": "Elimde 45 kitap var, 12 kitap daha alırsam toplam kaç olur?",
+            "test_tool": "calculate",
+            "nearest_id": "TC_0212",
+            "nearest_query": "'Kitap okumayı seviyorum.' cümlesini İngilizce diline çevir.",
+            "nearest_split": "example_pool",
+            "similarity": 0.18248775912158793
+        },
+        {
+            "test_id": "TC_0056",
+            "test_query": "51 kutunun her birinde 13 ürün varsa toplam ürün sayısını hesapla.",
+            "test_tool": "calculate",
+            "nearest_id": "TC_0041",
+            "nearest_query": "21 sayısının 8 katını hesapla.",
+            "nearest_split": "development",
+            "similarity": 0.36708825370442955
+        },
+        {
+            "test_id": "TC_0057",
+            "test_query": "52 kutunun her birinde 13 ürün varsa toplam ürün sayısını hesapla.",
+            "test_tool": "calculate",
+            "nearest_id": "TC_0041",
+            "nearest_query": "21 sayısının 8 katını hesapla.",
+            "nearest_split": "development",
+            "similarity": 0.36708825370442955
+        },
+        {
+            "test_id": "TC_0058",
+            "test_query": "53 kutunun her birinde 13 ürün varsa toplam ürün sayısını hesapla.",
+            "test_tool": "calculate",
+            "nearest_id": "TC_0041",
+            "nearest_query": "21 sayısının 8 katını hesapla.",
+            "nearest_split": "development",
+            "similarity": 0.36708825370442955
+        },
+        {
+            "test_id": "TC_0059",
+            "test_query": "54 kutunun her birinde 13 ürün varsa toplam ürün sayısını hesapla.",
+            "test_tool": "calculate",
+            "nearest_id": "TC_0041",
+            "nearest_query": "21 sayısının 8 katını hesapla.",
+            "nearest_split": "development",
+            "similarity": 0.36708825370442955
+        },
+        {
+            "test_id": "TC_0060",
+            "test_query": "55 kutunun her birinde 13 ürün varsa toplam ürün sayısını hesapla.",
+            "test_tool": "calculate",
+            "nearest_id": "TC_0041",
+            "nearest_query": "21 sayısının 8 katını hesapla.",
+            "nearest_split": "development",
+            "similarity": 0.36708825370442955
+        },
+        {
+            "test_id": "TC_0061",
+            "test_query": "61 öğrenciden 14 tanesi ayrılırsa geriye kaç öğrenci kalır?",
+            "test_tool": "calculate",
+            "nearest_id": "TC_0246",
+            "nearest_query": "Şu metni özetle: 'Okulda bilim şenliği düzenlendi. Öğrenciler projelerini sergiledi.'",
+            "nearest_split": "example_pool",
+            "similarity": 0.14439957393575106
+        },
+        {
+            "test_id": "TC_0062",
+            "test_query": "62 öğrenciden 14 tanesi ayrılırsa geriye kaç öğrenci kalır?",
+            "test_tool": "calculate",
+            "nearest_id": "TC_0246",
+            "nearest_query": "Şu metni özetle: 'Okulda bilim şenliği düzenlendi. Öğrenciler projelerini sergiledi.'",
+            "nearest_split": "example_pool",
+            "similarity": 0.14439957393575106
+        },
+        {
+            "test_id": "TC_0063",
+            "test_query": "63 öğrenciden 14 tanesi ayrılırsa geriye kaç öğrenci kalır?",
+            "test_tool": "calculate",
+            "nearest_id": "TC_0246",
+            "nearest_query": "Şu metni özetle: 'Okulda bilim şenliği düzenlendi. Öğrenciler projelerini sergiledi.'",
+            "nearest_split": "example_pool",
+            "similarity": 0.14439957393575106
+        },
+        {
+            "test_id": "TC_0064",
+            "test_query": "64 öğrenciden 14 tanesi ayrılırsa geriye kaç öğrenci kalır?",
+            "test_tool": "calculate",
+            "nearest_id": "TC_0246",
+            "nearest_query": "Şu metni özetle: 'Okulda bilim şenliği düzenlendi. Öğrenciler projelerini sergiledi.'",
+            "nearest_split": "example_pool",
+            "similarity": 0.14439957393575106
+        },
+        {
+            "test_id": "TC_0065",
+            "test_query": "65 öğrenciden 14 tanesi ayrılırsa geriye kaç öğrenci kalır?",
+            "test_tool": "calculate",
+            "nearest_id": "TC_0246",
+            "nearest_query": "Şu metni özetle: 'Okulda bilim şenliği düzenlendi. Öğrenciler projelerini sergiledi.'",
+            "nearest_split": "example_pool",
+            "similarity": 0.14439957393575106
+        },
+        {
+            "test_id": "TC_0066",
+            "test_query": "71 kilogram malzemeyi 5 eşit parçaya bölersek her parça kaç kilogram olur?",
+            "test_tool": "calculate",
+            "nearest_id": "TC_0111",
+            "nearest_query": "11 kilogramı gram cinsinden yaz.",
+            "nearest_split": "development",
+            "similarity": 0.4401596422763045
+        },
+        {
+            "test_id": "TC_0067",
+            "test_query": "72 kilogram malzemeyi 5 eşit parçaya bölersek her parça kaç kilogram olur?",
+            "test_tool": "calculate",
+            "nearest_id": "TC_0112",
+            "nearest_query": "12 kilogramı gram cinsinden yaz.",
+            "nearest_split": "development",
+            "similarity": 0.4401596422763045
+        },
+        {
+            "test_id": "TC_0068",
+            "test_query": "73 kilogram malzemeyi 5 eşit parçaya bölersek her parça kaç kilogram olur?",
+            "test_tool": "calculate",
+            "nearest_id": "TC_0113",
+            "nearest_query": "13 kilogramı gram cinsinden yaz.",
+            "nearest_split": "development",
+            "similarity": 0.4401596422763045
+        },
+        {
+            "test_id": "TC_0069",
+            "test_query": "74 kilogram malzemeyi 5 eşit parçaya bölersek her parça kaç kilogram olur?",
+            "test_tool": "calculate",
+            "nearest_id": "TC_0114",
+            "nearest_query": "14 kilogramı gram cinsinden yaz.",
+            "nearest_split": "development",
+            "similarity": 0.4401596422763045
+        },
+        {
+            "test_id": "TC_0070",
+            "test_query": "75 kilogram malzemeyi 5 eşit parçaya bölersek her parça kaç kilogram olur?",
+            "test_tool": "calculate",
+            "nearest_id": "TC_0115",
+            "nearest_query": "15 kilogramı gram cinsinden yaz.",
+            "nearest_split": "development",
+            "similarity": 0.44146002177814847
+        },
+        {
+            "test_id": "TC_0086",
+            "test_query": "400 Türk liram var. Euroya çevirirsem ne kadar eder?",
+            "test_tool": "convert_currency",
+            "nearest_id": "TC_0071",
+            "nearest_query": "100 Amerikan doları kaç Türk lirası eder?",
+            "nearest_split": "example_pool",
+            "similarity": 0.30296257154604006
+        },
+        {
+            "test_id": "TC_0087",
+            "test_query": "401 Türk liram var. Euroya çevirirsem ne kadar eder?",
+            "test_tool": "convert_currency",
+            "nearest_id": "TC_0072",
+            "nearest_query": "101 Amerikan doları kaç Türk lirası eder?",
+            "nearest_split": "example_pool",
+            "similarity": 0.3112070701476548
+        },
+        {
+            "test_id": "TC_0088",
+            "test_query": "402 Türk liram var. Euroya çevirirsem ne kadar eder?",
+            "test_tool": "convert_currency",
+            "nearest_id": "TC_0073",
+            "nearest_query": "102 Amerikan doları kaç Türk lirası eder?",
+            "nearest_split": "example_pool",
+            "similarity": 0.3112070701476548
+        },
+        {
+            "test_id": "TC_0089",
+            "test_query": "403 Türk liram var. Euroya çevirirsem ne kadar eder?",
+            "test_tool": "convert_currency",
+            "nearest_id": "TC_0074",
+            "nearest_query": "103 Amerikan doları kaç Türk lirası eder?",
+            "nearest_split": "example_pool",
+            "similarity": 0.3112070701476548
+        },
+        {
+            "test_id": "TC_0090",
+            "test_query": "404 Türk liram var. Euroya çevirirsem ne kadar eder?",
+            "test_tool": "convert_currency",
+            "nearest_id": "TC_0075",
+            "nearest_query": "104 Amerikan doları kaç Türk lirası eder?",
+            "nearest_split": "example_pool",
+            "similarity": 0.3112070701476548
+        },
+        {
+            "test_id": "TC_0091",
+            "test_query": "500 Japon yeninin Amerikan doları cinsinden değerini öğrenmek istiyorum.",
+            "test_tool": "convert_currency",
+            "nearest_id": "TC_0152",
+            "nearest_query": "Boston şehrinin şu anki saat bilgisini öğrenmek istiyorum.",
+            "nearest_split": "development",
+            "similarity": 0.4148910591205919
+        },
+        {
+            "test_id": "TC_0092",
+            "test_query": "501 Japon yeninin Amerikan doları cinsinden değerini öğrenmek istiyorum.",
+            "test_tool": "convert_currency",
+            "nearest_id": "TC_0152",
+            "nearest_query": "Boston şehrinin şu anki saat bilgisini öğrenmek istiyorum.",
+            "nearest_split": "development",
+            "similarity": 0.41890132732795504
+        },
+        {
+            "test_id": "TC_0093",
+            "test_query": "502 Japon yeninin Amerikan doları cinsinden değerini öğrenmek istiyorum.",
+            "test_tool": "convert_currency",
+            "nearest_id": "TC_0152",
+            "nearest_query": "Boston şehrinin şu anki saat bilgisini öğrenmek istiyorum.",
+            "nearest_split": "development",
+            "similarity": 0.41890132732795504
+        },
+        {
+            "test_id": "TC_0094",
+            "test_query": "503 Japon yeninin Amerikan doları cinsinden değerini öğrenmek istiyorum.",
+            "test_tool": "convert_currency",
+            "nearest_id": "TC_0152",
+            "nearest_query": "Boston şehrinin şu anki saat bilgisini öğrenmek istiyorum.",
+            "nearest_split": "development",
+            "similarity": 0.41890132732795504
+        },
+        {
+            "test_id": "TC_0095",
+            "test_query": "504 Japon yeninin Amerikan doları cinsinden değerini öğrenmek istiyorum.",
+            "test_tool": "convert_currency",
+            "nearest_id": "TC_0152",
+            "nearest_query": "Boston şehrinin şu anki saat bilgisini öğrenmek istiyorum.",
+            "nearest_split": "development",
+            "similarity": 0.41890132732795504
+        },
+        {
+            "test_id": "TC_0096",
+            "test_query": "600 İsviçre frangını İngiliz sterlini olarak ifade et.",
+            "test_tool": "convert_currency",
+            "nearest_id": "TC_0081",
+            "nearest_query": "300 İngiliz sterlininin Türk lirası karşılığını hesapla.",
+            "nearest_split": "development",
+            "similarity": 0.4504067426070957
+        },
+        {
+            "test_id": "TC_0097",
+            "test_query": "601 İsviçre frangını İngiliz sterlini olarak ifade et.",
+            "test_tool": "convert_currency",
+            "nearest_id": "TC_0082",
+            "nearest_query": "301 İngiliz sterlininin Türk lirası karşılığını hesapla.",
+            "nearest_split": "development",
+            "similarity": 0.4511976611922674
+        },
+        {
+            "test_id": "TC_0098",
+            "test_query": "602 İsviçre frangını İngiliz sterlini olarak ifade et.",
+            "test_tool": "convert_currency",
+            "nearest_id": "TC_0083",
+            "nearest_query": "302 İngiliz sterlininin Türk lirası karşılığını hesapla.",
+            "nearest_split": "development",
+            "similarity": 0.4511976611922674
+        },
+        {
+            "test_id": "TC_0099",
+            "test_query": "603 İsviçre frangını İngiliz sterlini olarak ifade et.",
+            "test_tool": "convert_currency",
+            "nearest_id": "TC_0084",
+            "nearest_query": "303 İngiliz sterlininin Türk lirası karşılığını hesapla.",
+            "nearest_split": "development",
+            "similarity": 0.4511976611922674
+        },
+        {
+            "test_id": "TC_0100",
+            "test_query": "604 İsviçre frangını İngiliz sterlini olarak ifade et.",
+            "test_tool": "convert_currency",
+            "nearest_id": "TC_0085",
+            "nearest_query": "304 İngiliz sterlininin Türk lirası karşılığını hesapla.",
+            "nearest_split": "development",
+            "similarity": 0.4511976611922674
+        },
+        {
+            "test_id": "TC_0101",
+            "test_query": "Kanada'daki bir ürün 700 Kanada doları tutuyor. Euro karşılığını hesapla.",
+            "test_tool": "convert_currency",
+            "nearest_id": "TC_0081",
+            "nearest_query": "300 İngiliz sterlininin Türk lirası karşılığını hesapla.",
+            "nearest_split": "development",
+            "similarity": 0.3389272888673215
+        },
+        {
+            "test_id": "TC_0102",
+            "test_query": "Kanada'daki bir ürün 701 Kanada doları tutuyor. Euro karşılığını hesapla.",
+            "test_tool": "convert_currency",
+            "nearest_id": "TC_0082",
+            "nearest_query": "301 İngiliz sterlininin Türk lirası karşılığını hesapla.",
+            "nearest_split": "development",
+            "similarity": 0.3391538054482751
+        },
+        {
+            "test_id": "TC_0103",
+            "test_query": "Kanada'daki bir ürün 702 Kanada doları tutuyor. Euro karşılığını hesapla.",
+            "test_tool": "convert_currency",
+            "nearest_id": "TC_0083",
+            "nearest_query": "302 İngiliz sterlininin Türk lirası karşılığını hesapla.",
+            "nearest_split": "development",
+            "similarity": 0.3391538054482751
+        },
+        {
+            "test_id": "TC_0104",
+            "test_query": "Kanada'daki bir ürün 703 Kanada doları tutuyor. Euro karşılığını hesapla.",
+            "test_tool": "convert_currency",
+            "nearest_id": "TC_0084",
+            "nearest_query": "303 İngiliz sterlininin Türk lirası karşılığını hesapla.",
+            "nearest_split": "development",
+            "similarity": 0.3391538054482751
+        },
+        {
+            "test_id": "TC_0105",
+            "test_query": "Kanada'daki bir ürün 704 Kanada doları tutuyor. Euro karşılığını hesapla.",
+            "test_tool": "convert_currency",
+            "nearest_id": "TC_0085",
+            "nearest_query": "304 İngiliz sterlininin Türk lirası karşılığını hesapla.",
+            "nearest_split": "development",
+            "similarity": 0.3391538054482751
+        },
+        {
+            "test_id": "TC_0121",
+            "test_query": "31 santimetre uzunluğundaki bir nesne kaç milimetredir?",
+            "test_tool": "convert_unit",
+            "nearest_id": "TC_0106",
+            "nearest_query": "1 kilometre kaç metredir?",
+            "nearest_split": "example_pool",
+            "similarity": 0.5010872799549434
+        },
+        {
+            "test_id": "TC_0122",
+            "test_query": "32 santimetre uzunluğundaki bir nesne kaç milimetredir?",
+            "test_tool": "convert_unit",
+            "nearest_id": "TC_0106",
+            "nearest_query": "1 kilometre kaç metredir?",
+            "nearest_split": "example_pool",
+            "similarity": 0.5010872799549434
+        },
+        {
+            "test_id": "TC_0123",
+            "test_query": "33 santimetre uzunluğundaki bir nesne kaç milimetredir?",
+            "test_tool": "convert_unit",
+            "nearest_id": "TC_0106",
+            "nearest_query": "1 kilometre kaç metredir?",
+            "nearest_split": "example_pool",
+            "similarity": 0.5010872799549434
+        },
+        {
+            "test_id": "TC_0124",
+            "test_query": "34 santimetre uzunluğundaki bir nesne kaç milimetredir?",
+            "test_tool": "convert_unit",
+            "nearest_id": "TC_0106",
+            "nearest_query": "1 kilometre kaç metredir?",
+            "nearest_split": "example_pool",
+            "similarity": 0.5010872799549434
+        },
+        {
+            "test_id": "TC_0125",
+            "test_query": "35 santimetre uzunluğundaki bir nesne kaç milimetredir?",
+            "test_tool": "convert_unit",
+            "nearest_id": "TC_0106",
+            "nearest_query": "1 kilometre kaç metredir?",
+            "nearest_split": "example_pool",
+            "similarity": 0.5010872799549434
+        },
+        {
+            "test_id": "TC_0126",
+            "test_query": "41 saatlik çalışma süresini dakika olarak ifade et.",
+            "test_tool": "convert_unit",
+            "nearest_id": "TC_0223",
+            "nearest_query": "'Kahve içmek istiyorum.' ifadesini Almanca olarak yaz.",
+            "nearest_split": "development",
+            "similarity": 0.22590008448863624
+        },
+        {
+            "test_id": "TC_0127",
+            "test_query": "42 saatlik çalışma süresini dakika olarak ifade et.",
+            "test_tool": "convert_unit",
+            "nearest_id": "TC_0223",
+            "nearest_query": "'Kahve içmek istiyorum.' ifadesini Almanca olarak yaz.",
+            "nearest_split": "development",
+            "similarity": 0.22590008448863624
+        },
+        {
+            "test_id": "TC_0128",
+            "test_query": "43 saatlik çalışma süresini dakika olarak ifade et.",
+            "test_tool": "convert_unit",
+            "nearest_id": "TC_0223",
+            "nearest_query": "'Kahve içmek istiyorum.' ifadesini Almanca olarak yaz.",
+            "nearest_split": "development",
+            "similarity": 0.22590008448863624
+        },
+        {
+            "test_id": "TC_0129",
+            "test_query": "44 saatlik çalışma süresini dakika olarak ifade et.",
+            "test_tool": "convert_unit",
+            "nearest_id": "TC_0223",
+            "nearest_query": "'Kahve içmek istiyorum.' ifadesini Almanca olarak yaz.",
+            "nearest_split": "development",
+            "similarity": 0.22590008448863624
+        },
+        {
+            "test_id": "TC_0130",
+            "test_query": "45 saatlik çalışma süresini dakika olarak ifade et.",
+            "test_tool": "convert_unit",
+            "nearest_id": "TC_0223",
+            "nearest_query": "'Kahve içmek istiyorum.' ifadesini Almanca olarak yaz.",
+            "nearest_split": "development",
+            "similarity": 0.22590008448863624
+        },
+        {
+            "test_id": "TC_0131",
+            "test_query": "51 santigrat derecenin Fahrenheit karşılığını bul.",
+            "test_tool": "convert_unit",
+            "nearest_id": "TC_0081",
+            "nearest_query": "300 İngiliz sterlininin Türk lirası karşılığını hesapla.",
+            "nearest_split": "development",
+            "similarity": 0.2613847202570653
+        },
+        {
+            "test_id": "TC_0132",
+            "test_query": "52 santigrat derecenin Fahrenheit karşılığını bul.",
+            "test_tool": "convert_unit",
+            "nearest_id": "TC_0081",
+            "nearest_query": "300 İngiliz sterlininin Türk lirası karşılığını hesapla.",
+            "nearest_split": "development",
+            "similarity": 0.2613847202570653
+        },
+        {
+            "test_id": "TC_0133",
+            "test_query": "53 santigrat derecenin Fahrenheit karşılığını bul.",
+            "test_tool": "convert_unit",
+            "nearest_id": "TC_0081",
+            "nearest_query": "300 İngiliz sterlininin Türk lirası karşılığını hesapla.",
+            "nearest_split": "development",
+            "similarity": 0.2613847202570653
+        },
+        {
+            "test_id": "TC_0134",
+            "test_query": "54 santigrat derecenin Fahrenheit karşılığını bul.",
+            "test_tool": "convert_unit",
+            "nearest_id": "TC_0081",
+            "nearest_query": "300 İngiliz sterlininin Türk lirası karşılığını hesapla.",
+            "nearest_split": "development",
+            "similarity": 0.2613847202570653
+        },
+        {
+            "test_id": "TC_0135",
+            "test_query": "55 santigrat derecenin Fahrenheit karşılığını bul.",
+            "test_tool": "convert_unit",
+            "nearest_id": "TC_0081",
+            "nearest_query": "300 İngiliz sterlininin Türk lirası karşılığını hesapla.",
+            "nearest_split": "development",
+            "similarity": 0.2613847202570653
+        },
+        {
+            "test_id": "TC_0136",
+            "test_query": "Bir numunenin kütlesi 61 miligram. Bunu gram cinsinden göster.",
+            "test_tool": "convert_unit",
+            "nearest_id": "TC_0115",
+            "nearest_query": "15 kilogramı gram cinsinden yaz.",
+            "nearest_split": "development",
+            "similarity": 0.5087438394241873
+        },
+        {
+            "test_id": "TC_0137",
+            "test_query": "Bir numunenin kütlesi 62 miligram. Bunu gram cinsinden göster.",
+            "test_tool": "convert_unit",
+            "nearest_id": "TC_0115",
+            "nearest_query": "15 kilogramı gram cinsinden yaz.",
+            "nearest_split": "development",
+            "similarity": 0.5034291406380147
+        },
+        {
+            "test_id": "TC_0138",
+            "test_query": "Bir numunenin kütlesi 63 miligram. Bunu gram cinsinden göster.",
+            "test_tool": "convert_unit",
+            "nearest_id": "TC_0115",
+            "nearest_query": "15 kilogramı gram cinsinden yaz.",
+            "nearest_split": "development",
+            "similarity": 0.5087438394241873
+        },
+        {
+            "test_id": "TC_0139",
+            "test_query": "Bir numunenin kütlesi 64 miligram. Bunu gram cinsinden göster.",
+            "test_tool": "convert_unit",
+            "nearest_id": "TC_0115",
+            "nearest_query": "15 kilogramı gram cinsinden yaz.",
+            "nearest_split": "development",
+            "similarity": 0.5087438394241873
+        },
+        {
+            "test_id": "TC_0140",
+            "test_query": "Bir numunenin kütlesi 65 miligram. Bunu gram cinsinden göster.",
+            "test_tool": "convert_unit",
+            "nearest_id": "TC_0115",
+            "nearest_query": "15 kilogramı gram cinsinden yaz.",
+            "nearest_split": "development",
+            "similarity": 0.5087438394241873
+        },
+        {
+            "test_id": "TC_0156",
+            "test_query": "Oslo şehrindeki mevcut yerel saat nedir?",
+            "test_tool": "get_current_time",
+            "nearest_id": "TC_0148",
+            "nearest_query": "Pekin için güncel yerel saati getir.",
+            "nearest_split": "development",
+            "similarity": 0.3200721341658809
+        },
+        {
+            "test_id": "TC_0157",
+            "test_query": "Helsinki şehrindeki mevcut yerel saat nedir?",
+            "test_tool": "get_current_time",
+            "nearest_id": "TC_0148",
+            "nearest_query": "Pekin için güncel yerel saati getir.",
+            "nearest_split": "development",
+            "similarity": 0.31499598284546304
+        },
+        {
+            "test_id": "TC_0158",
+            "test_query": "Stockholm şehrindeki mevcut yerel saat nedir?",
+            "test_tool": "get_current_time",
+            "nearest_id": "TC_0148",
+            "nearest_query": "Pekin için güncel yerel saati getir.",
+            "nearest_split": "development",
+            "similarity": 0.32461999988297985
+        },
+        {
+            "test_id": "TC_0159",
+            "test_query": "Kopenhag şehrindeki mevcut yerel saat nedir?",
+            "test_tool": "get_current_time",
+            "nearest_id": "TC_0148",
+            "nearest_query": "Pekin için güncel yerel saati getir.",
+            "nearest_split": "development",
+            "similarity": 0.33952258229235915
+        },
+        {
+            "test_id": "TC_0160",
+            "test_query": "Reykjavik şehrindeki mevcut yerel saat nedir?",
+            "test_tool": "get_current_time",
+            "nearest_id": "TC_0148",
+            "nearest_query": "Pekin için güncel yerel saati getir.",
+            "nearest_split": "development",
+            "similarity": 0.31790548675507274
+        },
+        {
+            "test_id": "TC_0161",
+            "test_query": "Dubai şehrindeki arkadaşımı aramadan önce orada saatin kaç olduğunu öğren.",
+            "test_tool": "get_current_time",
+            "nearest_id": "TC_0144",
+            "nearest_query": "Roma şehrinde şu anda saat kaç?",
+            "nearest_split": "example_pool",
+            "similarity": 0.2531691099801012
+        },
+        {
+            "test_id": "TC_0162",
+            "test_query": "Doha şehrindeki arkadaşımı aramadan önce orada saatin kaç olduğunu öğren.",
+            "test_tool": "get_current_time",
+            "nearest_id": "TC_0144",
+            "nearest_query": "Roma şehrinde şu anda saat kaç?",
+            "nearest_split": "example_pool",
+            "similarity": 0.28704776587587494
+        },
+        {
+            "test_id": "TC_0163",
+            "test_query": "Riyad şehrindeki arkadaşımı aramadan önce orada saatin kaç olduğunu öğren.",
+            "test_tool": "get_current_time",
+            "nearest_id": "TC_0145",
+            "nearest_query": "Madrid şehrinde şu anda saat kaç?",
+            "nearest_split": "example_pool",
+            "similarity": 0.3019076011893754
+        },
+        {
+            "test_id": "TC_0164",
+            "test_query": "Maskat şehrindeki arkadaşımı aramadan önce orada saatin kaç olduğunu öğren.",
+            "test_tool": "get_current_time",
+            "nearest_id": "TC_0144",
+            "nearest_query": "Roma şehrinde şu anda saat kaç?",
+            "nearest_split": "example_pool",
+            "similarity": 0.2615980186842974
+        },
+        {
+            "test_id": "TC_0165",
+            "test_query": "Kuveyt şehrindeki arkadaşımı aramadan önce orada saatin kaç olduğunu öğren.",
+            "test_tool": "get_current_time",
+            "nearest_id": "TC_0144",
+            "nearest_query": "Roma şehrinde şu anda saat kaç?",
+            "nearest_split": "example_pool",
+            "similarity": 0.2605495562242787
+        },
+        {
+            "test_id": "TC_0166",
+            "test_query": "Sidney şehrinde şu an günün hangi saatinde olduklarını kontrol et.",
+            "test_tool": "get_current_time",
+            "nearest_id": "TC_0144",
+            "nearest_query": "Roma şehrinde şu anda saat kaç?",
+            "nearest_split": "example_pool",
+            "similarity": 0.339813792851573
+        },
+        {
+            "test_id": "TC_0167",
+            "test_query": "Melbourne şehrinde şu an günün hangi saatinde olduklarını kontrol et.",
+            "test_tool": "get_current_time",
+            "nearest_id": "TC_0144",
+            "nearest_query": "Roma şehrinde şu anda saat kaç?",
+            "nearest_split": "example_pool",
+            "similarity": 0.3382300086481584
+        },
+        {
+            "test_id": "TC_0168",
+            "test_query": "Perth şehrinde şu an günün hangi saatinde olduklarını kontrol et.",
+            "test_tool": "get_current_time",
+            "nearest_id": "TC_0144",
+            "nearest_query": "Roma şehrinde şu anda saat kaç?",
+            "nearest_split": "example_pool",
+            "similarity": 0.3443273702249619
+        },
+        {
+            "test_id": "TC_0169",
+            "test_query": "Brisbane şehrinde şu an günün hangi saatinde olduklarını kontrol et.",
+            "test_tool": "get_current_time",
+            "nearest_id": "TC_0142",
+            "nearest_query": "Paris şehrinde şu anda saat kaç?",
+            "nearest_split": "example_pool",
+            "similarity": 0.33544427468540394
+        },
+        {
+            "test_id": "TC_0170",
+            "test_query": "Adelaide şehrinde şu an günün hangi saatinde olduklarını kontrol et.",
+            "test_tool": "get_current_time",
+            "nearest_id": "TC_0144",
+            "nearest_query": "Roma şehrinde şu anda saat kaç?",
+            "nearest_split": "example_pool",
+            "similarity": 0.34852918071748684
+        },
+        {
+            "test_id": "TC_0171",
+            "test_query": "Toronto şehrindeki ekiple toplantı yapacağım. Oranın güncel yerel saatini getir.",
+            "test_tool": "get_current_time",
+            "nearest_id": "TC_0148",
+            "nearest_query": "Pekin için güncel yerel saati getir.",
+            "nearest_split": "development",
+            "similarity": 0.4869093548791436
+        },
+        {
+            "test_id": "TC_0172",
+            "test_query": "Vancouver şehrindeki ekiple toplantı yapacağım. Oranın güncel yerel saatini getir.",
+            "test_tool": "get_current_time",
+            "nearest_id": "TC_0148",
+            "nearest_query": "Pekin için güncel yerel saati getir.",
+            "nearest_split": "development",
+            "similarity": 0.48684832366722824
+        },
+        {
+            "test_id": "TC_0173",
+            "test_query": "Montreal şehrindeki ekiple toplantı yapacağım. Oranın güncel yerel saatini getir.",
+            "test_tool": "get_current_time",
+            "nearest_id": "TC_0148",
+            "nearest_query": "Pekin için güncel yerel saati getir.",
+            "nearest_split": "development",
+            "similarity": 0.4820641355758844
+        },
+        {
+            "test_id": "TC_0174",
+            "test_query": "Ottawa şehrindeki ekiple toplantı yapacağım. Oranın güncel yerel saatini getir.",
+            "test_tool": "get_current_time",
+            "nearest_id": "TC_0148",
+            "nearest_query": "Pekin için güncel yerel saati getir.",
+            "nearest_split": "development",
+            "similarity": 0.49424127538141027
+        },
+        {
+            "test_id": "TC_0175",
+            "test_query": "Calgary şehrindeki ekiple toplantı yapacağım. Oranın güncel yerel saatini getir.",
+            "test_tool": "get_current_time",
+            "nearest_id": "TC_0148",
+            "nearest_query": "Pekin için güncel yerel saati getir.",
+            "nearest_split": "development",
+            "similarity": 0.494721583450591
+        },
+        {
+            "test_id": "TC_0191",
+            "test_query": "Web üzerinden 'hidrojen yakıt hücreleri' başlığıyla araştırma yap.",
+            "test_tool": "search_web",
+            "nearest_id": "TC_0180",
+            "nearest_query": "İnternette 'bulut bilişim sistemleri' konusunu araştır.",
+            "nearest_split": "example_pool",
+            "similarity": 0.1579621630244931
+        },
+        {
+            "test_id": "TC_0192",
+            "test_query": "Web üzerinden 'rüzgâr türbinleri' başlığıyla araştırma yap.",
+            "test_tool": "search_web",
+            "nearest_id": "TC_0180",
+            "nearest_query": "İnternette 'bulut bilişim sistemleri' konusunu araştır.",
+            "nearest_split": "example_pool",
+            "similarity": 0.171553611619711
+        },
+        {
+            "test_id": "TC_0193",
+            "test_query": "Web üzerinden 'jeotermal enerji' başlığıyla araştırma yap.",
+            "test_tool": "search_web",
+            "nearest_id": "TC_0177",
+            "nearest_query": "İnternette 'güneş enerjisi teknolojileri' konusunu araştır.",
+            "nearest_split": "example_pool",
+            "similarity": 0.22461183523430747
+        },
+        {
+            "test_id": "TC_0194",
+            "test_query": "Web üzerinden 'karbon yakalama' başlığıyla araştırma yap.",
+            "test_tool": "search_web",
+            "nearest_id": "TC_0176",
+            "nearest_query": "İnternette 'yapay zekâ uygulamaları' konusunu araştır.",
+            "nearest_split": "example_pool",
+            "similarity": 0.12528342569534467
+        },
+        {
+            "test_id": "TC_0195",
+            "test_query": "Web üzerinden 'enerji depolama' başlığıyla araştırma yap.",
+            "test_tool": "search_web",
+            "nearest_id": "TC_0177",
+            "nearest_query": "İnternette 'güneş enerjisi teknolojileri' konusunu araştır.",
+            "nearest_split": "example_pool",
+            "similarity": 0.17745242559774155
+        },
+        {
+            "test_id": "TC_0196",
+            "test_query": "'hassas tarım' konusunda internette yayımlanan bilgileri bul.",
+            "test_tool": "search_web",
+            "nearest_id": "TC_0180",
+            "nearest_query": "İnternette 'bulut bilişim sistemleri' konusunu araştır.",
+            "nearest_split": "example_pool",
+            "similarity": 0.255613405333432
+        },
+        {
+            "test_id": "TC_0197",
+            "test_query": "'toprak erozyonu' konusunda internette yayımlanan bilgileri bul.",
+            "test_tool": "search_web",
+            "nearest_id": "TC_0180",
+            "nearest_query": "İnternette 'bulut bilişim sistemleri' konusunu araştır.",
+            "nearest_split": "example_pool",
+            "similarity": 0.2673494071288236
+        },
+        {
+            "test_id": "TC_0198",
+            "test_query": "'su tasarrufu' konusunda internette yayımlanan bilgileri bul.",
+            "test_tool": "search_web",
+            "nearest_id": "TC_0180",
+            "nearest_query": "İnternette 'bulut bilişim sistemleri' konusunu araştır.",
+            "nearest_split": "example_pool",
+            "similarity": 0.26760063520846905
+        },
+        {
+            "test_id": "TC_0199",
+            "test_query": "'biyolojik çeşitlilik' konusunda internette yayımlanan bilgileri bul.",
+            "test_tool": "search_web",
+            "nearest_id": "TC_0177",
+            "nearest_query": "İnternette 'güneş enerjisi teknolojileri' konusunu araştır.",
+            "nearest_split": "example_pool",
+            "similarity": 0.29340662069455
+        },
+        {
+            "test_id": "TC_0200",
+            "test_query": "'orman restorasyonu' konusunda internette yayımlanan bilgileri bul.",
+            "test_tool": "search_web",
+            "nearest_id": "TC_0180",
+            "nearest_query": "İnternette 'bulut bilişim sistemleri' konusunu araştır.",
+            "nearest_split": "example_pool",
+            "similarity": 0.24757382061275018
+        },
+        {
+            "test_id": "TC_0201",
+            "test_query": "Teknik bir araştırma yapıyorum. İnternette 'FPGA hızlandırıcıları' sorgusuyla arama yap.",
+            "test_tool": "search_web",
+            "nearest_id": "TC_0176",
+            "nearest_query": "İnternette 'yapay zekâ uygulamaları' konusunu araştır.",
+            "nearest_split": "example_pool",
+            "similarity": 0.32350864019667147
+        },
+        {
+            "test_id": "TC_0202",
+            "test_query": "Teknik bir araştırma yapıyorum. İnternette 'model kuantizasyonu' sorgusuyla arama yap.",
+            "test_tool": "search_web",
+            "nearest_id": "TC_0176",
+            "nearest_query": "İnternette 'yapay zekâ uygulamaları' konusunu araştır.",
+            "nearest_split": "example_pool",
+            "similarity": 0.2710410830436328
+        },
+        {
+            "test_id": "TC_0203",
+            "test_query": "Teknik bir araştırma yapıyorum. İnternette 'dağıtık eğitim' sorgusuyla arama yap.",
+            "test_tool": "search_web",
+            "nearest_id": "TC_0176",
+            "nearest_query": "İnternette 'yapay zekâ uygulamaları' konusunu araştır.",
+            "nearest_split": "example_pool",
+            "similarity": 0.2859636985491763
+        },
+        {
+            "test_id": "TC_0204",
+            "test_query": "Teknik bir araştırma yapıyorum. İnternette 'vektör veri tabanları' sorgusuyla arama yap.",
+            "test_tool": "search_web",
+            "nearest_id": "TC_0176",
+            "nearest_query": "İnternette 'yapay zekâ uygulamaları' konusunu araştır.",
+            "nearest_split": "example_pool",
+            "similarity": 0.29325466956509894
+        },
+        {
+            "test_id": "TC_0205",
+            "test_query": "Teknik bir araştırma yapıyorum. İnternette 'uç bilişim' sorgusuyla arama yap.",
+            "test_tool": "search_web",
+            "nearest_id": "TC_0180",
+            "nearest_query": "İnternette 'bulut bilişim sistemleri' konusunu araştır.",
+            "nearest_split": "example_pool",
+            "similarity": 0.3725389625376787
+        },
+        {
+            "test_id": "TC_0206",
+            "test_query": "Çevrimiçi araştırma için 'uzay teleskopları' ifadesini arama sorgusu olarak kullan.",
+            "test_tool": "search_web",
+            "nearest_id": "TC_0190",
+            "nearest_query": "'graf sinir ağları' konusuyla ilgili çevrimiçi kaynakları araştır.",
+            "nearest_split": "development",
+            "similarity": 0.2666924215456555
+        },
+        {
+            "test_id": "TC_0207",
+            "test_query": "Çevrimiçi araştırma için 'uydu haberleşmesi' ifadesini arama sorgusu olarak kullan.",
+            "test_tool": "search_web",
+            "nearest_id": "TC_0225",
+            "nearest_query": "'Bu soruyu anlamadım.' ifadesini Almanca olarak yaz.",
+            "nearest_split": "development",
+            "similarity": 0.2542334553930882
+        },
+        {
+            "test_id": "TC_0208",
+            "test_query": "Çevrimiçi araştırma için 'gezegen atmosferleri' ifadesini arama sorgusu olarak kullan.",
+            "test_tool": "search_web",
+            "nearest_id": "TC_0225",
+            "nearest_query": "'Bu soruyu anlamadım.' ifadesini Almanca olarak yaz.",
+            "nearest_split": "development",
+            "similarity": 0.24891819495755413
+        },
+        {
+            "test_id": "TC_0209",
+            "test_query": "Çevrimiçi araştırma için 'asteroit madenciliği' ifadesini arama sorgusu olarak kullan.",
+            "test_tool": "search_web",
+            "nearest_id": "TC_0225",
+            "nearest_query": "'Bu soruyu anlamadım.' ifadesini Almanca olarak yaz.",
+            "nearest_split": "development",
+            "similarity": 0.2616710235948398
+        },
+        {
+            "test_id": "TC_0210",
+            "test_query": "Çevrimiçi araştırma için 'uzay istasyonları' ifadesini arama sorgusu olarak kullan.",
+            "test_tool": "search_web",
+            "nearest_id": "TC_0190",
+            "nearest_query": "'graf sinir ağları' konusuyla ilgili çevrimiçi kaynakları araştır.",
+            "nearest_split": "development",
+            "similarity": 0.2574759403345454
+        },
+        {
+            "test_id": "TC_0226",
+            "test_query": "Şu ifadeyi Fransızca diline aktar: 'Yarın erken kalkacağım.'",
+            "test_tool": "translate",
+            "nearest_id": "TC_0215",
+            "nearest_query": "'Yarın seni arayacağım.' cümlesini İngilizce diline çevir.",
+            "nearest_split": "example_pool",
+            "similarity": 0.37914533465131134
+        },
+        {
+            "test_id": "TC_0227",
+            "test_query": "Şu ifadeyi Fransızca diline aktar: 'Bu şehir çok kalabalık.'",
+            "test_tool": "translate",
+            "nearest_id": "TC_0211",
+            "nearest_query": "'Bugün hava çok güzel.' cümlesini İngilizce diline çevir.",
+            "nearest_split": "example_pool",
+            "similarity": 0.21047491757522124
+        },
+        {
+            "test_id": "TC_0228",
+            "test_query": "Şu ifadeyi Fransızca diline aktar: 'Akşam yemek hazırlayacağım.'",
+            "test_tool": "translate",
+            "nearest_id": "TC_0215",
+            "nearest_query": "'Yarın seni arayacağım.' cümlesini İngilizce diline çevir.",
+            "nearest_split": "example_pool",
+            "similarity": 0.31579302035971596
+        },
+        {
+            "test_id": "TC_0229",
+            "test_query": "Şu ifadeyi Fransızca diline aktar: 'Yeni bir dil öğreniyorum.'",
+            "test_tool": "translate",
+            "nearest_id": "TC_0214",
+            "nearest_query": "'Yeni bir proje geliştiriyoruz.' cümlesini İngilizce diline çevir.",
+            "nearest_split": "example_pool",
+            "similarity": 0.27429086409912073
+        },
+        {
+            "test_id": "TC_0230",
+            "test_query": "Şu ifadeyi Fransızca diline aktar: 'Otobüs durağı nerede?'",
+            "test_tool": "translate",
+            "nearest_id": "TC_0215",
+            "nearest_query": "'Yarın seni arayacağım.' cümlesini İngilizce diline çevir.",
+            "nearest_split": "example_pool",
+            "similarity": 0.1461069984828794
+        },
+        {
+            "test_id": "TC_0231",
+            "test_query": "'Deniz kenarında yürüdük.' metninin İspanyolca çevirisini hazırla.",
+            "test_tool": "translate",
+            "nearest_id": "TC_0256",
+            "nearest_query": "'Tarım alanlarında damla sulama kullanıldı. Su tüketimi azaldı.' metnini ana düşüncesini koruyarak kısalt.",
+            "nearest_split": "development",
+            "similarity": 0.1359767421821634
+        },
+        {
+            "test_id": "TC_0232",
+            "test_query": "'Pencereyi açabilir misin?' metninin İspanyolca çevirisini hazırla.",
+            "test_tool": "translate",
+            "nearest_id": "TC_0318",
+            "nearest_query": "Alıcı: ogrenci3@example.com. Konu: 'Belge'. Mesaj: 'Belge hazırlandı.'. E-posta gönder.",
+            "nearest_split": "example_pool",
+            "similarity": 0.12576474010828978
+        },
+        {
+            "test_id": "TC_0233",
+            "test_query": "'Müzeyi ziyaret etmek istiyorum.' metninin İspanyolca çevirisini hazırla.",
+            "test_tool": "translate",
+            "nearest_id": "TC_0223",
+            "nearest_query": "'Kahve içmek istiyorum.' ifadesini Almanca olarak yaz.",
+            "nearest_split": "development",
+            "similarity": 0.2816384186774857
+        },
+        {
+            "test_id": "TC_0234",
+            "test_query": "'Bu hafta çok çalıştım.' metninin İspanyolca çevirisini hazırla.",
+            "test_tool": "translate",
+            "nearest_id": "TC_0211",
+            "nearest_query": "'Bugün hava çok güzel.' cümlesini İngilizce diline çevir.",
+            "nearest_split": "example_pool",
+            "similarity": 0.21793662348580395
+        },
+        {
+            "test_id": "TC_0235",
+            "test_query": "'Biletimi internetten aldım.' metninin İspanyolca çevirisini hazırla.",
+            "test_tool": "translate",
+            "nearest_id": "TC_0184",
+            "nearest_query": "'nesnelerin interneti' hakkında web kaynakları bul.",
+            "nearest_split": "development",
+            "similarity": 0.17249073573189277
+        },
+        {
+            "test_id": "TC_0236",
+            "test_query": "Akademik bir metin hazırlıyorum. 'Modelin performansı veri kalitesine bağlıdır.' cümlesini İngilizce diline çevir.",
+            "test_tool": "translate",
+            "nearest_id": "TC_0212",
+            "nearest_query": "'Kitap okumayı seviyorum.' cümlesini İngilizce diline çevir.",
+            "nearest_split": "example_pool",
+            "similarity": 0.5066620088761207
+        },
+        {
+            "test_id": "TC_0237",
+            "test_query": "Akademik bir metin hazırlıyorum. 'Deneyler kontrollü koşullarda yürütüldü.' cümlesini İngilizce diline çevir.",
+            "test_tool": "translate",
+            "nearest_id": "TC_0212",
+            "nearest_query": "'Kitap okumayı seviyorum.' cümlesini İngilizce diline çevir.",
+            "nearest_split": "example_pool",
+            "similarity": 0.49316948252776777
+        },
+        {
+            "test_id": "TC_0238",
+            "test_query": "Akademik bir metin hazırlıyorum. 'Araştırmanın kapsamı genişletilebilir.' cümlesini İngilizce diline çevir.",
+            "test_tool": "translate",
+            "nearest_id": "TC_0212",
+            "nearest_query": "'Kitap okumayı seviyorum.' cümlesini İngilizce diline çevir.",
+            "nearest_split": "example_pool",
+            "similarity": 0.47109822273019847
+        },
+        {
+            "test_id": "TC_0239",
+            "test_query": "Akademik bir metin hazırlıyorum. 'Sonuçlar bağımsız olarak doğrulanmalıdır.' cümlesini İngilizce diline çevir.",
+            "test_tool": "translate",
+            "nearest_id": "TC_0215",
+            "nearest_query": "'Yarın seni arayacağım.' cümlesini İngilizce diline çevir.",
+            "nearest_split": "example_pool",
+            "similarity": 0.5003826455874889
+        },
+        {
+            "test_id": "TC_0240",
+            "test_query": "Akademik bir metin hazırlıyorum. 'Sistem kaynak kullanımını azaltmaktadır.' cümlesini İngilizce diline çevir.",
+            "test_tool": "translate",
+            "nearest_id": "TC_0212",
+            "nearest_query": "'Kitap okumayı seviyorum.' cümlesini İngilizce diline çevir.",
+            "nearest_split": "example_pool",
+            "similarity": 0.46613077937540687
+        },
+        {
+            "test_id": "TC_0241",
+            "test_query": "Aşağıdaki akademik ifadeyi Türkçe diline aktar: 'The proposed method reduces computational cost.'",
+            "test_tool": "translate",
+            "nearest_id": "TC_0218",
+            "nearest_query": "Şu metnin Türkçe karşılığını yaz: 'The results are promising.'",
+            "nearest_split": "development",
+            "similarity": 0.2337382113095496
+        },
+        {
+            "test_id": "TC_0242",
+            "test_query": "Aşağıdaki akademik ifadeyi Türkçe diline aktar: 'The findings support the initial hypothesis.'",
+            "test_tool": "translate",
+            "nearest_id": "TC_0220",
+            "nearest_query": "Şu metnin Türkçe karşılığını yaz: 'The experiment was successful.'",
+            "nearest_split": "development",
+            "similarity": 0.20585675222365377
+        },
+        {
+            "test_id": "TC_0243",
+            "test_query": "Aşağıdaki akademik ifadeyi Türkçe diline aktar: 'The dataset contains balanced categories.'",
+            "test_tool": "translate",
+            "nearest_id": "TC_0216",
+            "nearest_query": "Şu metnin Türkçe karşılığını yaz: 'The system is ready.'",
+            "nearest_split": "development",
+            "similarity": 0.18937885153057135
+        },
+        {
+            "test_id": "TC_0244",
+            "test_query": "Aşağıdaki akademik ifadeyi Türkçe diline aktar: 'Further evaluation is necessary.'",
+            "test_tool": "translate",
+            "nearest_id": "TC_0254",
+            "nearest_query": "Aşağıdaki metnin kısa bir özetini çıkar: 'Fabrika enerji tüketimini azalttı. Üretim kapasitesi değişmedi.'",
+            "nearest_split": "development",
+            "similarity": 0.16771988366616364
+        },
+        {
+            "test_id": "TC_0245",
+            "test_query": "Aşağıdaki akademik ifadeyi Türkçe diline aktar: 'The architecture improves resource efficiency.'",
+            "test_tool": "translate",
+            "nearest_id": "TC_0216",
+            "nearest_query": "Şu metnin Türkçe karşılığını yaz: 'The system is ready.'",
+            "nearest_split": "development",
+            "similarity": 0.22319696414066761
+        },
+        {
+            "test_id": "TC_0261",
+            "test_query": "Bu parçayı kısa biçimde özetle: 'Köyde yeni bir sağlık merkezi açıldı. Bölge halkı hizmet almaya başladı.'",
+            "test_tool": "summarize",
+            "nearest_id": "TC_0247",
+            "nearest_query": "Şu metni özetle: 'Şirket yeni bir ürün geliştirdi. Ürün gelecek ay satışa çıkacak.'",
+            "nearest_split": "example_pool",
+            "similarity": 0.1678653422603869
+        },
+        {
+            "test_id": "TC_0262",
+            "test_query": "Bu parçayı kısa biçimde özetle: 'Parkta yürüyüş yolları yapıldı. Ziyaretçi sayısı arttı.'",
+            "test_tool": "summarize",
+            "nearest_id": "TC_0253",
+            "nearest_query": "Aşağıdaki metnin kısa bir özetini çıkar: 'Belediye bisiklet yollarını genişletti. Ulaşım seçenekleri arttı.'",
+            "nearest_split": "development",
+            "similarity": 0.24796455420628852
+        },
+        {
+            "test_id": "TC_0263",
+            "test_query": "Bu parçayı kısa biçimde özetle: 'Üreticiler organik tarıma geçti. Yeni sertifikalar aldı.'",
+            "test_tool": "summarize",
+            "nearest_id": "TC_0246",
+            "nearest_query": "Şu metni özetle: 'Okulda bilim şenliği düzenlendi. Öğrenciler projelerini sergiledi.'",
+            "nearest_split": "example_pool",
+            "similarity": 0.21675417538734257
+        },
+        {
+            "test_id": "TC_0264",
+            "test_query": "Bu parçayı kısa biçimde özetle: 'Spor salonu genişletildi. Yeni ekipmanlar yerleştirildi.'",
+            "test_tool": "summarize",
+            "nearest_id": "TC_0249",
+            "nearest_query": "Şu metni özetle: 'Kütüphane yenilendi. Çalışma alanları genişletildi.'",
+            "nearest_split": "example_pool",
+            "similarity": 0.3924731360752545
+        },
+        {
+            "test_id": "TC_0265",
+            "test_query": "Bu parçayı kısa biçimde özetle: 'Tiyatro yeni bir oyun hazırladı. Gösterimler haftaya başlayacak.'",
+            "test_tool": "summarize",
+            "nearest_id": "TC_0213",
+            "nearest_query": "'Toplantı saat üçte başlayacak.' cümlesini İngilizce diline çevir.",
+            "nearest_split": "example_pool",
+            "similarity": 0.20109349683569322
+        },
+        {
+            "test_id": "TC_0266",
+            "test_query": "Şu metindeki temel bilgileri özet halinde sun: 'Güneş panelleri okulun çatısına kuruldu. Elektrik giderleri düştü.'",
+            "test_tool": "summarize",
+            "nearest_id": "TC_0177",
+            "nearest_query": "İnternette 'güneş enerjisi teknolojileri' konusunu araştır.",
+            "nearest_split": "example_pool",
+            "similarity": 0.17138880935259093
+        },
+        {
+            "test_id": "TC_0267",
+            "test_query": "Şu metindeki temel bilgileri özet halinde sun: 'Deniz kirliliğini azaltmak için çalışmalar başladı. Gönüllüler kıyıları temizledi.'",
+            "test_tool": "summarize",
+            "nearest_id": "TC_0286",
+            "nearest_query": "Şu kayıttaki ad ve meslek bilgilerini belirle: 'Deniz meslek olarak mühendis unvanıyla çalışıyor.'",
+            "nearest_split": "development",
+            "similarity": 0.20349826191257256
+        },
+        {
+            "test_id": "TC_0268",
+            "test_query": "Şu metindeki temel bilgileri özet halinde sun: 'Yeni otobüs hatları açıldı. Ulaşım ağı genişletildi.'",
+            "test_tool": "summarize",
+            "nearest_id": "TC_0249",
+            "nearest_query": "Şu metni özetle: 'Kütüphane yenilendi. Çalışma alanları genişletildi.'",
+            "nearest_split": "example_pool",
+            "similarity": 0.33126375753850723
+        },
+        {
+            "test_id": "TC_0269",
+            "test_query": "Şu metindeki temel bilgileri özet halinde sun: 'Arşiv belgeleri dijitalleştirildi. Araştırmacıların erişimi kolaylaştı.'",
+            "test_tool": "summarize",
+            "nearest_id": "TC_0251",
+            "nearest_query": "Aşağıdaki metnin kısa bir özetini çıkar: 'Araştırmacılar yeni bir algoritma geliştirdi. Algoritma işlem süresini azalttı.'",
+            "nearest_split": "development",
+            "similarity": 0.23492466041445986
+        },
+        {
+            "test_id": "TC_0270",
+            "test_query": "Şu metindeki temel bilgileri özet halinde sun: 'Ormanlık alanda ağaçlandırma yapıldı. Yerel türler tercih edildi.'",
+            "test_tool": "summarize",
+            "nearest_id": "TC_0249",
+            "nearest_query": "Şu metni özetle: 'Kütüphane yenilendi. Çalışma alanları genişletildi.'",
+            "nearest_split": "example_pool",
+            "similarity": 0.1605948704840584
+        },
+        {
+            "test_id": "TC_0271",
+            "test_query": "Aşağıdaki araştırma metnini önemli noktalarını koruyarak özetle: 'Model üç farklı veri setinde değerlendirildi. İki veri setinde başarı arttı. Üçüncü veri setinde sonuç değişmedi.'",
+            "test_tool": "summarize",
+            "nearest_id": "TC_0254",
+            "nearest_query": "Aşağıdaki metnin kısa bir özetini çıkar: 'Fabrika enerji tüketimini azalttı. Üretim kapasitesi değişmedi.'",
+            "nearest_split": "development",
+            "similarity": 0.24574350346755527
+        },
+        {
+            "test_id": "TC_0272",
+            "test_query": "Aşağıdaki araştırma metnini önemli noktalarını koruyarak özetle: 'Deney sırasında sıcaklık sabit tutuldu. Basınç değiştirildi. Ölçümler düzenli aralıklarla kaydedildi.'",
+            "test_tool": "summarize",
+            "nearest_id": "TC_0258",
+            "nearest_query": "'Yazılım güncellendi. Bazı güvenlik açıkları giderildi.' metnini ana düşüncesini koruyarak kısalt.",
+            "nearest_split": "development",
+            "similarity": 0.2056943812146752
+        },
+        {
+            "test_id": "TC_0273",
+            "test_query": "Aşağıdaki araştırma metnini önemli noktalarını koruyarak özetle: 'Sistem yeni bir önbellek mekanizması kullanıyor. Yanıt süresi azaldı. Bellek tüketimi ise arttı.'",
+            "test_tool": "summarize",
+            "nearest_id": "TC_0256",
+            "nearest_query": "'Tarım alanlarında damla sulama kullanıldı. Su tüketimi azaldı.' metnini ana düşüncesini koruyarak kısalt.",
+            "nearest_split": "development",
+            "similarity": 0.33088672732849034
+        },
+        {
+            "test_id": "TC_0274",
+            "test_query": "Aşağıdaki araştırma metnini önemli noktalarını koruyarak özetle: 'Araştırmada iki yöntem karşılaştırıldı. İlk yöntem daha hızlıydı. İkinci yöntem daha doğru sonuç verdi.'",
+            "test_tool": "summarize",
+            "nearest_id": "TC_0179",
+            "nearest_query": "İnternette 'siber güvenlik yöntemleri' konusunu araştır.",
+            "nearest_split": "example_pool",
+            "similarity": 0.24229865847535945
+        },
+        {
+            "test_id": "TC_0275",
+            "test_query": "Aşağıdaki araştırma metnini önemli noktalarını koruyarak özetle: 'Veri temizleme işlemi uygulandı. Eksik kayıtlar çıkarıldı. Kalan kayıtlar yeniden düzenlendi.'",
+            "test_tool": "summarize",
+            "nearest_id": "TC_0251",
+            "nearest_query": "Aşağıdaki metnin kısa bir özetini çıkar: 'Araştırmacılar yeni bir algoritma geliştirdi. Algoritma işlem süresini azalttı.'",
+            "nearest_split": "development",
+            "similarity": 0.22430092623235517
+        },
+        {
+            "test_id": "TC_0276",
+            "test_query": "'Kuruluş yeni bir eğitim programı başlattı. Program altı hafta sürecek. Katılımcılar uygulamalı çalışmalar yapacak.' parçasının özünü koruyan kısa bir özet oluştur.",
+            "test_tool": "summarize",
+            "nearest_id": "TC_0251",
+            "nearest_query": "Aşağıdaki metnin kısa bir özetini çıkar: 'Araştırmacılar yeni bir algoritma geliştirdi. Algoritma işlem süresini azalttı.'",
+            "nearest_split": "development",
+            "similarity": 0.20805278050301798
+        },
+        {
+            "test_id": "TC_0277",
+            "test_query": "'Kargo sistemi yeniden tasarlandı. Teslimat süresi kısaldı. Müşterilere takip bilgisi sunuldu.' parçasının özünü koruyan kısa bir özet oluştur.",
+            "test_tool": "summarize",
+            "nearest_id": "TC_0255",
+            "nearest_query": "Aşağıdaki metnin kısa bir özetini çıkar: 'Hastane randevu sistemini yeniledi. Bekleme süreleri kısaldı.'",
+            "nearest_split": "development",
+            "similarity": 0.3345419451536667
+        },
+        {
+            "test_id": "TC_0278",
+            "test_query": "'Festival üç gün sürdü. Farklı şehirlerden sanatçılar katıldı. Etkinlikler açık alanlarda düzenlendi.' parçasının özünü koruyan kısa bir özet oluştur.",
+            "test_tool": "summarize",
+            "nearest_id": "TC_0260",
+            "nearest_query": "'Kurs çevrimiçi olarak düzenlendi. Katılım oranı yükseldi.' metnini ana düşüncesini koruyarak kısalt.",
+            "nearest_split": "development",
+            "similarity": 0.23937950254344323
+        },
+        {
+            "test_id": "TC_0279",
+            "test_query": "'Yeni sulama sistemi kuruldu. Çiftçiler eğitim aldı. Su kullanımının izlenmesi planlandı.' parçasının özünü koruyan kısa bir özet oluştur.",
+            "test_tool": "summarize",
+            "nearest_id": "TC_0256",
+            "nearest_query": "'Tarım alanlarında damla sulama kullanıldı. Su tüketimi azaldı.' metnini ana düşüncesini koruyarak kısalt.",
+            "nearest_split": "development",
+            "similarity": 0.36058837485509077
+        },
+        {
+            "test_id": "TC_0280",
+            "test_query": "'Gözlemevinde yeni teleskop kullanıldı. Daha ayrıntılı görüntüler elde edildi. Veriler araştırmacılarla paylaşıldı.' parçasının özünü koruyan kısa bir özet oluştur.",
+            "test_tool": "summarize",
+            "nearest_id": "TC_0251",
+            "nearest_query": "Aşağıdaki metnin kısa bir özetini çıkar: 'Araştırmacılar yeni bir algoritma geliştirdi. Algoritma işlem süresini azalttı.'",
+            "nearest_split": "development",
+            "similarity": 0.24495466563541704
+        },
+        {
+            "test_id": "TC_0296",
+            "test_query": "Aşağıdaki metinden proje ve calisan_sayisi alanlarını ayıkla: 'Atlas projesinde 12 çalışan görev alıyor.'",
+            "test_tool": "extract_information",
+            "nearest_id": "TC_0361",
+            "nearest_query": "Bir yazılım projesine isim öner.",
+            "nearest_split": "development",
+            "similarity": 0.2279160043793344
+        },
+        {
+            "test_id": "TC_0297",
+            "test_query": "Aşağıdaki metinden proje ve calisan_sayisi alanlarını ayıkla: 'Poyraz projesinde 18 çalışan görev alıyor.'",
+            "test_tool": "extract_information",
+            "nearest_id": "TC_0361",
+            "nearest_query": "Bir yazılım projesine isim öner.",
+            "nearest_split": "development",
+            "similarity": 0.2310433312942486
+        },
+        {
+            "test_id": "TC_0298",
+            "test_query": "Aşağıdaki metinden proje ve calisan_sayisi alanlarını ayıkla: 'Mavi projesinde 24 çalışan görev alıyor.'",
+            "test_tool": "extract_information",
+            "nearest_id": "TC_0361",
+            "nearest_query": "Bir yazılım projesine isim öner.",
+            "nearest_split": "development",
+            "similarity": 0.2274020741568296
+        },
+        {
+            "test_id": "TC_0299",
+            "test_query": "Aşağıdaki metinden proje ve calisan_sayisi alanlarını ayıkla: 'Ufuk projesinde 32 çalışan görev alıyor.'",
+            "test_tool": "extract_information",
+            "nearest_id": "TC_0361",
+            "nearest_query": "Bir yazılım projesine isim öner.",
+            "nearest_split": "development",
+            "similarity": 0.2335703135871347
+        },
+        {
+            "test_id": "TC_0300",
+            "test_query": "Aşağıdaki metinden proje ve calisan_sayisi alanlarını ayıkla: 'Kuzey projesinde 45 çalışan görev alıyor.'",
+            "test_tool": "extract_information",
+            "nearest_id": "TC_0361",
+            "nearest_query": "Bir yazılım projesine isim öner.",
+            "nearest_split": "development",
+            "similarity": 0.22955196273910095
+        },
+        {
+            "test_id": "TC_0301",
+            "test_query": "Şu etkinlik kaydındaki sehir ve tarih bilgilerini çıkar: 'Etkinlik Bolu şehrinde 2027-02-12 tarihinde düzenlenecek.'",
+            "test_tool": "extract_information",
+            "nearest_id": "TC_0015",
+            "nearest_query": "15 Ocak 2027 tarihinde Kars için hava nasıl olacak?",
+            "nearest_split": "development",
+            "similarity": 0.218443926252398
+        },
+        {
+            "test_id": "TC_0302",
+            "test_query": "Şu etkinlik kaydındaki sehir ve tarih bilgilerini çıkar: 'Etkinlik Rize şehrinde 2027-03-18 tarihinde düzenlenecek.'",
+            "test_tool": "extract_information",
+            "nearest_id": "TC_0015",
+            "nearest_query": "15 Ocak 2027 tarihinde Kars için hava nasıl olacak?",
+            "nearest_split": "development",
+            "similarity": 0.21714827515612983
+        },
+        {
+            "test_id": "TC_0303",
+            "test_query": "Şu etkinlik kaydındaki sehir ve tarih bilgilerini çıkar: 'Etkinlik Sinop şehrinde 2027-04-21 tarihinde düzenlenecek.'",
+            "test_tool": "extract_information",
+            "nearest_id": "TC_0015",
+            "nearest_query": "15 Ocak 2027 tarihinde Kars için hava nasıl olacak?",
+            "nearest_split": "development",
+            "similarity": 0.21735965795467893
+        },
+        {
+            "test_id": "TC_0304",
+            "test_query": "Şu etkinlik kaydındaki sehir ve tarih bilgilerini çıkar: 'Etkinlik Edirne şehrinde 2027-05-15 tarihinde düzenlenecek.'",
+            "test_tool": "extract_information",
+            "nearest_id": "TC_0015",
+            "nearest_query": "15 Ocak 2027 tarihinde Kars için hava nasıl olacak?",
+            "nearest_split": "development",
+            "similarity": 0.21998573303357397
+        },
+        {
+            "test_id": "TC_0305",
+            "test_query": "Şu etkinlik kaydındaki sehir ve tarih bilgilerini çıkar: 'Etkinlik Manisa şehrinde 2027-06-10 tarihinde düzenlenecek.'",
+            "test_tool": "extract_information",
+            "nearest_id": "TC_0015",
+            "nearest_query": "15 Ocak 2027 tarihinde Kars için hava nasıl olacak?",
+            "nearest_split": "development",
+            "similarity": 0.2139799111605285
+        },
+        {
+            "test_id": "TC_0306",
+            "test_query": "'Öğrenci MAT101 kodlu dersten 85 puan aldı.' kaydından yalnızca ders_kodu ve puan alanlarını belirle.",
+            "test_tool": "extract_information",
+            "nearest_id": "TC_0256",
+            "nearest_query": "'Tarım alanlarında damla sulama kullanıldı. Su tüketimi azaldı.' metnini ana düşüncesini koruyarak kısalt.",
+            "nearest_split": "development",
+            "similarity": 0.13670675775789357
+        },
+        {
+            "test_id": "TC_0307",
+            "test_query": "'Öğrenci FIZ102 kodlu dersten 72 puan aldı.' kaydından yalnızca ders_kodu ve puan alanlarını belirle.",
+            "test_tool": "extract_information",
+            "nearest_id": "TC_0295",
+            "nearest_query": "'Yazıcı ürününün satış fiyatı 6200 TL.' açıklamasından urun ve fiyat alanlarını elde et.",
+            "nearest_split": "development",
+            "similarity": 0.14051531061885986
+        },
+        {
+            "test_id": "TC_0308",
+            "test_query": "'Öğrenci KIM103 kodlu dersten 91 puan aldı.' kaydından yalnızca ders_kodu ve puan alanlarını belirle.",
+            "test_tool": "extract_information",
+            "nearest_id": "TC_0256",
+            "nearest_query": "'Tarım alanlarında damla sulama kullanıldı. Su tüketimi azaldı.' metnini ana düşüncesini koruyarak kısalt.",
+            "nearest_split": "development",
+            "similarity": 0.1413595627598596
+        },
+        {
+            "test_id": "TC_0309",
+            "test_query": "'Öğrenci BLG204 kodlu dersten 88 puan aldı.' kaydından yalnızca ders_kodu ve puan alanlarını belirle.",
+            "test_tool": "extract_information",
+            "nearest_id": "TC_0256",
+            "nearest_query": "'Tarım alanlarında damla sulama kullanıldı. Su tüketimi azaldı.' metnini ana düşüncesini koruyarak kısalt.",
+            "nearest_split": "development",
+            "similarity": 0.13763769663578246
+        },
+        {
+            "test_id": "TC_0310",
+            "test_query": "'Öğrenci IST205 kodlu dersten 76 puan aldı.' kaydından yalnızca ders_kodu ve puan alanlarını belirle.",
+            "test_tool": "extract_information",
+            "nearest_id": "TC_0256",
+            "nearest_query": "'Tarım alanlarında damla sulama kullanıldı. Su tüketimi azaldı.' metnini ana düşüncesini koruyarak kısalt.",
+            "nearest_split": "development",
+            "similarity": 0.1400321260386162
+        },
+        {
+            "test_id": "TC_0311",
+            "test_query": "Envanter sistemine aktarılmak üzere 'Depodaki A101 kodlu üründen 15 adet bulunuyor.' metnindeki urun_kodu ve stok alanlarını çıkar.",
+            "test_tool": "extract_information",
+            "nearest_id": "TC_0282",
+            "nearest_query": "'Ayşe adlı kişi Ankara şehrinde yaşıyor.' metninden ad ve sehir alanlarını çıkar.",
+            "nearest_split": "example_pool",
+            "similarity": 0.3416883564611258
+        },
+        {
+            "test_id": "TC_0312",
+            "test_query": "Envanter sistemine aktarılmak üzere 'Depodaki B202 kodlu üründen 28 adet bulunuyor.' metnindeki urun_kodu ve stok alanlarını çıkar.",
+            "test_tool": "extract_information",
+            "nearest_id": "TC_0281",
+            "nearest_query": "'Ahmet adlı kişi Konya şehrinde yaşıyor.' metninden ad ve sehir alanlarını çıkar.",
+            "nearest_split": "example_pool",
+            "similarity": 0.3441765715266522
+        },
+        {
+            "test_id": "TC_0313",
+            "test_query": "Envanter sistemine aktarılmak üzere 'Depodaki C303 kodlu üründen 37 adet bulunuyor.' metnindeki urun_kodu ve stok alanlarını çıkar.",
+            "test_tool": "extract_information",
+            "nearest_id": "TC_0281",
+            "nearest_query": "'Ahmet adlı kişi Konya şehrinde yaşıyor.' metninden ad ve sehir alanlarını çıkar.",
+            "nearest_split": "example_pool",
+            "similarity": 0.34412773439574795
+        },
+        {
+            "test_id": "TC_0314",
+            "test_query": "Envanter sistemine aktarılmak üzere 'Depodaki D404 kodlu üründen 42 adet bulunuyor.' metnindeki urun_kodu ve stok alanlarını çıkar.",
+            "test_tool": "extract_information",
+            "nearest_id": "TC_0281",
+            "nearest_query": "'Ahmet adlı kişi Konya şehrinde yaşıyor.' metninden ad ve sehir alanlarını çıkar.",
+            "nearest_split": "example_pool",
+            "similarity": 0.3443692517959761
+        },
+        {
+            "test_id": "TC_0315",
+            "test_query": "Envanter sistemine aktarılmak üzere 'Depodaki E505 kodlu üründen 56 adet bulunuyor.' metnindeki urun_kodu ve stok alanlarını çıkar.",
+            "test_tool": "extract_information",
+            "nearest_id": "TC_0281",
+            "nearest_query": "'Ahmet adlı kişi Konya şehrinde yaşıyor.' metninden ad ve sehir alanlarını çıkar.",
+            "nearest_split": "example_pool",
+            "similarity": 0.3473626642167232
+        },
+        {
+            "test_id": "TC_0331",
+            "test_query": "'proje1@example.com' adresine mesaj gönder. E-posta konusu 'Planlama', gövdesi 'Proje planı onaylandı.' olacak.",
+            "test_tool": "send_email",
+            "nearest_id": "TC_0323",
+            "nearest_query": "arastirma3@example.com adresine 'Rapor' konulu ve 'Rapor tamamlandı.' içerikli bir e-posta gönder.",
+            "nearest_split": "development",
+            "similarity": 0.30720684467456066
+        },
+        {
+            "test_id": "TC_0332",
+            "test_query": "'proje2@example.com' adresine mesaj gönder. E-posta konusu 'Teslimat', gövdesi 'Teslim tarihi belirlendi.' olacak.",
+            "test_tool": "send_email",
+            "nearest_id": "TC_0322",
+            "nearest_query": "arastirma2@example.com adresine 'Veri' konulu ve 'Veri seti güncellendi.' içerikli bir e-posta gönder.",
+            "nearest_split": "development",
+            "similarity": 0.3316473621804928
+        },
+        {
+            "test_id": "TC_0333",
+            "test_query": "'proje3@example.com' adresine mesaj gönder. E-posta konusu 'Bütçe', gövdesi 'Bütçe tablosu güncellendi.' olacak.",
+            "test_tool": "send_email",
+            "nearest_id": "TC_0322",
+            "nearest_query": "arastirma2@example.com adresine 'Veri' konulu ve 'Veri seti güncellendi.' içerikli bir e-posta gönder.",
+            "nearest_split": "development",
+            "similarity": 0.4076806165002679
+        },
+        {
+            "test_id": "TC_0334",
+            "test_query": "'proje4@example.com' adresine mesaj gönder. E-posta konusu 'Görev', gövdesi 'Görev dağılımı tamamlandı.' olacak.",
+            "test_tool": "send_email",
+            "nearest_id": "TC_0323",
+            "nearest_query": "arastirma3@example.com adresine 'Rapor' konulu ve 'Rapor tamamlandı.' içerikli bir e-posta gönder.",
+            "nearest_split": "development",
+            "similarity": 0.3919897360084371
+        },
+        {
+            "test_id": "TC_0335",
+            "test_query": "'proje5@example.com' adresine mesaj gönder. E-posta konusu 'Sunum', gövdesi 'Sunum dosyası hazır.' olacak.",
+            "test_tool": "send_email",
+            "nearest_id": "TC_0325",
+            "nearest_query": "arastirma5@example.com adresine 'Makale' konulu ve 'Makale taslağı hazır.' içerikli bir e-posta gönder.",
+            "nearest_split": "development",
+            "similarity": 0.36382584456503925
+        },
+        {
+            "test_id": "TC_0336",
+            "test_query": "Alıcı olarak etkinlik1@example.com adresini kullan. Konu 'Konferans' ve mesaj 'Konferans kaydı açıldı.' olacak şekilde e-postayı gönder.",
+            "test_tool": "send_email",
+            "nearest_id": "TC_0330",
+            "nearest_query": "Bir e-posta gönder. Alıcısı destek5@example.com, başlığı 'Kontrol', içeriği 'Kontroller tamamlandı.' olsun.",
+            "nearest_split": "development",
+            "similarity": 0.26604090720121026
+        },
+        {
+            "test_id": "TC_0337",
+            "test_query": "Alıcı olarak etkinlik2@example.com adresini kullan. Konu 'Seminer' ve mesaj 'Seminer cuma günü yapılacak.' olacak şekilde e-postayı gönder.",
+            "test_tool": "send_email",
+            "nearest_id": "TC_0319",
+            "nearest_query": "Alıcı: ogrenci4@example.com. Konu: 'Hatırlatma'. Mesaj: 'Yarın sınav yapılacak.'. E-posta gönder.",
+            "nearest_split": "example_pool",
+            "similarity": 0.3270248064475921
+        },
+        {
+            "test_id": "TC_0338",
+            "test_query": "Alıcı olarak etkinlik3@example.com adresini kullan. Konu 'Atölye' ve mesaj 'Atölye programı hazır.' olacak şekilde e-postayı gönder.",
+            "test_tool": "send_email",
+            "nearest_id": "TC_0321",
+            "nearest_query": "arastirma1@example.com adresine 'Deney' konulu ve 'Deney sonuçları hazır.' içerikli bir e-posta gönder.",
+            "nearest_split": "development",
+            "similarity": 0.3215570382344726
+        },
+        {
+            "test_id": "TC_0339",
+            "test_query": "Alıcı olarak etkinlik4@example.com adresini kullan. Konu 'Festival' ve mesaj 'Festival tarihi açıklandı.' olacak şekilde e-postayı gönder.",
+            "test_tool": "send_email",
+            "nearest_id": "TC_0323",
+            "nearest_query": "arastirma3@example.com adresine 'Rapor' konulu ve 'Rapor tamamlandı.' içerikli bir e-posta gönder.",
+            "nearest_split": "development",
+            "similarity": 0.28568588351979507
+        },
+        {
+            "test_id": "TC_0340",
+            "test_query": "Alıcı olarak etkinlik5@example.com adresini kullan. Konu 'Panel' ve mesaj 'Panel saat ikide başlayacak.' olacak şekilde e-postayı gönder.",
+            "test_tool": "send_email",
+            "nearest_id": "TC_0316",
+            "nearest_query": "Alıcı: ogrenci1@example.com. Konu: 'Toplantı'. Mesaj: 'Toplantı saat üçte başlayacak.'. E-posta gönder.",
+            "nearest_split": "example_pool",
+            "similarity": 0.3462491975394936
+        },
+        {
+            "test_id": "TC_0341",
+            "test_query": "E-posta gönderimini gerçekleştir: adres 'yonetim1@example.com', konu 'Toplantı notu', mesaj 'Toplantı kararları kaydedildi.'.",
+            "test_tool": "send_email",
+            "nearest_id": "TC_0316",
+            "nearest_query": "Alıcı: ogrenci1@example.com. Konu: 'Toplantı'. Mesaj: 'Toplantı saat üçte başlayacak.'. E-posta gönder.",
+            "nearest_split": "example_pool",
+            "similarity": 0.4661933803895537
+        },
+        {
+            "test_id": "TC_0342",
+            "test_query": "E-posta gönderimini gerçekleştir: adres 'yonetim2@example.com', konu 'İş takibi', mesaj 'Haftalık görevler tamamlandı.'.",
+            "test_tool": "send_email",
+            "nearest_id": "TC_0323",
+            "nearest_query": "arastirma3@example.com adresine 'Rapor' konulu ve 'Rapor tamamlandı.' içerikli bir e-posta gönder.",
+            "nearest_split": "development",
+            "similarity": 0.37188282630529257
+        },
+        {
+            "test_id": "TC_0343",
+            "test_query": "E-posta gönderimini gerçekleştir: adres 'yonetim3@example.com', konu 'Performans', mesaj 'Değerlendirme süreci başladı.'.",
+            "test_tool": "send_email",
+            "nearest_id": "TC_0324",
+            "nearest_query": "arastirma4@example.com adresine 'Analiz' konulu ve 'Analiz süreci başladı.' içerikli bir e-posta gönder.",
+            "nearest_split": "development",
+            "similarity": 0.40146084001037813
+        },
+        {
+            "test_id": "TC_0344",
+            "test_query": "E-posta gönderimini gerçekleştir: adres 'yonetim4@example.com', konu 'İzin', mesaj 'İzin talebi onaylandı.'.",
+            "test_tool": "send_email",
+            "nearest_id": "TC_0318",
+            "nearest_query": "Alıcı: ogrenci3@example.com. Konu: 'Belge'. Mesaj: 'Belge hazırlandı.'. E-posta gönder.",
+            "nearest_split": "example_pool",
+            "similarity": 0.3114649950027063
+        },
+        {
+            "test_id": "TC_0345",
+            "test_query": "E-posta gönderimini gerçekleştir: adres 'yonetim5@example.com', konu 'Eğitim', mesaj 'Eğitim programı yayımlandı.'.",
+            "test_tool": "send_email",
+            "nearest_id": "TC_0327",
+            "nearest_query": "Bir e-posta gönder. Alıcısı destek2@example.com, başlığı 'Güncelleme', içeriği 'Yeni sürüm yayımlandı.' olsun.",
+            "nearest_split": "development",
+            "similarity": 0.29544966535275374
+        },
+        {
+            "test_id": "TC_0346",
+            "test_query": "Bilgilendirme e-postasını lojistik1@example.com adresine gönder. Başlık 'Sipariş' olsun ve mesaj alanına 'Sipariş hazırlanıyor.' yaz.",
+            "test_tool": "send_email",
+            "nearest_id": "TC_0321",
+            "nearest_query": "arastirma1@example.com adresine 'Deney' konulu ve 'Deney sonuçları hazır.' içerikli bir e-posta gönder.",
+            "nearest_split": "development",
+            "similarity": 0.29326031253084556
+        },
+        {
+            "test_id": "TC_0347",
+            "test_query": "Bilgilendirme e-postasını lojistik2@example.com adresine gönder. Başlık 'Kargo' olsun ve mesaj alanına 'Paket gönderildi.' yaz.",
+            "test_tool": "send_email",
+            "nearest_id": "TC_0322",
+            "nearest_query": "arastirma2@example.com adresine 'Veri' konulu ve 'Veri seti güncellendi.' içerikli bir e-posta gönder.",
+            "nearest_split": "development",
+            "similarity": 0.32960382836771823
+        },
+        {
+            "test_id": "TC_0348",
+            "test_query": "Bilgilendirme e-postasını lojistik3@example.com adresine gönder. Başlık 'Depo' olsun ve mesaj alanına 'Stok kontrolü tamamlandı.' yaz.",
+            "test_tool": "send_email",
+            "nearest_id": "TC_0330",
+            "nearest_query": "Bir e-posta gönder. Alıcısı destek5@example.com, başlığı 'Kontrol', içeriği 'Kontroller tamamlandı.' olsun.",
+            "nearest_split": "development",
+            "similarity": 0.41916093239697394
+        },
+        {
+            "test_id": "TC_0349",
+            "test_query": "Bilgilendirme e-postasını lojistik4@example.com adresine gönder. Başlık 'Sevkiyat' olsun ve mesaj alanına 'Araç yola çıktı.' yaz.",
+            "test_tool": "send_email",
+            "nearest_id": "TC_0324",
+            "nearest_query": "arastirma4@example.com adresine 'Analiz' konulu ve 'Analiz süreci başladı.' içerikli bir e-posta gönder.",
+            "nearest_split": "development",
+            "similarity": 0.29078647797025176
+        },
+        {
+            "test_id": "TC_0350",
+            "test_query": "Bilgilendirme e-postasını lojistik5@example.com adresine gönder. Başlık 'Teslim' olsun ve mesaj alanına 'Ürün teslim edildi.' yaz.",
+            "test_tool": "send_email",
+            "nearest_id": "TC_0322",
+            "nearest_query": "arastirma2@example.com adresine 'Veri' konulu ve 'Veri seti güncellendi.' içerikli bir e-posta gönder.",
+            "nearest_split": "development",
+            "similarity": 0.2898995899311223
+        },
+        {
+            "test_id": "TC_0366",
+            "test_query": "Günaydın, umarım güzel bir gün geçirirsin.",
+            "test_tool": "no_tool",
+            "nearest_id": "TC_0211",
+            "nearest_query": "'Bugün hava çok güzel.' cümlesini İngilizce diline çevir.",
+            "nearest_split": "example_pool",
+            "similarity": 0.17222438249122327
+        },
+        {
+            "test_id": "TC_0367",
+            "test_query": "Sabırlı olmak ne anlama gelir?",
+            "test_tool": "no_tool",
+            "nearest_id": "TC_0358",
+            "nearest_query": "Empati kurmak neden önemlidir?",
+            "nearest_split": "development",
+            "similarity": 0.16652678784448283
+        },
+        {
+            "test_id": "TC_0368",
+            "test_query": "Bir çocuk masalı oluştur.",
+            "test_tool": "no_tool",
+            "nearest_id": "TC_0353",
+            "nearest_query": "Dostluk hakkında bir şiir yaz.",
+            "nearest_split": "example_pool",
+            "similarity": 0.08658051783072251
+        },
+        {
+            "test_id": "TC_0369",
+            "test_query": "Hayal gücü hakkında kısa bir paragraf yaz.",
+            "test_tool": "no_tool",
+            "nearest_id": "TC_0353",
+            "nearest_query": "Dostluk hakkında bir şiir yaz.",
+            "nearest_split": "example_pool",
+            "similarity": 0.34841110088431376
+        },
+        {
+            "test_id": "TC_0370",
+            "test_query": "Bana eğlenceli bir bilmece uydur.",
+            "test_tool": "no_tool",
+            "nearest_id": "TC_0359",
+            "nearest_query": "Bana bir bilim kurgu hikâyesi yaz.",
+            "nearest_split": "development",
+            "similarity": 0.29014131857664394
+        },
+        {
+            "test_id": "TC_0371",
+            "test_query": "İşletim sisteminin temel görevleri nelerdir?",
+            "test_tool": "no_tool",
+            "nearest_id": "TC_0360",
+            "nearest_query": "Düzenli çalışmanın faydaları nelerdir?",
+            "nearest_split": "development",
+            "similarity": 0.24059542669019846
+        },
+        {
+            "test_id": "TC_0372",
+            "test_query": "Açık kaynak yazılım ne demektir?",
+            "test_tool": "no_tool",
+            "nearest_id": "TC_0357",
+            "nearest_query": "Algoritma ne demektir?",
+            "nearest_split": "development",
+            "similarity": 0.5192436109072154
+        },
+        {
+            "test_id": "TC_0373",
+            "test_query": "Bilgisayar ağlarının temel mantığını açıkla.",
+            "test_tool": "no_tool",
+            "nearest_id": "TC_0354",
+            "nearest_query": "Bilgisayar nedir?",
+            "nearest_split": "example_pool",
+            "similarity": 0.366038787822966
+        },
+        {
+            "test_id": "TC_0374",
+            "test_query": "Bir programlama dili nasıl çalışır?",
+            "test_tool": "no_tool",
+            "nearest_id": "TC_0362",
+            "nearest_query": "Nesne yönelimli programlamayı açıkla.",
+            "nearest_split": "development",
+            "similarity": 0.3401620058317224
+        },
+        {
+            "test_id": "TC_0375",
+            "test_query": "Yapay sinir ağlarının temel çalışma mantığını anlat.",
+            "test_tool": "no_tool",
+            "nearest_id": "TC_0190",
+            "nearest_query": "'graf sinir ağları' konusuyla ilgili çevrimiçi kaynakları araştır.",
+            "nearest_split": "development",
+            "similarity": 0.27300092203994214
+        },
+        {
+            "test_id": "TC_0376",
+            "test_query": "Bir toplantı için açılış konuşması yaz.",
+            "test_tool": "no_tool",
+            "nearest_id": "TC_0316",
+            "nearest_query": "Alıcı: ogrenci1@example.com. Konu: 'Toplantı'. Mesaj: 'Toplantı saat üçte başlayacak.'. E-posta gönder.",
+            "nearest_split": "example_pool",
+            "similarity": 0.2533162832388444
+        },
+        {
+            "test_id": "TC_0377",
+            "test_query": "Arkadaşıma doğum günü mesajı hazırla.",
+            "test_tool": "no_tool",
+            "nearest_id": "TC_0318",
+            "nearest_query": "Alıcı: ogrenci3@example.com. Konu: 'Belge'. Mesaj: 'Belge hazırlandı.'. E-posta gönder.",
+            "nearest_split": "example_pool",
+            "similarity": 0.2272414215319749
+        },
+        {
+            "test_id": "TC_0378",
+            "test_query": "Bir mobil uygulama için tanıtım metni oluştur.",
+            "test_tool": "no_tool",
+            "nearest_id": "TC_0176",
+            "nearest_query": "İnternette 'yapay zekâ uygulamaları' konusunu araştır.",
+            "nearest_split": "example_pool",
+            "similarity": 0.2235059554777811
+        },
+        {
+            "test_id": "TC_0379",
+            "test_query": "Kütüphane için yaratıcı bir slogan öner.",
+            "test_tool": "no_tool",
+            "nearest_id": "TC_0365",
+            "nearest_query": "Bana yaratıcı bir slogan üret.",
+            "nearest_split": "development",
+            "similarity": 0.5906722846133466
+        },
+        {
+            "test_id": "TC_0380",
+            "test_query": "Bir öğretmene teşekkür mesajı taslağı hazırla.",
+            "test_tool": "no_tool",
+            "nearest_id": "TC_0355",
+            "nearest_query": "Teşekkür ederim.",
+            "nearest_split": "example_pool",
+            "similarity": 0.3491616217187292
+        },
+        {
+            "test_id": "TC_0381",
+            "test_query": "Hava tahmini kavramını açıkla.",
+            "test_tool": "no_tool",
+            "nearest_id": "TC_0356",
+            "nearest_query": "Veri tabanı kavramını açıkla.",
+            "nearest_split": "development",
+            "similarity": 0.6033914307067231
+        },
+        {
+            "test_id": "TC_0382",
+            "test_query": "Döviz kuru ne anlama gelir?",
+            "test_tool": "no_tool",
+            "nearest_id": "TC_0225",
+            "nearest_query": "'Bu soruyu anlamadım.' ifadesini Almanca olarak yaz.",
+            "nearest_split": "development",
+            "similarity": 0.16042920775915143
+        },
+        {
+            "test_id": "TC_0383",
+            "test_query": "Saat dilimleri neden vardır?",
+            "test_tool": "no_tool",
+            "nearest_id": "TC_0364",
+            "nearest_query": "Takım çalışması neden önemlidir?",
+            "nearest_split": "development",
+            "similarity": 0.18533891760831095
+        },
+        {
+            "test_id": "TC_0384",
+            "test_query": "Metin özetleme nedir?",
+            "test_tool": "no_tool",
+            "nearest_id": "TC_0354",
+            "nearest_query": "Bilgisayar nedir?",
+            "nearest_split": "example_pool",
+            "similarity": 0.22944317148228305
+        },
+        {
+            "test_id": "TC_0385",
+            "test_query": "E-posta protokollerinin temel çalışma mantığını anlat.",
+            "test_tool": "no_tool",
+            "nearest_id": "TC_0364",
+            "nearest_query": "Takım çalışması neden önemlidir?",
+            "nearest_split": "development",
+            "similarity": 0.15670947501062296
+        }
+    ],
+    "limitations": [
+        "Lexical similarity only",
+        "Unseen ngrams are ignored",
+        "Synthetic template-based dataset",
+        "Low similarity does not prove absence of leakage"
+    ],
+    "dataset_version": "1.0",
+    "dataset_sha256": "913863fd3d70acfa964329f0c3a3deee8fff415c78399937e657a5152fd156de"
+}

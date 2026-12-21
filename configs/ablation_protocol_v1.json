@@ -1,0 +1,225 @@
+{
+  "protocol_version": "1.0",
+  "architecture_version": "1.0",
+  "created_at": "2026-12-14T16:11:13.136460+00:00",
+  "status": "frozen",
+  "model": {
+    "name": "BILGEM-AI/Bilge-9B-base",
+    "precision": "NF4",
+    "quantization": {
+      "load_in_4bit": true,
+      "bnb_4bit_quant_type": "nf4",
+      "bnb_4bit_compute_dtype": "bfloat16",
+      "bnb_4bit_use_double_quant": false
+    },
+    "gpu": "NVIDIA L4",
+    "library_versions": {
+      "torch_version": "2.14.1+cu130",
+      "transformers_version": "5.24.1",
+      "accelerate_version": "1.16.0",
+      "bitsandbytes_version": "0.50.2",
+      "lm_format_enforcer_version": "0.11.3"
+    }
+  },
+  "integrity": {
+    "hybrid_sha256": "a4aa8c1f32f03b6ee0b1766c1c750d27f344222cff74c3d8f24a453b8c54a3b2",
+    "baseline_sha256": "b2f57cf03b2e6f82a20519a3f9b97d37b6859e8bb70dd7fbd4b52a7e4f908331",
+    "selection_dataset_sha256": "de5c70f42566c54dff8f4df0b8bbc85ef456c063e87ea3ad6c436f60ecb9fb34",
+    "calling_dataset_sha256": "913863fd3d70acfa964329f0c3a3deee8fff415c78399937e657a5152fd156de",
+    "reference_report_sha256": {
+      "nf4_hybrid_tool_selection_test.json": "85d0b0fd0734c12f3e28168e6aad5c8e8b7eea1fde649efa393bcd3695f625a1",
+      "nf4_hybrid_agent_end_to_end_test.json": "2d7ee9cd1d9de48878b11b76d026acda15597e19cb51aee313b289a56691a2fc"
+    }
+  },
+  "reference_configuration": {
+    "retrieval_analyzer": "char",
+    "retrieval_ngram_range": [
+      3,
+      5
+    ],
+    "retrieval_sublinear_tf": true,
+    "retrieval_top_k": 3,
+    "mandatory_no_tool": true,
+    "selection_method": "restricted_next_token_logits",
+    "hybrid_alpha": 0.75,
+    "few_shot_k": 3,
+    "repetition_penalty": 1.0,
+    "json_stopping": true,
+    "adaptive_constrained_fallback": true,
+    "source_grounded_correction": true,
+    "max_new_tokens": 256,
+    "do_sample": false,
+    "seed": 42
+  },
+  "evaluation": {
+    "selection_samples": 330,
+    "end_to_end_samples": 220,
+    "split": "test",
+    "selection_primary_metric": "accuracy",
+    "end_to_end_primary_metric": "semantic_call_accuracy",
+    "secondary_metrics": [
+      "candidate_recall",
+      "tool_selection_accuracy",
+      "json_validity",
+      "schema_compliance",
+      "strict_call_accuracy",
+      "conditional_semantic_argument_accuracy",
+      "mean_latency_seconds",
+      "median_latency_seconds",
+      "p95_latency_seconds",
+      "peak_vram_gib",
+      "generated_tokens",
+      "fallback_count",
+      "correction_count"
+    ],
+    "statistical_test": "Exact McNemar",
+    "multiple_testing_correction": "Holm",
+    "alpha": 0.05,
+    "paired_by": "sample_id",
+    "multiple_testing_families": {
+      "selection": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A9"
+      ],
+      "end_to_end": [
+        "A5",
+        "A6",
+        "A7",
+        "A8",
+        "A10"
+      ]
+    }
+  },
+  "variants": [
+    {
+      "id": "A0",
+      "name": "full_hybrid",
+      "task": "both",
+      "execution": "existing_reference",
+      "changes": {}
+    },
+    {
+      "id": "A1",
+      "name": "without_candidate_filtering",
+      "task": "selection",
+      "execution": "gpu",
+      "changes": {
+        "retrieval_top_k": 11
+      }
+    },
+    {
+      "id": "A2",
+      "name": "without_logit_selection",
+      "task": "selection",
+      "execution": "gpu",
+      "changes": {
+        "selection_method": "greedy_generated_label",
+        "selection_max_new_tokens": 20,
+        "selection_repetition_penalty": 1.0,
+        "model_score": "one_hot_generated_label",
+        "invalid_label_policy": "incorrect_selection"
+      }
+    },
+    {
+      "id": "A3",
+      "name": "without_retrieval_scoring",
+      "task": "selection",
+      "execution": "offline_replay",
+      "changes": {
+        "hybrid_alpha": 1.0
+      }
+    },
+    {
+      "id": "A4",
+      "name": "without_mandatory_no_tool",
+      "task": "selection",
+      "execution": "gpu",
+      "changes": {
+        "mandatory_no_tool": false
+      }
+    },
+    {
+      "id": "A5",
+      "name": "without_few_shot",
+      "task": "end_to_end",
+      "execution": "gpu",
+      "changes": {
+        "few_shot_k": 0
+      }
+    },
+    {
+      "id": "A6",
+      "name": "without_json_stopping",
+      "task": "end_to_end",
+      "execution": "gpu",
+      "changes": {
+        "json_stopping": false
+      }
+    },
+    {
+      "id": "A7",
+      "name": "without_constrained_fallback",
+      "task": "end_to_end",
+      "execution": "offline_replay",
+      "changes": {
+        "adaptive_constrained_fallback": false
+      }
+    },
+    {
+      "id": "A8",
+      "name": "without_source_correction",
+      "task": "end_to_end",
+      "execution": "offline_replay",
+      "changes": {
+        "source_grounded_correction": false
+      }
+    },
+    {
+      "id": "A9",
+      "name": "retrieval_only",
+      "task": "selection",
+      "execution": "offline_replay",
+      "changes": {
+        "hybrid_alpha": 0.0
+      }
+    },
+    {
+      "id": "A10",
+      "name": "repetition_penalty_control",
+      "task": "end_to_end",
+      "execution": "gpu",
+      "changes": {
+        "repetition_penalty": 1.1
+      }
+    }
+  ],
+  "execution_policy": {
+    "checkpoint_interval": 5,
+    "warmup_split": "example_pool",
+    "resume_from_checkpoint": true,
+    "preserve_original_reports": true,
+    "modify_frozen_architecture": false,
+    "test_set_tuning": false,
+    "new_training": false,
+    "new_methods": false,
+    "offline_latency_measurement": false,
+    "offline_memory_measurement": false,
+    "gpu_reference_revalidation": true
+  },
+  "limitations": [
+    "Ablation is restricted to NF4 precision.",
+    "Protocol defined after the main test results were observed.",
+    "Results are exploratory rather than preregistered.",
+    "Synthetic template-based test datasets.",
+    "Samples may not be statistically independent.",
+    "Offline replay cannot establish runtime improvements.",
+    "A2 replaces probabilistic model scores with categorical scores.",
+    "A9 retains the original candidate set and tie-breaking order.",
+    "A7 measures the contribution of the adaptive fallback as a whole.",
+    "No actual external tool execution.",
+    "No equivalence claim from non-significant differences."
+  ]
+}

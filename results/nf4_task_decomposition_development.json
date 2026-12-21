@@ -1,0 +1,3809 @@
+{
+    "timestamp": "2026-12-12T12:25:02.570545+00:00",
+    "model": "BILGEM-AI/Bilge-9B-base",
+    "precision": "NF4",
+    "method": "task_decomposition",
+    "split": "development",
+    "dataset_sha256": "de5c70f42566c54dff8f4df0b8bbc85ef456c063e87ea3ad6c436f60ecb9fb34",
+    "stages": [
+        "intent_extraction",
+        "hybrid_tool_selection"
+    ],
+    "base_method": "retrieval_v3_fixed_hybrid",
+    "alpha": 0.75,
+    "intent_max_new_tokens": 32,
+    "do_sample": false,
+    "candidate_expansion": false,
+    "total_questions": 110,
+    "correct_answers": 98,
+    "accuracy": 0.8909090909090909,
+    "fixed_errors": 3,
+    "introduced_errors": 3,
+    "net_improvement": 0,
+    "mean_model_latency_seconds": 0.7350557863909919,
+    "mean_intent_generated_tokens": 8.645454545454545,
+    "results": [
+        {
+            "id": "TS_0011",
+            "query": "Adana'nın güncel hava durumunu getir.",
+            "expected_tool": "get_weather",
+            "intent": {
+                "intent": "Hava durumu bilgisini sağlamak.",
+                "raw_text": "Hava durumu bilgisini sağlamak.",
+                "generated_tokens": 6,
+                "elapsed_seconds": 0.4501878980008769
+            },
+            "initial_prediction": "get_weather",
+            "initial_correct": true,
+            "predicted_tool": "get_weather",
+            "correct": true,
+            "option_map": {
+                "A": "search_web",
+                "B": "no_tool",
+                "C": "get_weather",
+                "D": "get_current_time"
+            },
+            "hybrid_scores": {
+                "A": 0.14408531008507935,
+                "B": 0.008204416860142482,
+                "C": 0.753783300207711,
+                "D": 0.09392690544259578
+            },
+            "candidate_probabilities": {
+                "A": 0.11662924289703369,
+                "B": 0.0058066281490027905,
+                "C": 0.8617799878120422,
+                "D": 0.01578405126929283
+            },
+            "selection_latency_seconds": 0.09378367299905221,
+            "model_latency_seconds": 0.5439715709999291
+        },
+        {
+            "id": "TS_0012",
+            "query": "Eskişehir'de yarın kaç derece olacak?",
+            "expected_tool": "get_weather",
+            "intent": {
+                "intent": "Yarınki hava durumu bilgisini öğrenmek.",
+                "raw_text": "Yarınki hava durumu bilgisini öğrenmek.",
+                "generated_tokens": 8,
+                "elapsed_seconds": 0.6050050480007485
+            },
+            "initial_prediction": "get_weather",
+            "initial_correct": true,
+            "predicted_tool": "get_weather",
+            "correct": true,
+            "option_map": {
+                "A": "extract_information",
+                "B": "no_tool",
+                "C": "translate",
+                "D": "get_weather"
+            },
+            "hybrid_scores": {
+                "A": 0.09973931506538351,
+                "B": 0.0897933473879722,
+                "C": 0.04795628858117881,
+                "D": 0.7625110234705099
+            },
+            "candidate_probabilities": {
+                "A": 0.041772566735744476,
+                "B": 0.1135496124625206,
+                "C": 0.005653302650898695,
+                "D": 0.8390244841575623
+            },
+            "selection_latency_seconds": 0.0894992520006781,
+            "model_latency_seconds": 0.6945043000014266
+        },
+        {
+            "id": "TS_0013",
+            "query": "Mersin'de yağış ihtimali nedir?",
+            "expected_tool": "get_weather",
+            "intent": {
+                "intent": "Hava durumu bilgisi almak.",
+                "raw_text": "Hava durumu bilgisi almak.",
+                "generated_tokens": 6,
+                "elapsed_seconds": 0.45124367700009316
+            },
+            "initial_prediction": "get_weather",
+            "initial_correct": true,
+            "predicted_tool": "get_weather",
+            "correct": true,
+            "option_map": {
+                "A": "get_weather",
+                "B": "no_tool",
+                "C": "extract_information"
+            },
+            "hybrid_scores": {
+                "A": 0.7681902704406969,
+                "B": 0.15440733359798198,
+                "C": 0.07740241272512743
+            },
+            "candidate_probabilities": {
+                "A": 0.9094430208206177,
+                "B": 0.04527850076556206,
+                "C": 0.04527850076556206
+            },
+            "selection_latency_seconds": 0.09065938599997025,
+            "model_latency_seconds": 0.5419030630000634
+        },
+        {
+            "id": "TS_0014",
+            "query": "Van'da önümüzdeki üç gün hava nasıl?",
+            "expected_tool": "get_weather",
+            "intent": {
+                "intent": "Önümüzdeki 3 günlük van için sıcaklık ve yağış bilgisi almak.",
+                "raw_text": "Önümüzdeki 3 günlük van için sıcaklık ve yağış bilgisi almak.",
+                "generated_tokens": 13,
+                "elapsed_seconds": 0.9786547960011376
+            },
+            "initial_prediction": "get_weather",
+            "initial_correct": true,
+            "predicted_tool": "get_weather",
+            "correct": true,
+            "option_map": {
+                "A": "get_weather",
+                "B": "no_tool",
+                "C": "search_web",
+                "D": "extract_information"
+            },
+            "hybrid_scores": {
+                "A": 0.7746433649654222,
+                "B": 0.08337896742183001,
+                "C": 0.09764007812083246,
+                "D": 0.04433757272810899
+            },
+            "candidate_probabilities": {
+                "A": 0.7573131918907166,
+                "B": 0.10249119251966476,
+                "C": 0.10249119251966476,
+                "D": 0.03770440071821213
+            },
+            "selection_latency_seconds": 0.08720867999909387,
+            "model_latency_seconds": 1.0658634760002315
+        },
+        {
+            "id": "TS_0015",
+            "query": "Muğla'daki nem oranını öğren.",
+            "expected_tool": "get_weather",
+            "intent": {
+                "intent": "Nem oranı hakkında bilgi edinmek.",
+                "raw_text": "Nem oranı hakkında bilgi edinmek.",
+                "generated_tokens": 7,
+                "elapsed_seconds": 0.5382752430014079
+            },
+            "initial_prediction": "get_weather",
+            "initial_correct": true,
+            "predicted_tool": "get_weather",
+            "correct": true,
+            "option_map": {
+                "A": "no_tool",
+                "B": "get_weather",
+                "C": "summarize"
+            },
+            "hybrid_scores": {
+                "A": 0.2855735429161598,
+                "B": 0.6566531444918733,
+                "C": 0.05777330979799924
+            },
+            "candidate_probabilities": {
+                "A": 0.2594964802265167,
+                "B": 0.7053844928741455,
+                "C": 0.03511902317404747
+            },
+            "selection_latency_seconds": 0.090195352999217,
+            "model_latency_seconds": 0.6284705960006249
+        },
+        {
+            "id": "TS_0016",
+            "query": "Kars'ta hissedilen sıcaklık kaç derece?",
+            "expected_tool": "get_weather",
+            "intent": {
+                "intent": "Hava durumu bilgisi almak.",
+                "raw_text": "Hava durumu bilgisi almak.",
+                "generated_tokens": 6,
+                "elapsed_seconds": 0.4587715140005457
+            },
+            "initial_prediction": "get_weather",
+            "initial_correct": true,
+            "predicted_tool": "get_weather",
+            "correct": true,
+            "option_map": {
+                "A": "convert_unit",
+                "B": "convert_currency",
+                "C": "no_tool",
+                "D": "get_weather"
+            },
+            "hybrid_scores": {
+                "A": 0.04201786953256359,
+                "B": 0.04225547299967029,
+                "C": 0.08500768100130748,
+                "D": 0.8307189876423295
+            },
+            "candidate_probabilities": {
+                "A": 0.040316373109817505,
+                "B": 0.040316373109817505,
+                "C": 0.10959126055240631,
+                "D": 0.8097760081291199
+            },
+            "selection_latency_seconds": 0.09043048000057752,
+            "model_latency_seconds": 0.5492019940011232
+        },
+        {
+            "id": "TS_0017",
+            "query": "Aksaray'da bu akşam hava soğuyacak mı?",
+            "expected_tool": "get_weather",
+            "intent": {
+                "intent": "Hava durumu hakkında bilgi almak.",
+                "raw_text": "Hava durumu hakkında bilgi almak.",
+                "generated_tokens": 7,
+                "elapsed_seconds": 0.5271964370003843
+            },
+            "initial_prediction": "get_weather",
+            "initial_correct": true,
+            "predicted_tool": "get_weather",
+            "correct": true,
+            "option_map": {
+                "A": "search_web",
+                "B": "translate",
+                "C": "no_tool",
+                "D": "get_weather"
+            },
+            "hybrid_scores": {
+                "A": 0.0832091932981173,
+                "B": 0.025654392337398052,
+                "C": 0.012780246790498495,
+                "D": 0.8783561539533935
+            },
+            "candidate_probabilities": {
+                "A": 0.046320416033267975,
+                "B": 0.006268786732107401,
+                "C": 0.017040329053997993,
+                "D": 0.9303704500198364
+            },
+            "selection_latency_seconds": 0.10200841900041269,
+            "model_latency_seconds": 0.629204856000797
+        },
+        {
+            "id": "TS_0018",
+            "query": "Denizli'de çamaşırları dışarı asmak için hava uygun mu?",
+            "expected_tool": "get_weather",
+            "intent": {
+                "intent": "Hava durumunu kontrol etmek.",
+                "raw_text": "Hava durumunu kontrol etmek.",
+                "generated_tokens": 6,
+                "elapsed_seconds": 0.45873117900009674
+            },
+            "initial_prediction": "get_weather",
+            "initial_correct": true,
+            "predicted_tool": "get_weather",
+            "correct": true,
+            "option_map": {
+                "A": "get_current_time",
+                "B": "get_weather",
+                "C": "no_tool",
+                "D": "extract_information"
+            },
+            "hybrid_scores": {
+                "A": 0.06339709668752208,
+                "B": 0.867148998906896,
+                "C": 0.016274193351359198,
+                "D": 0.05317968381303741
+            },
+            "candidate_probabilities": {
+                "A": 0.01755432039499283,
+                "B": 0.9584334492683411,
+                "C": 0.006457873620092869,
+                "D": 0.01755432039499283
+            },
+            "selection_latency_seconds": 0.09526470500168216,
+            "model_latency_seconds": 0.5539958840017789
+        },
+        {
+            "id": "TS_0019",
+            "query": "Bolu'da sabah yola çıkarken sisle karşılaşır mıyım?",
+            "expected_tool": "get_weather",
+            "intent": {
+                "intent": "Sabah saatlerinde yol alırken sisin görüş mesafesini etkileyip etkilemeyeceğini öğrenmek.",
+                "raw_text": "Sabah saatlerinde yol alırken sisin görüş mesafesini etkileyip etkilemeyeceğini öğrenmek.",
+                "generated_tokens": 16,
+                "elapsed_seconds": 1.1837505450002936
+            },
+            "initial_prediction": "get_weather",
+            "initial_correct": true,
+            "predicted_tool": "get_weather",
+            "correct": true,
+            "option_map": {
+                "A": "translate",
+                "B": "extract_information",
+                "C": "get_weather",
+                "D": "no_tool"
+            },
+            "hybrid_scores": {
+                "A": 0.10006769372396514,
+                "B": 0.14588418407439707,
+                "C": 0.5343443724596144,
+                "D": 0.21970373018424924
+            },
+            "candidate_probabilities": {
+                "A": 0.03205860033631325,
+                "B": 0.08714431524276733,
+                "C": 0.6439142227172852,
+                "D": 0.23688283562660217
+            },
+            "selection_latency_seconds": 0.09462367800006177,
+            "model_latency_seconds": 1.2783742230003554
+        },
+        {
+            "id": "TS_0020",
+            "query": "Sinop'ta fırtına riski bulunuyor mu?",
+            "expected_tool": "get_weather",
+            "intent": {
+                "intent": "Hava durumu bilgisi almak.",
+                "raw_text": "Hava durumu bilgisi almak.",
+                "generated_tokens": 6,
+                "elapsed_seconds": 0.4504847959997278
+            },
+            "initial_prediction": "get_weather",
+            "initial_correct": true,
+            "predicted_tool": "get_weather",
+            "correct": true,
+            "option_map": {
+                "A": "get_weather",
+                "B": "extract_information",
+                "C": "no_tool",
+                "D": "search_web"
+            },
+            "hybrid_scores": {
+                "A": 0.6975911903324322,
+                "B": 0.09915186849939794,
+                "C": 0.07219134829938412,
+                "D": 0.13106556492910848
+            },
+            "candidate_probabilities": {
+                "A": 0.7112345695495605,
+                "B": 0.09625513106584549,
+                "C": 0.09625513106584549,
+                "D": 0.09625513106584549
+            },
+            "selection_latency_seconds": 0.09137884700066934,
+            "model_latency_seconds": 0.5418636430003971
+        },
+        {
+            "id": "TS_0061",
+            "query": "131 ile 5 sayısının toplamını bul.",
+            "expected_tool": "calculate",
+            "intent": {
+                "intent": "İki sayının toplanması.",
+                "raw_text": "İki sayının toplanması.",
+                "generated_tokens": 5,
+                "elapsed_seconds": 0.37136024899882614
+            },
+            "initial_prediction": "calculate",
+            "initial_correct": true,
+            "predicted_tool": "calculate",
+            "correct": true,
+            "option_map": {
+                "A": "calculate",
+                "B": "translate",
+                "C": "no_tool"
+            },
+            "hybrid_scores": {
+                "A": 0.8825278302176403,
+                "B": 0.049980980002936264,
+                "C": 0.06749122505326594
+            },
+            "candidate_probabilities": {
+                "A": 0.9464991688728333,
+                "B": 0.006377460900694132,
+                "C": 0.047123417258262634
+            },
+            "selection_latency_seconds": 0.08888515699982236,
+            "model_latency_seconds": 0.4602454059986485
+        },
+        {
+            "id": "TS_0062",
+            "query": "278 ile 11 sayısının toplamını bul.",
+            "expected_tool": "calculate",
+            "intent": {
+                "intent": "İki sayının aritmetik toplamasını gerçekleştirmek.",
+                "raw_text": "İki sayının aritmetik toplamasını gerçekleştirmek.",
+                "generated_tokens": 8,
+                "elapsed_seconds": 0.6013980499992613
+            },
+            "initial_prediction": "calculate",
+            "initial_correct": true,
+            "predicted_tool": "calculate",
+            "correct": true,
+            "option_map": {
+                "A": "calculate",
+                "B": "translate",
+                "C": "no_tool"
+            },
+            "hybrid_scores": {
+                "A": 0.7953247866124749,
+                "B": 0.0731389875323602,
+                "C": 0.13153619651850382
+            },
+            "candidate_probabilities": {
+                "A": 0.8668133020401001,
+                "B": 0.01587623916566372,
+                "C": 0.11731041967868805
+            },
+            "selection_latency_seconds": 0.08984750400122721,
+            "model_latency_seconds": 0.6912455540004885
+        },
+        {
+            "id": "TS_0063",
+            "query": "33 ile 10 sayısının toplamını bul.",
+            "expected_tool": "calculate",
+            "intent": {
+                "intent": "İki sayının aritmetik toplamasını gerçekleştirmek.",
+                "raw_text": "İki sayının aritmetik toplamasını gerçekleştirmek.",
+                "generated_tokens": 8,
+                "elapsed_seconds": 0.5877397019994532
+            },
+            "initial_prediction": "calculate",
+            "initial_correct": true,
+            "predicted_tool": "calculate",
+            "correct": true,
+            "option_map": {
+                "A": "calculate",
+                "B": "no_tool",
+                "C": "translate"
+            },
+            "hybrid_scores": {
+                "A": 0.7780608376950859,
+                "B": 0.07506093063559455,
+                "C": 0.14687820652361003
+            },
+            "candidate_probabilities": {
+                "A": 0.8437947034835815,
+                "B": 0.04201006516814232,
+                "C": 0.11419519782066345
+            },
+            "selection_latency_seconds": 0.08926584899927548,
+            "model_latency_seconds": 0.6770055509987287
+        },
+        {
+            "id": "TS_0064",
+            "query": "121 ile 13 sayısının toplamını bul.",
+            "expected_tool": "calculate",
+            "intent": {
+                "intent": "İki sayının aritmetik toplamasını gerçekleştirmek.",
+                "raw_text": "İki sayının aritmetik toplamasını gerçekleştirmek.",
+                "generated_tokens": 8,
+                "elapsed_seconds": 0.5987959570011299
+            },
+            "initial_prediction": "calculate",
+            "initial_correct": true,
+            "predicted_tool": "calculate",
+            "correct": true,
+            "option_map": {
+                "A": "calculate",
+                "B": "no_tool",
+                "C": "translate"
+            },
+            "hybrid_scores": {
+                "A": 0.8106016931724328,
+                "B": 0.06153550492896845,
+                "C": 0.12786277675288926
+            },
+            "candidate_probabilities": {
+                "A": 0.8437947034835815,
+                "B": 0.04201006516814232,
+                "C": 0.11419519782066345
+            },
+            "selection_latency_seconds": 0.08868947499831847,
+            "model_latency_seconds": 0.6874854319994483
+        },
+        {
+            "id": "TS_0065",
+            "query": "352 ile 13 sayısının toplamını bul.",
+            "expected_tool": "calculate",
+            "intent": {
+                "intent": "İki sayının aritmetik toplamasını gerçekleştirmek.",
+                "raw_text": "İki sayının aritmetik toplamasını gerçekleştirmek.",
+                "generated_tokens": 8,
+                "elapsed_seconds": 0.5987074049990042
+            },
+            "initial_prediction": "calculate",
+            "initial_correct": true,
+            "predicted_tool": "calculate",
+            "correct": true,
+            "option_map": {
+                "A": "calculate",
+                "B": "no_tool",
+                "C": "translate"
+            },
+            "hybrid_scores": {
+                "A": 0.8655179504578344,
+                "B": 0.061625963183583043,
+                "C": 0.07285610312238885
+            },
+            "candidate_probabilities": {
+                "A": 0.9094430208206177,
+                "B": 0.04527850076556206,
+                "C": 0.04527850076556206
+            },
+            "selection_latency_seconds": 0.09026914599962765,
+            "model_latency_seconds": 0.6889765509986319
+        },
+        {
+            "id": "TS_0066",
+            "query": "299 sayısını 8 sayısına böl.",
+            "expected_tool": "calculate",
+            "intent": {
+                "intent": "Bir bölme işlemi gerçekleştirmek.",
+                "raw_text": "Bir bölme işlemi gerçekleştirmek.",
+                "generated_tokens": 6,
+                "elapsed_seconds": 0.45449754299988854
+            },
+            "initial_prediction": "calculate",
+            "initial_correct": true,
+            "predicted_tool": "calculate",
+            "correct": true,
+            "option_map": {
+                "A": "calculate",
+                "B": "convert_currency",
+                "C": "no_tool"
+            },
+            "hybrid_scores": {
+                "A": 0.8657581449455138,
+                "B": 0.03248713531062676,
+                "C": 0.1017546904071983
+            },
+            "candidate_probabilities": {
+                "A": 0.8668133020401001,
+                "B": 0.01587623916566372,
+                "C": 0.11731041967868805
+            },
+            "selection_latency_seconds": 0.08925684099995124,
+            "model_latency_seconds": 0.5437543839998398
+        },
+        {
+            "id": "TS_0067",
+            "query": "132 sayısını 9 sayısına böl.",
+            "expected_tool": "calculate",
+            "intent": {
+                "intent": "Bir bölme işlemi gerçekleştirmek.",
+                "raw_text": "Bir bölme işlemi gerçekleştirmek.",
+                "generated_tokens": 6,
+                "elapsed_seconds": 0.45742578400131606
+            },
+            "initial_prediction": "calculate",
+            "initial_correct": true,
+            "predicted_tool": "calculate",
+            "correct": true,
+            "option_map": {
+                "A": "calculate",
+                "B": "convert_currency",
+                "C": "no_tool"
+            },
+            "hybrid_scores": {
+                "A": 0.8749221936528766,
+                "B": 0.023476505150851992,
+                "C": 0.10160127185961038
+            },
+            "candidate_probabilities": {
+                "A": 0.8668133020401001,
+                "B": 0.01587623916566372,
+                "C": 0.11731041967868805
+            },
+            "selection_latency_seconds": 0.0892250189990591,
+            "model_latency_seconds": 0.5466508030003752
+        },
+        {
+            "id": "TS_0068",
+            "query": "321 sayısını 6 sayısına böl.",
+            "expected_tool": "calculate",
+            "intent": {
+                "intent": "Bir bölme işlemi gerçekleştirmek.",
+                "raw_text": "Bir bölme işlemi gerçekleştirmek.",
+                "generated_tokens": 6,
+                "elapsed_seconds": 0.44905509899945173
+            },
+            "initial_prediction": "calculate",
+            "initial_correct": true,
+            "predicted_tool": "calculate",
+            "correct": true,
+            "option_map": {
+                "A": "no_tool",
+                "B": "convert_unit",
+                "C": "calculate"
+            },
+            "hybrid_scores": {
+                "A": 0.0272614002571001,
+                "B": 0.029863040428502186,
+                "C": 0.942875506229011
+            },
+            "candidate_probabilities": {
+                "A": 0.01766842044889927,
+                "B": 0.01766842044889927,
+                "C": 0.9646630883216858
+            },
+            "selection_latency_seconds": 0.0890268829989509,
+            "model_latency_seconds": 0.5380819819984026
+        },
+        {
+            "id": "TS_0069",
+            "query": "434 sayısını 15 sayısına böl.",
+            "expected_tool": "calculate",
+            "intent": {
+                "intent": "Bir bölme işlemi gerçekleştirmek.",
+                "raw_text": "Bir bölme işlemi gerçekleştirmek.",
+                "generated_tokens": 6,
+                "elapsed_seconds": 0.4509332400011772
+            },
+            "initial_prediction": "calculate",
+            "initial_correct": true,
+            "predicted_tool": "calculate",
+            "correct": true,
+            "option_map": {
+                "A": "convert_currency",
+                "B": "no_tool",
+                "C": "calculate"
+            },
+            "hybrid_scores": {
+                "A": 0.014957505238314992,
+                "B": 0.025204601798494236,
+                "C": 0.959837850704429
+            },
+            "candidate_probabilities": {
+                "A": 0.006573263090103865,
+                "B": 0.017867982387542725,
+                "C": 0.9755586981773376
+            },
+            "selection_latency_seconds": 0.08898485600002459,
+            "model_latency_seconds": 0.5399180960012018
+        },
+        {
+            "id": "TS_0070",
+            "query": "23 sayısını 14 sayısına böl.",
+            "expected_tool": "calculate",
+            "intent": {
+                "intent": "Bir bölme işlemi gerçekleştirmek.",
+                "raw_text": "Bir bölme işlemi gerçekleştirmek.",
+                "generated_tokens": 6,
+                "elapsed_seconds": 0.4558297539988416
+            },
+            "initial_prediction": "calculate",
+            "initial_correct": true,
+            "predicted_tool": "calculate",
+            "correct": true,
+            "option_map": {
+                "A": "no_tool",
+                "B": "convert_currency",
+                "C": "calculate"
+            },
+            "hybrid_scores": {
+                "A": 0.017099026724676197,
+                "B": 0.019966856631308004,
+                "C": 0.9629341061666368
+            },
+            "candidate_probabilities": {
+                "A": 0.006648354697972536,
+                "B": 0.006648354697972536,
+                "C": 0.9867032766342163
+            },
+            "selection_latency_seconds": 0.08917450700027985,
+            "model_latency_seconds": 0.5450042609991215
+        },
+        {
+            "id": "TS_0111",
+            "query": "132 sterlinin Türk lirası karşılığını bul.",
+            "expected_tool": "convert_currency",
+            "intent": {
+                "intent": "Döviz kuru bilgisi elde etmek.",
+                "raw_text": "Döviz kuru bilgisi elde etmek.",
+                "generated_tokens": 7,
+                "elapsed_seconds": 0.5239558510002098
+            },
+            "initial_prediction": "translate",
+            "initial_correct": false,
+            "predicted_tool": "convert_currency",
+            "correct": true,
+            "option_map": {
+                "A": "no_tool",
+                "B": "get_current_time",
+                "C": "translate",
+                "D": "convert_currency"
+            },
+            "hybrid_scores": {
+                "A": 0.09113647790386414,
+                "B": 0.051242082059599244,
+                "C": 0.28322950973731,
+                "D": 0.5743919198218477
+            },
+            "candidate_probabilities": {
+                "A": 0.08894681185483932,
+                "B": 0.012037643231451511,
+                "C": 0.2417825311422348,
+                "D": 0.6572329998016357
+            },
+            "selection_latency_seconds": 0.09080001300026197,
+            "model_latency_seconds": 0.6147558640004718
+        },
+        {
+            "id": "TS_0112",
+            "query": "186 sterlinin Türk lirası karşılığını bul.",
+            "expected_tool": "convert_currency",
+            "intent": {
+                "intent": "Döviz kuru bilgisi elde etmek.",
+                "raw_text": "Döviz kuru bilgisi elde etmek.",
+                "generated_tokens": 7,
+                "elapsed_seconds": 0.5313352329994814
+            },
+            "initial_prediction": "convert_currency",
+            "initial_correct": true,
+            "predicted_tool": "convert_currency",
+            "correct": true,
+            "option_map": {
+                "A": "no_tool",
+                "B": "translate",
+                "C": "convert_currency",
+                "D": "get_current_time"
+            },
+            "hybrid_scores": {
+                "A": 0.05782885664834713,
+                "B": 0.11418070075657674,
+                "C": 0.7523741011325015,
+                "D": 0.07561633727162312
+            },
+            "candidate_probabilities": {
+                "A": 0.04453665018081665,
+                "B": 0.016384119167923927,
+                "C": 0.8945425748825073,
+                "D": 0.04453665018081665
+            },
+            "selection_latency_seconds": 0.09120426799927372,
+            "model_latency_seconds": 0.6225395009987551
+        },
+        {
+            "id": "TS_0113",
+            "query": "413 sterlinin Türk lirası karşılığını bul.",
+            "expected_tool": "convert_currency",
+            "intent": {
+                "intent": "Döviz kuru bilgisi elde etmek.",
+                "raw_text": "Döviz kuru bilgisi elde etmek.",
+                "generated_tokens": 7,
+                "elapsed_seconds": 0.5242900409994036
+            },
+            "initial_prediction": "convert_currency",
+            "initial_correct": true,
+            "predicted_tool": "convert_currency",
+            "correct": true,
+            "option_map": {
+                "A": "convert_currency",
+                "B": "translate",
+                "C": "no_tool",
+                "D": "get_current_time"
+            },
+            "hybrid_scores": {
+                "A": 0.7792450074854982,
+                "B": 0.10659420142971437,
+                "C": 0.05916668103768562,
+                "D": 0.054994096426509126
+            },
+            "candidate_probabilities": {
+                "A": 0.9303704500198364,
+                "B": 0.006268786732107401,
+                "C": 0.046320416033267975,
+                "D": 0.017040329053997993
+            },
+            "selection_latency_seconds": 0.0911418310006411,
+            "model_latency_seconds": 0.6154318720000447
+        },
+        {
+            "id": "TS_0114",
+            "query": "48 sterlinin Türk lirası karşılığını bul.",
+            "expected_tool": "convert_currency",
+            "intent": {
+                "intent": "Döviz kuru bilgisi edinmek.",
+                "raw_text": "Döviz kuru bilgisi edinmek.",
+                "generated_tokens": 6,
+                "elapsed_seconds": 0.4494281379993481
+            },
+            "initial_prediction": "convert_currency",
+            "initial_correct": true,
+            "predicted_tool": "convert_currency",
+            "correct": true,
+            "option_map": {
+                "A": "translate",
+                "B": "no_tool",
+                "C": "convert_currency",
+                "D": "get_current_time"
+            },
+            "hybrid_scores": {
+                "A": 0.13626270591836878,
+                "B": 0.03707042105256653,
+                "C": 0.7718090300265443,
+                "D": 0.054857901675842494
+            },
+            "candidate_probabilities": {
+                "A": 0.04582679271697998,
+                "B": 0.01685873605310917,
+                "C": 0.920455813407898,
+                "D": 0.01685873605310917
+            },
+            "selection_latency_seconds": 0.0903467139996792,
+            "model_latency_seconds": 0.5397748519990273
+        },
+        {
+            "id": "TS_0115",
+            "query": "440 sterlinin Türk lirası karşılığını bul.",
+            "expected_tool": "convert_currency",
+            "intent": {
+                "intent": "Döviz kuru bilgisi elde etmek.",
+                "raw_text": "Döviz kuru bilgisi elde etmek.",
+                "generated_tokens": 7,
+                "elapsed_seconds": 0.5231964729991887
+            },
+            "initial_prediction": "convert_currency",
+            "initial_correct": true,
+            "predicted_tool": "convert_currency",
+            "correct": true,
+            "option_map": {
+                "A": "translate",
+                "B": "get_current_time",
+                "C": "no_tool",
+                "D": "convert_currency"
+            },
+            "hybrid_scores": {
+                "A": 0.14902256093543478,
+                "B": 0.04859219506031999,
+                "C": 0.372672205807111,
+                "D": 0.4297130067649973
+            },
+            "candidate_probabilities": {
+                "A": 0.06283993273973465,
+                "B": 0.00850446056574583,
+                "C": 0.46432778239250183,
+                "D": 0.46432778239250183
+            },
+            "selection_latency_seconds": 0.09158888999991177,
+            "model_latency_seconds": 0.6147853629991005
+        },
+        {
+            "id": "TS_0116",
+            "query": "432 TL kaç dolar eder?",
+            "expected_tool": "convert_currency",
+            "intent": {
+                "intent": "Bir para birimi dönüşümünü hesaplamak.",
+                "raw_text": "Bir para birimi dönüşümünü hesaplamak.",
+                "generated_tokens": 7,
+                "elapsed_seconds": 0.5239538090008864
+            },
+            "initial_prediction": "convert_currency",
+            "initial_correct": true,
+            "predicted_tool": "convert_currency",
+            "correct": true,
+            "option_map": {
+                "A": "no_tool",
+                "B": "convert_unit",
+                "C": "convert_currency",
+                "D": "get_weather"
+            },
+            "hybrid_scores": {
+                "A": 0.06352502885158724,
+                "B": 0.2435964238592238,
+                "C": 0.5846602182333113,
+                "D": 0.10821831788000677
+            },
+            "candidate_probabilities": {
+                "A": 0.08259453624486923,
+                "B": 0.22451525926589966,
+                "C": 0.6102956533432007,
+                "D": 0.08259453624486923
+            },
+            "selection_latency_seconds": 0.09121828400020604,
+            "model_latency_seconds": 0.6151720930010924
+        },
+        {
+            "id": "TS_0117",
+            "query": "225 TL kaç euro eder?",
+            "expected_tool": "convert_currency",
+            "intent": {
+                "intent": "Döviz kuru hesaplama.",
+                "raw_text": "Döviz kuru hesaplama.",
+                "generated_tokens": 5,
+                "elapsed_seconds": 0.38172807800037845
+            },
+            "initial_prediction": "convert_currency",
+            "initial_correct": true,
+            "predicted_tool": "convert_currency",
+            "correct": true,
+            "option_map": {
+                "A": "convert_unit",
+                "B": "no_tool",
+                "C": "get_weather",
+                "D": "convert_currency"
+            },
+            "hybrid_scores": {
+                "A": 0.30187634532844226,
+                "B": 0.024006384556839407,
+                "C": 0.18992501318732302,
+                "D": 0.4841922373696213
+            },
+            "candidate_probabilities": {
+                "A": 0.2060319185256958,
+                "B": 0.027883384376764297,
+                "C": 0.2060319185256958,
+                "D": 0.560052752494812
+            },
+            "selection_latency_seconds": 0.09113112399973033,
+            "model_latency_seconds": 0.4728592020001088
+        },
+        {
+            "id": "TS_0118",
+            "query": "53 TL kaç sterlin eder?",
+            "expected_tool": "convert_currency",
+            "intent": {
+                "intent": "Döviz kuru hesaplama.",
+                "raw_text": "Döviz kuru hesaplama.",
+                "generated_tokens": 5,
+                "elapsed_seconds": 0.37989038600062486
+            },
+            "initial_prediction": "convert_unit",
+            "initial_correct": false,
+            "predicted_tool": "convert_unit",
+            "correct": false,
+            "option_map": {
+                "A": "get_current_time",
+                "B": "no_tool",
+                "C": "convert_unit",
+                "D": "convert_currency"
+            },
+            "hybrid_scores": {
+                "A": 0.10212397854889878,
+                "B": 0.01592714524710572,
+                "C": 0.6908890792279166,
+                "D": 0.19105983259916737
+            },
+            "candidate_probabilities": {
+                "A": 0.0413706973195076,
+                "B": 0.015219430439174175,
+                "C": 0.8309527039527893,
+                "D": 0.11245721578598022
+            },
+            "selection_latency_seconds": 0.09096168400174065,
+            "model_latency_seconds": 0.4708520700023655
+        },
+        {
+            "id": "TS_0119",
+            "query": "487 TL kaç Japon yeni eder?",
+            "expected_tool": "convert_currency",
+            "intent": {
+                "intent": "Döviz kuru hesaplama.",
+                "raw_text": "Döviz kuru hesaplama.",
+                "generated_tokens": 5,
+                "elapsed_seconds": 0.3800376700000925
+            },
+            "initial_prediction": "convert_currency",
+            "initial_correct": true,
+            "predicted_tool": "convert_currency",
+            "correct": true,
+            "option_map": {
+                "A": "no_tool",
+                "B": "translate",
+                "C": "convert_currency",
+                "D": "convert_unit"
+            },
+            "hybrid_scores": {
+                "A": 0.08566378744241983,
+                "B": 0.0526099121812967,
+                "C": 0.7677878886543876,
+                "D": 0.0939383928626137
+            },
+            "candidate_probabilities": {
+                "A": 0.11245720833539963,
+                "B": 0.015219428576529026,
+                "C": 0.8309526443481445,
+                "D": 0.0413706935942173
+            },
+            "selection_latency_seconds": 0.09052043299925572,
+            "model_latency_seconds": 0.4705581029993482
+        },
+        {
+            "id": "TS_0120",
+            "query": "468 TL kaç İsviçre frangı eder?",
+            "expected_tool": "convert_currency",
+            "intent": {
+                "intent": "Bir para birimi dönüşümünün sonucunu öğrenmek.",
+                "raw_text": "Bir para birimi dönüşümünün sonucunu öğrenmek.",
+                "generated_tokens": 9,
+                "elapsed_seconds": 0.6742659840001579
+            },
+            "initial_prediction": "convert_currency",
+            "initial_correct": true,
+            "predicted_tool": "convert_currency",
+            "correct": true,
+            "option_map": {
+                "A": "convert_currency",
+                "B": "get_weather",
+                "C": "no_tool",
+                "D": "convert_unit"
+            },
+            "hybrid_scores": {
+                "A": 0.8596585739558511,
+                "B": 0.023954964970880215,
+                "C": 0.03442210413913789,
+                "D": 0.08196435274317929
+            },
+            "candidate_probabilities": {
+                "A": 0.8945425748825073,
+                "B": 0.016384119167923927,
+                "C": 0.04453665018081665,
+                "D": 0.04453665018081665
+            },
+            "selection_latency_seconds": 0.09176802700130793,
+            "model_latency_seconds": 0.7660340110014658
+        },
+        {
+            "id": "TS_0161",
+            "query": "331 litreyi mililitreye çevir.",
+            "expected_tool": "convert_unit",
+            "intent": {
+                "intent": "Bir hacim birimini diğerine dönüştürmek.",
+                "raw_text": "Bir hacim birimini diğerine dönüştürmek.",
+                "generated_tokens": 7,
+                "elapsed_seconds": 0.5277697569999873
+            },
+            "initial_prediction": "summarize",
+            "initial_correct": false,
+            "predicted_tool": "translate",
+            "correct": false,
+            "option_map": {
+                "A": "translate",
+                "B": "no_tool",
+                "C": "convert_currency",
+                "D": "summarize"
+            },
+            "hybrid_scores": {
+                "A": 0.3143332202131175,
+                "B": 0.1875,
+                "C": 0.2515127206754285,
+                "D": 0.24665405911145394
+            },
+            "candidate_probabilities": {
+                "A": 0.25,
+                "B": 0.25,
+                "C": 0.25,
+                "D": 0.25
+            },
+            "selection_latency_seconds": 0.09065815699977975,
+            "model_latency_seconds": 0.618427913999767
+        },
+        {
+            "id": "TS_0162",
+            "query": "98 litreyi mililitreye çevir.",
+            "expected_tool": "convert_unit",
+            "intent": {
+                "intent": "Litreden ml'ye dönüşüm yapmak.",
+                "raw_text": "Litreden ml'ye dönüşüm yapmak.",
+                "generated_tokens": 9,
+                "elapsed_seconds": 0.6721132790007687
+            },
+            "initial_prediction": "convert_unit",
+            "initial_correct": true,
+            "predicted_tool": "convert_unit",
+            "correct": true,
+            "option_map": {
+                "A": "translate",
+                "B": "summarize",
+                "C": "convert_unit",
+                "D": "no_tool"
+            },
+            "hybrid_scores": {
+                "A": 0.16047799268095894,
+                "B": 0.07046924906429618,
+                "C": 0.7558330054983319,
+                "D": 0.013219705782830715
+            },
+            "candidate_probabilities": {
+                "A": 0.01762627437710762,
+                "B": 0.0023854568134993315,
+                "C": 0.9623619318008423,
+                "D": 0.01762627437710762
+            },
+            "selection_latency_seconds": 0.09097818699956406,
+            "model_latency_seconds": 0.7630914660003327
+        },
+        {
+            "id": "TS_0163",
+            "query": "410 litreyi mililitreye çevir.",
+            "expected_tool": "convert_unit",
+            "intent": {
+                "intent": "Bir hacim birimini diğerine dönüştürmek.",
+                "raw_text": "Bir hacim birimini diğerine dönüştürmek.",
+                "generated_tokens": 7,
+                "elapsed_seconds": 0.5237020460008353
+            },
+            "initial_prediction": "convert_unit",
+            "initial_correct": true,
+            "predicted_tool": "convert_unit",
+            "correct": true,
+            "option_map": {
+                "A": "no_tool",
+                "B": "translate",
+                "C": "convert_unit",
+                "D": "summarize"
+            },
+            "hybrid_scores": {
+                "A": 0.03340248763561249,
+                "B": 0.14766314723700277,
+                "C": 0.7223939654130147,
+                "D": 0.0965403955234185
+            },
+            "candidate_probabilities": {
+                "A": 0.04453665018081665,
+                "B": 0.016384119167923927,
+                "C": 0.8945425748825073,
+                "D": 0.04453665018081665
+            },
+            "selection_latency_seconds": 0.09004371700029878,
+            "model_latency_seconds": 0.613745763001134
+        },
+        {
+            "id": "TS_0164",
+            "query": "296 litreyi mililitreye çevir.",
+            "expected_tool": "convert_unit",
+            "intent": {
+                "intent": "Bir hacim birimini diğerine dönüştürmek.",
+                "raw_text": "Bir hacim birimini diğerine dönüştürmek.",
+                "generated_tokens": 7,
+                "elapsed_seconds": 0.5221925899986672
+            },
+            "initial_prediction": "convert_unit",
+            "initial_correct": true,
+            "predicted_tool": "convert_unit",
+            "correct": true,
+            "option_map": {
+                "A": "convert_unit",
+                "B": "summarize",
+                "C": "no_tool",
+                "D": "translate"
+            },
+            "hybrid_scores": {
+                "A": 0.4541011210188091,
+                "B": 0.0895926947367449,
+                "C": 0.15452393889427185,
+                "D": 0.3017822257924001
+            },
+            "candidate_probabilities": {
+                "A": 0.560052752494812,
+                "B": 0.027883384376764297,
+                "C": 0.2060319185256958,
+                "D": 0.2060319185256958
+            },
+            "selection_latency_seconds": 0.0893710389991611,
+            "model_latency_seconds": 0.6115636289978283
+        },
+        {
+            "id": "TS_0165",
+            "query": "492 litreyi mililitreye çevir.",
+            "expected_tool": "convert_unit",
+            "intent": {
+                "intent": "Bir hacim birimini diğerine dönüştürmek.",
+                "raw_text": "Bir hacim birimini diğerine dönüştürmek.",
+                "generated_tokens": 7,
+                "elapsed_seconds": 0.5220024150003155
+            },
+            "initial_prediction": "convert_unit",
+            "initial_correct": true,
+            "predicted_tool": "convert_unit",
+            "correct": true,
+            "option_map": {
+                "A": "summarize",
+                "B": "translate",
+                "C": "convert_unit",
+                "D": "no_tool"
+            },
+            "hybrid_scores": {
+                "A": 0.0818998622370024,
+                "B": 0.14904737950825273,
+                "C": 0.7558330054983319,
+                "D": 0.013219705782830715
+            },
+            "candidate_probabilities": {
+                "A": 0.01762627437710762,
+                "B": 0.0023854568134993315,
+                "C": 0.9623619318008423,
+                "D": 0.01762627437710762
+            },
+            "selection_latency_seconds": 0.0896972979990096,
+            "model_latency_seconds": 0.6116997129993251
+        },
+        {
+            "id": "TS_0166",
+            "query": "490 santimetre kaç milimetredir?",
+            "expected_tool": "convert_unit",
+            "intent": {
+                "intent": "Santimetreyi milimetreye çevirmek.",
+                "raw_text": "Santimetreyi milimetreye çevirmek.",
+                "generated_tokens": 8,
+                "elapsed_seconds": 0.5946693290006806
+            },
+            "initial_prediction": "convert_unit",
+            "initial_correct": true,
+            "predicted_tool": "convert_unit",
+            "correct": true,
+            "option_map": {
+                "A": "convert_currency",
+                "B": "no_tool",
+                "C": "convert_unit"
+            },
+            "hybrid_scores": {
+                "A": 0.030227306269008398,
+                "B": 0.059987496925948985,
+                "C": 0.9097851870261556
+            },
+            "candidate_probabilities": {
+                "A": 0.01714782603085041,
+                "B": 0.04661262035369873,
+                "C": 0.9362395405769348
+            },
+            "selection_latency_seconds": 0.0893651360001968,
+            "model_latency_seconds": 0.6840344650008774
+        },
+        {
+            "id": "TS_0167",
+            "query": "326 santimetre kaç milimetredir?",
+            "expected_tool": "convert_unit",
+            "intent": {
+                "intent": "Santimetreyi milimetreye çevirmek.",
+                "raw_text": "Santimetreyi milimetreye çevirmek.",
+                "generated_tokens": 8,
+                "elapsed_seconds": 0.5960826900009124
+            },
+            "initial_prediction": "convert_unit",
+            "initial_correct": true,
+            "predicted_tool": "convert_unit",
+            "correct": true,
+            "option_map": {
+                "A": "calculate",
+                "B": "no_tool",
+                "C": "convert_unit"
+            },
+            "hybrid_scores": {
+                "A": 0.21224916387221193,
+                "B": 0.05133928729458909,
+                "C": 0.7364115460392313
+            },
+            "candidate_probabilities": {
+                "A": 0.2594964802265167,
+                "B": 0.03511902317404747,
+                "C": 0.7053844928741455
+            },
+            "selection_latency_seconds": 0.08966955799951393,
+            "model_latency_seconds": 0.6857522480004263
+        },
+        {
+            "id": "TS_0168",
+            "query": "270 santimetre kaç milimetredir?",
+            "expected_tool": "convert_unit",
+            "intent": {
+                "intent": "Santimetreyi milimetreye çevirmek.",
+                "raw_text": "Santimetreyi milimetreye çevirmek.",
+                "generated_tokens": 8,
+                "elapsed_seconds": 0.5993950590000168
+            },
+            "initial_prediction": "convert_unit",
+            "initial_correct": true,
+            "predicted_tool": "convert_unit",
+            "correct": true,
+            "option_map": {
+                "A": "convert_currency",
+                "B": "convert_unit",
+                "C": "no_tool"
+            },
+            "hybrid_scores": {
+                "A": 0.029071385857982277,
+                "B": 0.8582092351988677,
+                "C": 0.11271940129489176
+            },
+            "candidate_probabilities": {
+                "A": 0.01587624102830887,
+                "B": 0.8668133616447449,
+                "C": 0.11731042712926865
+            },
+            "selection_latency_seconds": 0.08904522899865697,
+            "model_latency_seconds": 0.6884402879986737
+        },
+        {
+            "id": "TS_0169",
+            "query": "77 santimetre kaç milimetredir?",
+            "expected_tool": "convert_unit",
+            "intent": {
+                "intent": "Santimetreyi milimetreye çevirmek.",
+                "raw_text": "Santimetreyi milimetreye çevirmek.",
+                "generated_tokens": 8,
+                "elapsed_seconds": 0.6011330499986798
+            },
+            "initial_prediction": "convert_unit",
+            "initial_correct": true,
+            "predicted_tool": "convert_unit",
+            "correct": true,
+            "option_map": {
+                "A": "convert_currency",
+                "B": "no_tool",
+                "C": "convert_unit"
+            },
+            "hybrid_scores": {
+                "A": 0.030227306269008398,
+                "B": 0.059987496925948985,
+                "C": 0.9097851870261556
+            },
+            "candidate_probabilities": {
+                "A": 0.01714782603085041,
+                "B": 0.04661262035369873,
+                "C": 0.9362395405769348
+            },
+            "selection_latency_seconds": 0.08919261700066272,
+            "model_latency_seconds": 0.6903256669993425
+        },
+        {
+            "id": "TS_0170",
+            "query": "469 santimetre kaç milimetredir?",
+            "expected_tool": "convert_unit",
+            "intent": {
+                "intent": "Santimetreyi milimetreye çevirmek.",
+                "raw_text": "Santimetreyi milimetreye çevirmek.",
+                "generated_tokens": 8,
+                "elapsed_seconds": 0.594036328000584
+            },
+            "initial_prediction": "convert_unit",
+            "initial_correct": true,
+            "predicted_tool": "convert_unit",
+            "correct": true,
+            "option_map": {
+                "A": "no_tool",
+                "B": "convert_unit",
+                "C": "convert_currency"
+            },
+            "hybrid_scores": {
+                "A": 0.2085743885174979,
+                "B": 0.7065361944638616,
+                "C": 0.08488936113928604
+            },
+            "candidate_probabilities": {
+                "A": 0.2447284758090973,
+                "B": 0.6652408838272095,
+                "C": 0.09003056585788727
+            },
+            "selection_latency_seconds": 0.08867077200011408,
+            "model_latency_seconds": 0.6827071000006981
+        },
+        {
+            "id": "TS_0211",
+            "query": "Tokyo şehrinde şu anda günün hangi saatindeyiz?",
+            "expected_tool": "get_current_time",
+            "intent": {
+                "intent": "Mevcut saati öğrenmek.",
+                "raw_text": "Mevcut saati öğrenmek.",
+                "generated_tokens": 5,
+                "elapsed_seconds": 0.3823234550000052
+            },
+            "initial_prediction": "get_current_time",
+            "initial_correct": true,
+            "predicted_tool": "get_current_time",
+            "correct": true,
+            "option_map": {
+                "A": "no_tool",
+                "B": "get_weather",
+                "C": "extract_information",
+                "D": "get_current_time"
+            },
+            "hybrid_scores": {
+                "A": 0.013219707179814577,
+                "B": 0.02747444829410771,
+                "C": 0.029619705858325924,
+                "D": 0.9296861842443502
+            },
+            "candidate_probabilities": {
+                "A": 0.01762627623975277,
+                "B": 0.0023854572791606188,
+                "C": 0.01762627623975277,
+                "D": 0.9623620510101318
+            },
+            "selection_latency_seconds": 0.09447166999962064,
+            "model_latency_seconds": 0.47679512499962584
+        },
+        {
+            "id": "TS_0212",
+            "query": "Londra şehrinde şu anda günün hangi saatindeyiz?",
+            "expected_tool": "get_current_time",
+            "intent": {
+                "intent": "Mevcut saati öğrenmek.",
+                "raw_text": "Mevcut saati öğrenmek.",
+                "generated_tokens": 5,
+                "elapsed_seconds": 0.3811914630005049
+            },
+            "initial_prediction": "get_current_time",
+            "initial_correct": true,
+            "predicted_tool": "get_current_time",
+            "correct": true,
+            "option_map": {
+                "A": "extract_information",
+                "B": "get_weather",
+                "C": "no_tool",
+                "D": "get_current_time"
+            },
+            "hybrid_scores": {
+                "A": 0.041921259154651794,
+                "B": 0.03449645672272537,
+                "C": 0.19213999807834625,
+                "D": 0.7314422874412605
+            },
+            "candidate_probabilities": {
+                "A": 0.03467108681797981,
+                "B": 0.012754781171679497,
+                "C": 0.25618666410446167,
+                "D": 0.6963874697685242
+            },
+            "selection_latency_seconds": 0.0950803800005815,
+            "model_latency_seconds": 0.4762718430010864
+        },
+        {
+            "id": "TS_0213",
+            "query": "New York şehrinde şu anda günün hangi saatindeyiz?",
+            "expected_tool": "get_current_time",
+            "intent": {
+                "intent": "Şu anki saat bilgisini öğrenmek.",
+                "raw_text": "Şu anki saat bilgisini öğrenmek.",
+                "generated_tokens": 7,
+                "elapsed_seconds": 0.5207026450007106
+            },
+            "initial_prediction": "get_current_time",
+            "initial_correct": true,
+            "predicted_tool": "get_current_time",
+            "correct": true,
+            "option_map": {
+                "A": "get_weather",
+                "B": "no_tool",
+                "C": "extract_information",
+                "D": "get_current_time"
+            },
+            "hybrid_scores": {
+                "A": 0.056509571897850226,
+                "B": 0.012288089375942945,
+                "C": 0.048156270342774164,
+                "D": 0.8830460641924811
+            },
+            "candidate_probabilities": {
+                "A": 0.04453665018081665,
+                "B": 0.016384119167923927,
+                "C": 0.04453665018081665,
+                "D": 0.8945425748825073
+            },
+            "selection_latency_seconds": 0.09438335100094264,
+            "model_latency_seconds": 0.6150859960016533
+        },
+        {
+            "id": "TS_0214",
+            "query": "Berlin şehrinde şu anda günün hangi saatindeyiz?",
+            "expected_tool": "get_current_time",
+            "intent": {
+                "intent": "Şu anki saati öğrenmek.",
+                "raw_text": "Şu anki saati öğrenmek.",
+                "generated_tokens": 6,
+                "elapsed_seconds": 0.44765549399926385
+            },
+            "initial_prediction": "get_current_time",
+            "initial_correct": true,
+            "predicted_tool": "get_current_time",
+            "correct": true,
+            "option_map": {
+                "A": "convert_currency",
+                "B": "get_current_time",
+                "C": "no_tool",
+                "D": "get_weather"
+            },
+            "hybrid_scores": {
+                "A": 0.04084362194467933,
+                "B": 0.8877114965635164,
+                "C": 0.03437009174376726,
+                "D": 0.03707475342645654
+            },
+            "candidate_probabilities": {
+                "A": 0.01685873419046402,
+                "B": 0.9204556941986084,
+                "C": 0.04582678899168968,
+                "D": 0.01685873419046402
+            },
+            "selection_latency_seconds": 0.09396498500063899,
+            "model_latency_seconds": 0.5416204789999028
+        },
+        {
+            "id": "TS_0215",
+            "query": "Dubai şehrinde şu anda günün hangi saatindeyiz?",
+            "expected_tool": "get_current_time",
+            "intent": {
+                "intent": "Şu anki saati öğrenmek.",
+                "raw_text": "Şu anki saati öğrenmek.",
+                "generated_tokens": 6,
+                "elapsed_seconds": 0.4520963759987353
+            },
+            "initial_prediction": "get_current_time",
+            "initial_correct": true,
+            "predicted_tool": "get_current_time",
+            "correct": true,
+            "option_map": {
+                "A": "get_weather",
+                "B": "no_tool",
+                "C": "extract_information",
+                "D": "get_current_time"
+            },
+            "hybrid_scores": {
+                "A": 0.03871784140681052,
+                "B": 0.0048434059135615826,
+                "C": 0.035351034859071935,
+                "D": 0.9210877387753139
+            },
+            "candidate_probabilities": {
+                "A": 0.017554322257637978,
+                "B": 0.006457874551415443,
+                "C": 0.017554322257637978,
+                "D": 0.9584335088729858
+            },
+            "selection_latency_seconds": 0.09413025700087019,
+            "model_latency_seconds": 0.5462266329996055
+        },
+        {
+            "id": "TS_0216",
+            "query": "Paris için bugünün yerel tarihini öğren.",
+            "expected_tool": "get_current_time",
+            "intent": {
+                "intent": "Bugün 2023-10-... tarihinde Fransa'nın başkenti olan ve kültürel mirasıyla ünlü şehir.",
+                "raw_text": "Bugün 2023-10-... tarihinde Fransa'nın başkenti olan ve kültürel mirasıyla ünlü şehir.",
+                "generated_tokens": 20,
+                "elapsed_seconds": 1.456791730999612
+            },
+            "initial_prediction": "get_current_time",
+            "initial_correct": true,
+            "predicted_tool": "get_current_time",
+            "correct": true,
+            "option_map": {
+                "A": "get_weather",
+                "B": "no_tool",
+                "C": "translate",
+                "D": "get_current_time"
+            },
+            "hybrid_scores": {
+                "A": 0.054424866762130535,
+                "B": 0.04061591117807524,
+                "C": 0.0684131764692262,
+                "D": 0.8365460092689876
+            },
+            "candidate_probabilities": {
+                "A": 0.01685873419046402,
+                "B": 0.01685873419046402,
+                "C": 0.04582678899168968,
+                "D": 0.9204556941986084
+            },
+            "selection_latency_seconds": 0.0962018039990653,
+            "model_latency_seconds": 1.5529935349986772
+        },
+        {
+            "id": "TS_0217",
+            "query": "Seul için bugünün yerel tarihini öğren.",
+            "expected_tool": "get_current_time",
+            "intent": {
+                "intent": "Bugün Seoul'de gerçekleşen önemli tarihi olayları öğrenmek.",
+                "raw_text": "Bugün Seoul'de gerçekleşen önemli tarihi olayları öğrenmek.",
+                "generated_tokens": 10,
+                "elapsed_seconds": 0.7243916829993395
+            },
+            "initial_prediction": "get_current_time",
+            "initial_correct": true,
+            "predicted_tool": "get_current_time",
+            "correct": true,
+            "option_map": {
+                "A": "get_current_time",
+                "B": "translate",
+                "C": "get_weather",
+                "D": "no_tool"
+            },
+            "hybrid_scores": {
+                "A": 0.8491085563437332,
+                "B": 0.036775103246216356,
+                "C": 0.04911900446967513,
+                "D": 0.06499731323938754
+            },
+            "candidate_probabilities": {
+                "A": 0.9456828832626343,
+                "B": 0.0008623511530458927,
+                "C": 0.00637196097522974,
+                "D": 0.047082774341106415
+            },
+            "selection_latency_seconds": 0.09368790100052138,
+            "model_latency_seconds": 0.8180795839998609
+        },
+        {
+            "id": "TS_0218",
+            "query": "Toronto için bugünün yerel tarihini öğren.",
+            "expected_tool": "get_current_time",
+            "intent": {
+                "intent": "Bugün (soru sorulduğu gün) gerçekleşen önemli tarihi olayları öğrenmek.",
+                "raw_text": "Bugün (soru sorulduğu gün) gerçekleşen önemli tarihi olayları öğrenmek.",
+                "generated_tokens": 15,
+                "elapsed_seconds": 1.0959687039994606
+            },
+            "initial_prediction": "get_current_time",
+            "initial_correct": true,
+            "predicted_tool": "get_current_time",
+            "correct": true,
+            "option_map": {
+                "A": "no_tool",
+                "B": "get_weather",
+                "C": "get_current_time",
+                "D": "translate"
+            },
+            "hybrid_scores": {
+                "A": 0.037768645807581706,
+                "B": 0.043086822231263,
+                "C": 0.800113749868245,
+                "D": 0.11903071468843894
+            },
+            "candidate_probabilities": {
+                "A": 0.01578405126929283,
+                "B": 0.0058066281490027905,
+                "C": 0.8617799878120422,
+                "D": 0.11662924289703369
+            },
+            "selection_latency_seconds": 0.09545350100052019,
+            "model_latency_seconds": 1.1914222049999807
+        },
+        {
+            "id": "TS_0219",
+            "query": "Roma için bugünün yerel tarihini öğren.",
+            "expected_tool": "get_current_time",
+            "intent": {
+                "intent": "Bugünün tarihi bilgisini elde etmek.",
+                "raw_text": "Bugünün tarihi bilgisini elde etmek.",
+                "generated_tokens": 7,
+                "elapsed_seconds": 0.5238983120016201
+            },
+            "initial_prediction": "get_current_time",
+            "initial_correct": true,
+            "predicted_tool": "get_current_time",
+            "correct": true,
+            "option_map": {
+                "A": "get_current_time",
+                "B": "no_tool",
+                "C": "get_weather",
+                "D": "translate"
+            },
+            "hybrid_scores": {
+                "A": 0.87403558135214,
+                "B": 0.034894795494370884,
+                "C": 0.049676090012763505,
+                "D": 0.04139351672616521
+            },
+            "candidate_probabilities": {
+                "A": 0.9801866412162781,
+                "B": 0.00660444563254714,
+                "C": 0.00660444563254714,
+                "D": 0.00660444563254714
+            },
+            "selection_latency_seconds": 0.09150287199918239,
+            "model_latency_seconds": 0.6154011840008025
+        },
+        {
+            "id": "TS_0220",
+            "query": "Sidney için bugünün yerel tarihini öğren.",
+            "expected_tool": "get_current_time",
+            "intent": {
+                "intent": "Bugün Sydney'de gerçekleşen önemli tarihi olayları öğrenmek.",
+                "raw_text": "Bugün Sydney'de gerçekleşen önemli tarihi olayları öğrenmek.",
+                "generated_tokens": 10,
+                "elapsed_seconds": 0.7457386480000423
+            },
+            "initial_prediction": "get_current_time",
+            "initial_correct": true,
+            "predicted_tool": "get_current_time",
+            "correct": true,
+            "option_map": {
+                "A": "no_tool",
+                "B": "get_current_time",
+                "C": "translate",
+                "D": "get_weather"
+            },
+            "hybrid_scores": {
+                "A": 0.1147092972398077,
+                "B": 0.7988416502051319,
+                "C": 0.03436498109350582,
+                "D": 0.05208403374299039
+            },
+            "candidate_probabilities": {
+                "A": 0.11705891042947769,
+                "B": 0.8649548292160034,
+                "C": 0.0021440088748931885,
+                "D": 0.015842201188206673
+            },
+            "selection_latency_seconds": 0.09381999100151006,
+            "model_latency_seconds": 0.8395586390015524
+        },
+        {
+            "id": "TS_0261",
+            "query": "yapay zekâ konusunda güncel akademik yayınları araştır.",
+            "expected_tool": "search_web",
+            "intent": {
+                "intent": "Yapay zeka alanındaki en son araştırma makalelerini bulmak.",
+                "raw_text": "Yapay zeka alanındaki en son araştırma makalelerini bulmak.",
+                "generated_tokens": 11,
+                "elapsed_seconds": 0.8166572419995646
+            },
+            "initial_prediction": "search_web",
+            "initial_correct": true,
+            "predicted_tool": "search_web",
+            "correct": true,
+            "option_map": {
+                "A": "translate",
+                "B": "summarize",
+                "C": "search_web",
+                "D": "no_tool"
+            },
+            "hybrid_scores": {
+                "A": 0.04548405760160489,
+                "B": 0.05265804332499368,
+                "C": 0.8889233091373746,
+                "D": 0.012934573521466458
+            },
+            "candidate_probabilities": {
+                "A": 0.00660444563254714,
+                "B": 0.00660444563254714,
+                "C": 0.9801866412162781,
+                "D": 0.00660444563254714
+            },
+            "selection_latency_seconds": 0.0894092640010058,
+            "model_latency_seconds": 0.9060665060005704
+        },
+        {
+            "id": "TS_0262",
+            "query": "robotik konusunda güncel akademik yayınları araştır.",
+            "expected_tool": "search_web",
+            "intent": {
+                "intent": "Robotik alanındaki en son araştırma makalelerini bulmak.",
+                "raw_text": "Robotik alanındaki en son araştırma makalelerini bulmak.",
+                "generated_tokens": 11,
+                "elapsed_seconds": 0.8103634950002743
+            },
+            "initial_prediction": "search_web",
+            "initial_correct": true,
+            "predicted_tool": "search_web",
+            "correct": true,
+            "option_map": {
+                "A": "translate",
+                "B": "get_current_time",
+                "C": "no_tool",
+                "D": "search_web"
+            },
+            "hybrid_scores": {
+                "A": 0.07624697810800224,
+                "B": 0.04706204503454747,
+                "C": 0.0940072954866906,
+                "D": 0.7826836558758042
+            },
+            "candidate_probabilities": {
+                "A": 0.041772566735744476,
+                "B": 0.005653302650898695,
+                "C": 0.1135496124625206,
+                "D": 0.8390244841575623
+            },
+            "selection_latency_seconds": 0.09078968500034534,
+            "model_latency_seconds": 0.9011531800006196
+        },
+        {
+            "id": "TS_0263",
+            "query": "enerji konusunda güncel akademik yayınları araştır.",
+            "expected_tool": "search_web",
+            "intent": {
+                "intent": "Enerji alanındaki en son araştırma makalelerini bulmak.",
+                "raw_text": "Enerji alanındaki en son araştırma makalelerini bulmak.",
+                "generated_tokens": 10,
+                "elapsed_seconds": 0.7353619630011963
+            },
+            "initial_prediction": "search_web",
+            "initial_correct": true,
+            "predicted_tool": "search_web",
+            "correct": true,
+            "option_map": {
+                "A": "translate",
+                "B": "no_tool",
+                "C": "get_current_time",
+                "D": "search_web"
+            },
+            "hybrid_scores": {
+                "A": 0.061102617563033375,
+                "B": 0.02540266029823282,
+                "C": 0.08056797895925917,
+                "D": 0.8329267068578943
+            },
+            "candidate_probabilities": {
+                "A": 0.01685873419046402,
+                "B": 0.01685873419046402,
+                "C": 0.04582678899168968,
+                "D": 0.9204556941986084
+            },
+            "selection_latency_seconds": 0.09075449299962202,
+            "model_latency_seconds": 0.8261164560008183
+        },
+        {
+            "id": "TS_0264",
+            "query": "eğitim konusunda güncel akademik yayınları araştır.",
+            "expected_tool": "search_web",
+            "intent": {
+                "intent": "Güncel ve güvenilir kaynaklardan en son araştırma sonuçlarını derlemek.",
+                "raw_text": "Güncel ve güvenilir kaynaklardan en son araştırma sonuçlarını derlemek.",
+                "generated_tokens": 12,
+                "elapsed_seconds": 0.8836988799994288
+            },
+            "initial_prediction": "search_web",
+            "initial_correct": true,
+            "predicted_tool": "search_web",
+            "correct": true,
+            "option_map": {
+                "A": "translate",
+                "B": "search_web",
+                "C": "get_current_time",
+                "D": "no_tool"
+            },
+            "hybrid_scores": {
+                "A": 0.06109128397238815,
+                "B": 0.8697346908102581,
+                "C": 0.04726001142635164,
+                "D": 0.02191401588647787
+            },
+            "candidate_probabilities": {
+                "A": 0.01789907179772854,
+                "B": 0.977256178855896,
+                "C": 0.0024223760701715946,
+                "D": 0.0024223760701715946
+            },
+            "selection_latency_seconds": 0.09338381000088702,
+            "model_latency_seconds": 0.9770826900003158
+        },
+        {
+            "id": "TS_0265",
+            "query": "siber güvenlik konusunda güncel akademik yayınları araştır.",
+            "expected_tool": "search_web",
+            "intent": {
+                "intent": "Siber güvenlikle ilgili en son araştırma makalelerini bulmak.",
+                "raw_text": "Siber güvenlikle ilgili en son araştırma makalelerini bulmak.",
+                "generated_tokens": 12,
+                "elapsed_seconds": 0.8805041480009095
+            },
+            "initial_prediction": "search_web",
+            "initial_correct": true,
+            "predicted_tool": "search_web",
+            "correct": true,
+            "option_map": {
+                "A": "no_tool",
+                "B": "translate",
+                "C": "get_current_time",
+                "D": "search_web"
+            },
+            "hybrid_scores": {
+                "A": 0.02019501482362894,
+                "B": 0.03984393984659925,
+                "C": 0.03943595485392164,
+                "D": 0.9005250506618101
+            },
+            "candidate_probabilities": {
+                "A": 0.01775129698216915,
+                "B": 0.006530337501317263,
+                "C": 0.006530337501317263,
+                "D": 0.9691879749298096
+            },
+            "selection_latency_seconds": 0.09288349999951606,
+            "model_latency_seconds": 0.9733876480004255
+        },
+        {
+            "id": "TS_0266",
+            "query": "yapay zekâ ile ilgili güvenilir internet kaynaklarını bul.",
+            "expected_tool": "search_web",
+            "intent": {
+                "intent": "Yapay zeka hakkında doğru ve güncel bilgi kaynaklarına ulaşmak.",
+                "raw_text": "Yapay zeka hakkında doğru ve güncel bilgi kaynaklarına ulaşmak.",
+                "generated_tokens": 11,
+                "elapsed_seconds": 0.816279664000831
+            },
+            "initial_prediction": "search_web",
+            "initial_correct": true,
+            "predicted_tool": "search_web",
+            "correct": true,
+            "option_map": {
+                "A": "no_tool",
+                "B": "search_web",
+                "C": "calculate",
+                "D": "summarize"
+            },
+            "hybrid_scores": {
+                "A": 0.048382572305682714,
+                "B": 0.8347778895913331,
+                "C": 0.04376907843093536,
+                "D": 0.07307043937212702
+            },
+            "candidate_probabilities": {
+                "A": 0.0472731851041317,
+                "B": 0.9495073556900024,
+                "C": 0.0008658386650495231,
+                "D": 0.002353593474254012
+            },
+            "selection_latency_seconds": 0.08908442200117861,
+            "model_latency_seconds": 0.9053640860020096
+        },
+        {
+            "id": "TS_0267",
+            "query": "robotik ile ilgili güvenilir internet kaynaklarını bul.",
+            "expected_tool": "search_web",
+            "intent": {
+                "intent": "Robotik hakkında bilgi edinmek.",
+                "raw_text": "Robotik hakkında bilgi edinmek.",
+                "generated_tokens": 7,
+                "elapsed_seconds": 0.5299792929999967
+            },
+            "initial_prediction": "search_web",
+            "initial_correct": true,
+            "predicted_tool": "search_web",
+            "correct": true,
+            "option_map": {
+                "A": "summarize",
+                "B": "search_web",
+                "C": "no_tool",
+                "D": "calculate"
+            },
+            "hybrid_scores": {
+                "A": 0.0863363835644902,
+                "B": 0.841661911032733,
+                "C": 0.019245997352787654,
+                "D": 0.05275566823594907
+            },
+            "candidate_probabilities": {
+                "A": 0.01775129698216915,
+                "B": 0.9691879749298096,
+                "C": 0.006530337501317263,
+                "D": 0.006530337501317263
+            },
+            "selection_latency_seconds": 0.08852351899986388,
+            "model_latency_seconds": 0.6185028119998606
+        },
+        {
+            "id": "TS_0268",
+            "query": "enerji ile ilgili güvenilir internet kaynaklarını bul.",
+            "expected_tool": "search_web",
+            "intent": {
+                "intent": "Enerji hakkında doğru ve güncel bilgi kaynaklarına ulaşmak.",
+                "raw_text": "Enerji hakkında doğru ve güncel bilgi kaynaklarına ulaşmak.",
+                "generated_tokens": 10,
+                "elapsed_seconds": 0.7413851479996083
+            },
+            "initial_prediction": "search_web",
+            "initial_correct": true,
+            "predicted_tool": "search_web",
+            "correct": true,
+            "option_map": {
+                "A": "no_tool",
+                "B": "summarize",
+                "C": "calculate",
+                "D": "search_web"
+            },
+            "hybrid_scores": {
+                "A": 0.020081477733540506,
+                "B": 0.09499193139562273,
+                "C": 0.055364069436319406,
+                "D": 0.8295625647410171
+            },
+            "candidate_probabilities": {
+                "A": 0.006632133852690458,
+                "B": 0.0024398257955908775,
+                "C": 0.006632133852690458,
+                "D": 0.9842959642410278
+            },
+            "selection_latency_seconds": 0.08933594600057404,
+            "model_latency_seconds": 0.8307210940001823
+        },
+        {
+            "id": "TS_0269",
+            "query": "eğitim ile ilgili güvenilir internet kaynaklarını bul.",
+            "expected_tool": "search_web",
+            "intent": {
+                "intent": "Eğitimle alakalı doğru ve güncel bilgi kaynaklarına ulaşmak.",
+                "raw_text": "Eğitimle alakalı doğru ve güncel bilgi kaynaklarına ulaşmak.",
+                "generated_tokens": 11,
+                "elapsed_seconds": 0.8165640140014148
+            },
+            "initial_prediction": "search_web",
+            "initial_correct": true,
+            "predicted_tool": "search_web",
+            "correct": true,
+            "option_map": {
+                "A": "search_web",
+                "B": "no_tool",
+                "C": "calculate",
+                "D": "summarize"
+            },
+            "hybrid_scores": {
+                "A": 0.8321617251437857,
+                "B": 0.03203658487549678,
+                "C": 0.0534456195335174,
+                "D": 0.08235613868113062
+            },
+            "candidate_probabilities": {
+                "A": 0.9899730682373047,
+                "B": 0.00667038606479764,
+                "C": 0.000902738596778363,
+                "D": 0.0024538980796933174
+            },
+            "selection_latency_seconds": 0.08952533699994092,
+            "model_latency_seconds": 0.9060893510013557
+        },
+        {
+            "id": "TS_0270",
+            "query": "siber güvenlik ile ilgili güvenilir internet kaynaklarını bul.",
+            "expected_tool": "search_web",
+            "intent": {
+                "intent": "Güvenilir kaynaklardan bilgi toplamak.",
+                "raw_text": "Güvenilir kaynaklardan bilgi toplamak.",
+                "generated_tokens": 6,
+                "elapsed_seconds": 0.46402947199931077
+            },
+            "initial_prediction": "search_web",
+            "initial_correct": true,
+            "predicted_tool": "search_web",
+            "correct": true,
+            "option_map": {
+                "A": "calculate",
+                "B": "search_web",
+                "C": "summarize",
+                "D": "no_tool"
+            },
+            "hybrid_scores": {
+                "A": 0.04469541689607149,
+                "B": 0.8797336829611466,
+                "C": 0.05295224483941233,
+                "D": 0.022618628062184228
+            },
+            "candidate_probabilities": {
+                "A": 0.01755432039499283,
+                "B": 0.9584334492683411,
+                "C": 0.006457873620092869,
+                "D": 0.01755432039499283
+            },
+            "selection_latency_seconds": 0.09023315299964452,
+            "model_latency_seconds": 0.5542626249989553
+        },
+        {
+            "id": "TS_0311",
+            "query": "'Dosyaları dün teslim ettim.' ifadesini Fransızcaya aktar.",
+            "expected_tool": "translate",
+            "intent": {
+                "intent": "Bir eylemin tamamlandığını bildirmek.",
+                "raw_text": "Bir eylemin tamamlandığını bildirmek.",
+                "generated_tokens": 6,
+                "elapsed_seconds": 0.4612479709994659
+            },
+            "initial_prediction": "translate",
+            "initial_correct": true,
+            "predicted_tool": "translate",
+            "correct": true,
+            "option_map": {
+                "A": "summarize",
+                "B": "translate",
+                "C": "no_tool",
+                "D": "convert_currency"
+            },
+            "hybrid_scores": {
+                "A": 0.044086103807082555,
+                "B": 0.867524998185127,
+                "C": 0.02612173950890264,
+                "D": 0.06226717665967809
+            },
+            "candidate_probabilities": {
+                "A": 0.01736166886985302,
+                "B": 0.9479150176048279,
+                "C": 0.01736166886985302,
+                "D": 0.01736166886985302
+            },
+            "selection_latency_seconds": 0.08932994399947347,
+            "model_latency_seconds": 0.5505779149989394
+        },
+        {
+            "id": "TS_0312",
+            "query": "'Tren istasyona geç ulaştı.' ifadesini Fransızcaya aktar.",
+            "expected_tool": "translate",
+            "intent": {
+                "intent": "Bir olayın (trenin geliş) zamanlamasını belirtmek.",
+                "raw_text": "Bir olayın (trenin geliş) zamanlamasını belirtmek.",
+                "generated_tokens": 12,
+                "elapsed_seconds": 0.900308299000244
+            },
+            "initial_prediction": "translate",
+            "initial_correct": true,
+            "predicted_tool": "translate",
+            "correct": true,
+            "option_map": {
+                "A": "convert_currency",
+                "B": "search_web",
+                "C": "no_tool",
+                "D": "translate"
+            },
+            "hybrid_scores": {
+                "A": 0.06113936809707277,
+                "B": 0.05674229435906225,
+                "C": 0.2057837513512246,
+                "D": 0.676334590383592
+            },
+            "candidate_probabilities": {
+                "A": 0.004730360582470894,
+                "B": 0.03495289757847786,
+                "C": 0.25826898217201233,
+                "D": 0.7020477652549744
+            },
+            "selection_latency_seconds": 0.09394754399909289,
+            "model_latency_seconds": 0.9942558429993369
+        },
+        {
+            "id": "TS_0313",
+            "query": "'Bu kitap oldukça sürükleyici.' ifadesini Fransızcaya aktar.",
+            "expected_tool": "translate",
+            "intent": {
+                "intent": "Bir kitabın sürükleyiciliğini Fransızca olarak belirtmek.",
+                "raw_text": "Bir kitabın sürükleyiciliğini Fransızca olarak belirtmek.",
+                "generated_tokens": 11,
+                "elapsed_seconds": 0.8236627360001876
+            },
+            "initial_prediction": "translate",
+            "initial_correct": true,
+            "predicted_tool": "translate",
+            "correct": true,
+            "option_map": {
+                "A": "convert_currency",
+                "B": "summarize",
+                "C": "translate",
+                "D": "no_tool"
+            },
+            "hybrid_scores": {
+                "A": 0.036465430899939824,
+                "B": 0.03368666570872861,
+                "C": 0.9226027609688354,
+                "D": 0.007245148359677571
+            },
+            "candidate_probabilities": {
+                "A": 0.002412335015833378,
+                "B": 0.01782487891614437,
+                "C": 0.9732053875923157,
+                "D": 0.0065574063919484615
+            },
+            "selection_latency_seconds": 0.08905314699950395,
+            "model_latency_seconds": 0.9127158829996915
+        },
+        {
+            "id": "TS_0314",
+            "query": "'Pencereyi kapatabilir misiniz?' ifadesini Fransızcaya aktar.",
+            "expected_tool": "translate",
+            "intent": {
+                "intent": "Pencere kapatma işlemini talep etmek.",
+                "raw_text": "Pencere kapatma işlemini talep etmek.",
+                "generated_tokens": 7,
+                "elapsed_seconds": 0.5277331880006386
+            },
+            "initial_prediction": "translate",
+            "initial_correct": true,
+            "predicted_tool": "translate",
+            "correct": true,
+            "option_map": {
+                "A": "no_tool",
+                "B": "translate",
+                "C": "summarize",
+                "D": "extract_information"
+            },
+            "hybrid_scores": {
+                "A": 0.32360730202191956,
+                "B": 0.41772628258048783,
+                "C": 0.08819923787290722,
+                "D": 0.1704672166402335
+            },
+            "candidate_probabilities": {
+                "A": 0.4136219918727875,
+                "B": 0.4136219918727875,
+                "C": 0.020593024790287018,
+                "D": 0.1521630436182022
+            },
+            "selection_latency_seconds": 0.08891753799980506,
+            "model_latency_seconds": 0.6166507260004437
+        },
+        {
+            "id": "TS_0315",
+            "query": "'Yeni bir dil öğreniyorum.' ifadesini Fransızcaya aktar.",
+            "expected_tool": "translate",
+            "intent": {
+                "intent": "Yeni başlayan biri için Fransızca öğrenme sürecini basit ve anlaşılır şekilde özetlemek.",
+                "raw_text": "Yeni başlayan biri için Fransızca öğrenme sürecini basit ve anlaşılır şekilde özetlemek.",
+                "generated_tokens": 14,
+                "elapsed_seconds": 1.0320813580001413
+            },
+            "initial_prediction": "translate",
+            "initial_correct": true,
+            "predicted_tool": "translate",
+            "correct": true,
+            "option_map": {
+                "A": "extract_information",
+                "B": "translate",
+                "C": "summarize",
+                "D": "no_tool"
+            },
+            "hybrid_scores": {
+                "A": 0.1287279221275315,
+                "B": 0.7737253443774431,
+                "C": 0.046532615957685826,
+                "D": 0.051014050132868194
+            },
+            "candidate_probabilities": {
+                "A": 0.11662924289703369,
+                "B": 0.8617799878120422,
+                "C": 0.0058066281490027905,
+                "D": 0.01578405126929283
+            },
+            "selection_latency_seconds": 0.08925967600043805,
+            "model_latency_seconds": 1.1213410340005794
+        },
+        {
+            "id": "TS_0316",
+            "query": "'Dosyaları dün teslim ettim.' cümlesini İspanyolcaya tercüme et.",
+            "expected_tool": "translate",
+            "intent": {
+                "intent": "İspanyolca'ya çeviri yapmak.",
+                "raw_text": "İspanyolca'ya çeviri yapmak.",
+                "generated_tokens": 6,
+                "elapsed_seconds": 0.4529420110011415
+            },
+            "initial_prediction": "translate",
+            "initial_correct": true,
+            "predicted_tool": "translate",
+            "correct": true,
+            "option_map": {
+                "A": "summarize",
+                "B": "translate",
+                "C": "get_weather",
+                "D": "no_tool"
+            },
+            "hybrid_scores": {
+                "A": 0.09529353119864924,
+                "B": 0.7665979738814337,
+                "C": 0.11274748306718889,
+                "D": 0.025360992993446074
+            },
+            "candidate_probabilities": {
+                "A": 0.0413706935942173,
+                "B": 0.8309526443481445,
+                "C": 0.11245720833539963,
+                "D": 0.015219428576529026
+            },
+            "selection_latency_seconds": 0.08968993300004513,
+            "model_latency_seconds": 0.5426319440011866
+        },
+        {
+            "id": "TS_0317",
+            "query": "'Tren istasyona geç ulaştı.' cümlesini İspanyolcaya tercüme et.",
+            "expected_tool": "translate",
+            "intent": {
+                "intent": "Bir cümlenin anlamını koruyarak başka dile aktarılması.",
+                "raw_text": "Bir cümlenin anlamını koruyarak başka dile aktarılması.",
+                "generated_tokens": 9,
+                "elapsed_seconds": 0.6694914729996526
+            },
+            "initial_prediction": "translate",
+            "initial_correct": true,
+            "predicted_tool": "translate",
+            "correct": true,
+            "option_map": {
+                "A": "translate",
+                "B": "get_weather",
+                "C": "no_tool",
+                "D": "summarize"
+            },
+            "hybrid_scores": {
+                "A": 0.827866447068494,
+                "B": 0.05219474318394474,
+                "C": 0.04760780114372527,
+                "D": 0.0723310672771581
+            },
+            "candidate_probabilities": {
+                "A": 0.920455813407898,
+                "B": 0.01685873605310917,
+                "C": 0.04582679271697998,
+                "D": 0.01685873605310917
+            },
+            "selection_latency_seconds": 0.09080633200028387,
+            "model_latency_seconds": 0.7602978049999365
+        },
+        {
+            "id": "TS_0318",
+            "query": "'Bu kitap oldukça sürükleyici.' cümlesini İspanyolcaya tercüme et.",
+            "expected_tool": "translate",
+            "intent": {
+                "intent": "Bir kitabın İspanyolca çevirisini yapmak.",
+                "raw_text": "Bir kitabın İspanyolca çevirisini yapmak.",
+                "generated_tokens": 8,
+                "elapsed_seconds": 0.5933233460000338
+            },
+            "initial_prediction": "translate",
+            "initial_correct": true,
+            "predicted_tool": "translate",
+            "correct": true,
+            "option_map": {
+                "A": "no_tool",
+                "B": "get_weather",
+                "C": "translate",
+                "D": "summarize"
+            },
+            "hybrid_scores": {
+                "A": 0.03683889063791615,
+                "B": 0.029218199403424697,
+                "C": 0.8783884789792562,
+                "D": 0.055554489652725164
+            },
+            "candidate_probabilities": {
+                "A": 0.04582679271697998,
+                "B": 0.01685873605310917,
+                "C": 0.920455813407898,
+                "D": 0.01685873605310917
+            },
+            "selection_latency_seconds": 0.08994981700016069,
+            "model_latency_seconds": 0.6832731630001945
+        },
+        {
+            "id": "TS_0319",
+            "query": "'Pencereyi kapatabilir misiniz?' cümlesini İspanyolcaya tercüme et.",
+            "expected_tool": "translate",
+            "intent": {
+                "intent": "Pencere kapatma isteğini İspanyolca'ya çevirmek.",
+                "raw_text": "Pencere kapatma isteğini İspanyolca'ya çevirmek.",
+                "generated_tokens": 8,
+                "elapsed_seconds": 0.593077405999793
+            },
+            "initial_prediction": "translate",
+            "initial_correct": true,
+            "predicted_tool": "translate",
+            "correct": true,
+            "option_map": {
+                "A": "no_tool",
+                "B": "extract_information",
+                "C": "translate",
+                "D": "summarize"
+            },
+            "hybrid_scores": {
+                "A": 0.048044298170426596,
+                "B": 0.07018143838962002,
+                "C": 0.7796741670451073,
+                "D": 0.1021001550681683
+            },
+            "candidate_probabilities": {
+                "A": 0.04582679271697998,
+                "B": 0.01685873605310917,
+                "C": 0.920455813407898,
+                "D": 0.01685873605310917
+            },
+            "selection_latency_seconds": 0.09026310700028262,
+            "model_latency_seconds": 0.6833405130000756
+        },
+        {
+            "id": "TS_0320",
+            "query": "'Yeni bir dil öğreniyorum.' cümlesini İspanyolcaya tercüme et.",
+            "expected_tool": "translate",
+            "intent": {
+                "intent": "İspanyolca çeviri yapmak.",
+                "raw_text": "İspanyolca çeviri yapmak.",
+                "generated_tokens": 5,
+                "elapsed_seconds": 0.3792451669996808
+            },
+            "initial_prediction": "translate",
+            "initial_correct": true,
+            "predicted_tool": "translate",
+            "correct": true,
+            "option_map": {
+                "A": "no_tool",
+                "B": "translate",
+                "C": "summarize",
+                "D": "extract_information"
+            },
+            "hybrid_scores": {
+                "A": 0.23822718131944326,
+                "B": 0.6557084346799584,
+                "C": 0.060135333729699536,
+                "D": 0.04592903350709245
+            },
+            "candidate_probabilities": {
+                "A": 0.266317754983902,
+                "B": 0.7239266633987427,
+                "C": 0.004877779632806778,
+                "D": 0.004877779632806778
+            },
+            "selection_latency_seconds": 0.09055201499904797,
+            "model_latency_seconds": 0.4697971819987288
+        },
+        {
+            "id": "TS_0361",
+            "query": "Şu paragrafın ana fikrini yaz: Elektrikli araçlar bataryalarla çalışır. Şarj altyapısının yaygınlaşması kullanımı kolaylaştırır.",
+            "expected_tool": "summarize",
+            "intent": {
+                "intent": "Bataryalı elektrikli araçların şarj altyapısıyla kullanımının kolaylaşması",
+                "raw_text": "Bataryalı elektrikli araçların şarj altyapısıyla kullanımının kolaylaşması",
+                "generated_tokens": 12,
+                "elapsed_seconds": 0.8850318040003913
+            },
+            "initial_prediction": "summarize",
+            "initial_correct": true,
+            "predicted_tool": "summarize",
+            "correct": true,
+            "option_map": {
+                "A": "summarize",
+                "B": "search_web",
+                "C": "calculate",
+                "D": "no_tool"
+            },
+            "hybrid_scores": {
+                "A": 0.5029749084130747,
+                "B": 0.21328719023368065,
+                "C": 0.1169918671572462,
+                "D": 0.16674605095980483
+            },
+            "candidate_probabilities": {
+                "A": 0.534446656703949,
+                "B": 0.1966119408607483,
+                "C": 0.07232948392629623,
+                "D": 0.1966119408607483
+            },
+            "selection_latency_seconds": 0.09343233499930648,
+            "model_latency_seconds": 0.9784641389996978
+        },
+        {
+            "id": "TS_0362",
+            "query": "Şu paragrafın ana fikrini yaz: Arılar bitkilerin tozlaşmasına katkı sağlar. Yaşam alanlarının korunması önemlidir.",
+            "expected_tool": "summarize",
+            "intent": {
+                "intent": "Arıların bitki çeşitliliğine katkısını ve yaşam alanı korumanın önemini vurgulamak",
+                "raw_text": "Arıların bitki çeşitliliğine katkısını ve yaşam alanı korumanın önemini vurgulamak",
+                "generated_tokens": 13,
+                "elapsed_seconds": 0.9672143509997113
+            },
+            "initial_prediction": "summarize",
+            "initial_correct": true,
+            "predicted_tool": "summarize",
+            "correct": true,
+            "option_map": {
+                "A": "no_tool",
+                "B": "summarize",
+                "C": "translate",
+                "D": "convert_currency"
+            },
+            "hybrid_scores": {
+                "A": 0.10611113869587009,
+                "B": 0.7447960501730047,
+                "C": 0.09295671550001446,
+                "D": 0.05613609004317539
+            },
+            "candidate_probabilities": {
+                "A": 0.11547708511352539,
+                "B": 0.8532666563987732,
+                "C": 0.01562812551856041,
+                "D": 0.01562812551856041
+            },
+            "selection_latency_seconds": 0.0930097870004829,
+            "model_latency_seconds": 1.0602241380001942
+        },
+        {
+            "id": "TS_0363",
+            "query": "Şu paragrafın ana fikrini yaz: Uzaktan çalışma ulaşım ihtiyacını azaltabilir. Ancak ekip iletişimi dikkatle yönetilmelidir.",
+            "expected_tool": "summarize",
+            "intent": {
+                "intent": "Uzak çalışmanın iletişim zorluklarına rağmen ulaşımı azaltabileceği",
+                "raw_text": "Uzak çalışmanın iletişim zorluklarına rağmen ulaşımı azaltabileceği",
+                "generated_tokens": 10,
+                "elapsed_seconds": 0.7544769190008083
+            },
+            "initial_prediction": "summarize",
+            "initial_correct": true,
+            "predicted_tool": "extract_information",
+            "correct": false,
+            "option_map": {
+                "A": "extract_information",
+                "B": "no_tool",
+                "C": "summarize"
+            },
+            "hybrid_scores": {
+                "A": 0.48310263521047414,
+                "B": 0.22990752307168105,
+                "C": 0.2869898417178448
+            },
+            "candidate_probabilities": {
+                "A": 0.5761168599128723,
+                "B": 0.21194157004356384,
+                "C": 0.21194157004356384
+            },
+            "selection_latency_seconds": 0.08915164300015022,
+            "model_latency_seconds": 0.8436285620009585
+        },
+        {
+            "id": "TS_0364",
+            "query": "Şu paragrafın ana fikrini yaz: Şehirlerde yeşil alanlar sıcaklık artışını sınırlayabilir. Parklar sosyal yaşamı destekler.",
+            "expected_tool": "summarize",
+            "intent": {
+                "intent": "Yeşil alanların şehir iklimini ve yaşam kalitesini iyileştirmesi",
+                "raw_text": "Yeşil alanların şehir iklimini ve yaşam kalitesini iyileştirmesi",
+                "generated_tokens": 11,
+                "elapsed_seconds": 0.8255300290002197
+            },
+            "initial_prediction": "extract_information",
+            "initial_correct": false,
+            "predicted_tool": "extract_information",
+            "correct": false,
+            "option_map": {
+                "A": "no_tool",
+                "B": "extract_information",
+                "C": "get_weather",
+                "D": "summarize"
+            },
+            "hybrid_scores": {
+                "A": 0.3575006140160107,
+                "B": 0.3953932720044116,
+                "C": 0.15783565958461174,
+                "D": 0.08927042505830486
+            },
+            "candidate_probabilities": {
+                "A": 0.45764026045799255,
+                "B": 0.45764026045799255,
+                "C": 0.06193487346172333,
+                "D": 0.02278456650674343
+            },
+            "selection_latency_seconds": 0.09486077300061879,
+            "model_latency_seconds": 0.9203908020008384
+        },
+        {
+            "id": "TS_0365",
+            "query": "Şu paragrafın ana fikrini yaz: Veri güvenliği düzenli yedekleme gerektirir. Erişim yetkileri kontrol edilmelidir.",
+            "expected_tool": "summarize",
+            "intent": {
+                "intent": "Düzenli veri yedeklemenin önemini vurgulamak ve erişim kontrollerinin gerekliliğini belirtmek",
+                "raw_text": "Düzenli veri yedeklemenin önemini vurgulamak ve erişim kontrollerinin gerekliliğini belirtmek",
+                "generated_tokens": 12,
+                "elapsed_seconds": 0.8832301040001767
+            },
+            "initial_prediction": "summarize",
+            "initial_correct": true,
+            "predicted_tool": "search_web",
+            "correct": false,
+            "option_map": {
+                "A": "no_tool",
+                "B": "search_web",
+                "C": "summarize"
+            },
+            "hybrid_scores": {
+                "A": 0.29778069883024366,
+                "B": 0.3557987289454734,
+                "C": 0.3464205945760247
+            },
+            "candidate_probabilities": {
+                "A": 0.3333333432674408,
+                "B": 0.3333333432674408,
+                "C": 0.3333333432674408
+            },
+            "selection_latency_seconds": 0.0901321809997171,
+            "model_latency_seconds": 0.9733622849998937
+        },
+        {
+            "id": "TS_0366",
+            "query": "Bu metindeki temel noktaları kısaca aktar: Elektrikli araçlar bataryalarla çalışır. Şarj altyapısının yaygınlaşması kullanımı kolaylaştırır.",
+            "expected_tool": "summarize",
+            "intent": {
+                "intent": "Elektrikle çalışan araçların çalışma prensibini ve şarj altyapısıyla ilgili zorlukları özetlemek",
+                "raw_text": "Elektrikle çalışan araçların çalışma prensibini ve şarj altyapısıyla ilgili zorlukları özetlemek",
+                "generated_tokens": 14,
+                "elapsed_seconds": 1.0508582439997554
+            },
+            "initial_prediction": "summarize",
+            "initial_correct": true,
+            "predicted_tool": "summarize",
+            "correct": true,
+            "option_map": {
+                "A": "no_tool",
+                "B": "search_web",
+                "C": "summarize",
+                "D": "extract_information"
+            },
+            "hybrid_scores": {
+                "A": 0.03340558127587355,
+                "B": 0.06836069073492672,
+                "C": 0.7751344782984751,
+                "D": 0.12309921336914421
+            },
+            "candidate_probabilities": {
+                "A": 0.01685873419046402,
+                "B": 0.01685873419046402,
+                "C": 0.9204556941986084,
+                "D": 0.04582678899168968
+            },
+            "selection_latency_seconds": 0.09312663499986229,
+            "model_latency_seconds": 1.1439848789996176
+        },
+        {
+            "id": "TS_0367",
+            "query": "Bu metindeki temel noktaları kısaca aktar: Arılar bitkilerin tozlaşmasına katkı sağlar. Yaşam alanlarının korunması önemlidir.",
+            "expected_tool": "summarize",
+            "intent": {
+                "intent": "Arıların bitki çeşitliliğine ve gıda üretimine olan katkısının altını çizmek",
+                "raw_text": "Arıların bitki çeşitliliğine ve gıda üretimine olan katkısının altını çizmek",
+                "generated_tokens": 13,
+                "elapsed_seconds": 0.9574113950002356
+            },
+            "initial_prediction": "extract_information",
+            "initial_correct": false,
+            "predicted_tool": "extract_information",
+            "correct": false,
+            "option_map": {
+                "A": "no_tool",
+                "B": "extract_information",
+                "C": "summarize",
+                "D": "translate"
+            },
+            "hybrid_scores": {
+                "A": 0.17067687930062986,
+                "B": 0.5070301643310329,
+                "C": 0.2400272363715812,
+                "D": 0.08226570043898207
+            },
+            "candidate_probabilities": {
+                "A": 0.2060319185256958,
+                "B": 0.560052752494812,
+                "C": 0.2060319185256958,
+                "D": 0.027883384376764297
+            },
+            "selection_latency_seconds": 0.09338594699875102,
+            "model_latency_seconds": 1.0507973419989867
+        },
+        {
+            "id": "TS_0368",
+            "query": "Bu metindeki temel noktaları kısaca aktar: Uzaktan çalışma ulaşım ihtiyacını azaltabilir. Ancak ekip iletişimi dikkatle yönetilmelidir.",
+            "expected_tool": "summarize",
+            "intent": {
+                "intent": "İş yerinde iletişim ve işbirliği için uzaktan çalışmanın potansiyel faydalarını vurgulamak",
+                "raw_text": "İş yerinde iletişim ve işbirliği için uzaktan çalışmanın potansiyel faydalarını vurgulamak",
+                "generated_tokens": 12,
+                "elapsed_seconds": 0.8971224099987012
+            },
+            "initial_prediction": "summarize",
+            "initial_correct": true,
+            "predicted_tool": "summarize",
+            "correct": true,
+            "option_map": {
+                "A": "no_tool",
+                "B": "summarize",
+                "C": "extract_information"
+            },
+            "hybrid_scores": {
+                "A": 0.10095562067525976,
+                "B": 0.46222133385064473,
+                "C": 0.43682300077061187
+            },
+            "candidate_probabilities": {
+                "A": 0.06337893009185791,
+                "B": 0.46831050515174866,
+                "C": 0.46831050515174866
+            },
+            "selection_latency_seconds": 0.08868658900064474,
+            "model_latency_seconds": 0.9858089989993459
+        },
+        {
+            "id": "TS_0369",
+            "query": "Bu metindeki temel noktaları kısaca aktar: Şehirlerde yeşil alanlar sıcaklık artışını sınırlayabilir. Parklar sosyal yaşamı destekler.",
+            "expected_tool": "summarize",
+            "intent": {
+                "intent": "Yeşil alanların şehir iklimine ve yaşam kalitesine etkisini vurgulamak",
+                "raw_text": "Yeşil alanların şehir iklimine ve yaşam kalitesine etkisini vurgulamak",
+                "generated_tokens": 11,
+                "elapsed_seconds": 0.8086806190003699
+            },
+            "initial_prediction": "summarize",
+            "initial_correct": true,
+            "predicted_tool": "summarize",
+            "correct": true,
+            "option_map": {
+                "A": "no_tool",
+                "B": "get_weather",
+                "C": "summarize",
+                "D": "extract_information"
+            },
+            "hybrid_scores": {
+                "A": 0.052230392737354234,
+                "B": 0.09756979382360781,
+                "C": 0.7393517543678921,
+                "D": 0.1108481118072866
+            },
+            "candidate_probabilities": {
+                "A": 0.045002736151218414,
+                "B": 0.006090458016842604,
+                "C": 0.903904139995575,
+                "D": 0.045002736151218414
+            },
+            "selection_latency_seconds": 0.09407221299989033,
+            "model_latency_seconds": 0.9027528320002602
+        },
+        {
+            "id": "TS_0370",
+            "query": "Bu metindeki temel noktaları kısaca aktar: Veri güvenliği düzenli yedekleme gerektirir. Erişim yetkileri kontrol edilmelidir.",
+            "expected_tool": "summarize",
+            "intent": {
+                "intent": "Düzenli veri yedeklemesi ve erişim kontrolü ile güvenlik sağlamak",
+                "raw_text": "Düzenli veri yedeklemesi ve erişim kontrolü ile güvenlik sağlamak",
+                "generated_tokens": 11,
+                "elapsed_seconds": 0.8070371160010836
+            },
+            "initial_prediction": "extract_information",
+            "initial_correct": false,
+            "predicted_tool": "extract_information",
+            "correct": false,
+            "option_map": {
+                "A": "no_tool",
+                "B": "extract_information",
+                "C": "search_web",
+                "D": "summarize"
+            },
+            "hybrid_scores": {
+                "A": 0.0731954325263201,
+                "B": 0.743676684660157,
+                "C": 0.09329055700419045,
+                "D": 0.08983728948775195
+            },
+            "candidate_probabilities": {
+                "A": 0.04582678899168968,
+                "B": 0.9204556941986084,
+                "C": 0.01685873419046402,
+                "D": 0.01685873419046402
+            },
+            "selection_latency_seconds": 0.09350549399823649,
+            "model_latency_seconds": 0.9005426099993201
+        },
+        {
+            "id": "TS_0411",
+            "query": "Şu metinden meslek bilgisini çıkar: Selin, Eskişehir'de çalışan bir eczacıdır.",
+            "expected_tool": "extract_information",
+            "intent": {
+                "intent": "Meslek tespiti.",
+                "raw_text": "Meslek tespiti.",
+                "generated_tokens": 4,
+                "elapsed_seconds": 0.3016541130000405
+            },
+            "initial_prediction": "extract_information",
+            "initial_correct": true,
+            "predicted_tool": "extract_information",
+            "correct": true,
+            "option_map": {
+                "A": "summarize",
+                "B": "get_weather",
+                "C": "no_tool",
+                "D": "extract_information"
+            },
+            "hybrid_scores": {
+                "A": 0.0338950580925102,
+                "B": 0.046472508330241906,
+                "C": 0.20626985471717166,
+                "D": 0.7133625572068264
+            },
+            "candidate_probabilities": {
+                "A": 0.004837236367166042,
+                "B": 0.013148972764611244,
+                "C": 0.2641041874885559,
+                "D": 0.717909574508667
+            },
+            "selection_latency_seconds": 0.08900912999888533,
+            "model_latency_seconds": 0.39066324299892585
+        },
+        {
+            "id": "TS_0412",
+            "query": "Şu metinden meslek bilgisini çıkar: Kerem, Samsun'da yaşayan bir pilot.",
+            "expected_tool": "extract_information",
+            "intent": {
+                "intent": "Pilot mesleğini belirlemek.",
+                "raw_text": "Pilot mesleğini belirlemek.",
+                "generated_tokens": 5,
+                "elapsed_seconds": 0.3727441790015291
+            },
+            "initial_prediction": "extract_information",
+            "initial_correct": true,
+            "predicted_tool": "extract_information",
+            "correct": true,
+            "option_map": {
+                "A": "translate",
+                "B": "no_tool",
+                "C": "get_weather",
+                "D": "extract_information"
+            },
+            "hybrid_scores": {
+                "A": 0.024023432045275035,
+                "B": 0.00811356252680503,
+                "C": 0.17206209876943324,
+                "D": 0.7958009356459019
+            },
+            "candidate_probabilities": {
+                "A": 0.0021737858187407255,
+                "B": 0.0021737858187407255,
+                "C": 0.11868467926979065,
+                "D": 0.8769677877426147
+            },
+            "selection_latency_seconds": 0.08937721300026169,
+            "model_latency_seconds": 0.4621213920017908
+        },
+        {
+            "id": "TS_0413",
+            "query": "Şu metinden meslek bilgisini çıkar: Ece, Muğla'da çalışan bir tasarımcıdır.",
+            "expected_tool": "extract_information",
+            "intent": {
+                "intent": "Meslek tespiti.",
+                "raw_text": "Meslek tespiti.",
+                "generated_tokens": 4,
+                "elapsed_seconds": 0.302069006000238
+            },
+            "initial_prediction": "extract_information",
+            "initial_correct": true,
+            "predicted_tool": "extract_information",
+            "correct": true,
+            "option_map": {
+                "A": "no_tool",
+                "B": "summarize",
+                "C": "translate",
+                "D": "extract_information"
+            },
+            "hybrid_scores": {
+                "A": 0.00899209954404425,
+                "B": 0.04315740339866068,
+                "C": 0.03772113113098336,
+                "D": 0.910129392818251
+            },
+            "candidate_probabilities": {
+                "A": 0.002427460392937064,
+                "B": 0.00032852101139724255,
+                "C": 0.017936641350388527,
+                "D": 0.9793074131011963
+            },
+            "selection_latency_seconds": 0.0885411599992949,
+            "model_latency_seconds": 0.3906101659995329
+        },
+        {
+            "id": "TS_0414",
+            "query": "Şu metinden meslek bilgisini çıkar: Burak, Adana'da yaşayan bir veteriner.",
+            "expected_tool": "extract_information",
+            "intent": {
+                "intent": "Veteriner mesleğini belirlemek.",
+                "raw_text": "Veteriner mesleğini belirlemek.",
+                "generated_tokens": 5,
+                "elapsed_seconds": 0.3706658579994837
+            },
+            "initial_prediction": "extract_information",
+            "initial_correct": true,
+            "predicted_tool": "extract_information",
+            "correct": true,
+            "option_map": {
+                "A": "summarize",
+                "B": "translate",
+                "C": "extract_information",
+                "D": "no_tool"
+            },
+            "hybrid_scores": {
+                "A": 0.03550757742215148,
+                "B": 0.028745933041952117,
+                "C": 0.9207220005874455,
+                "D": 0.015024524920785343
+            },
+            "candidate_probabilities": {
+                "A": 0.0024500973522663116,
+                "B": 0.0024500973522663116,
+                "C": 0.9884397983551025,
+                "D": 0.00666005490347743
+            },
+            "selection_latency_seconds": 0.08842246499989415,
+            "model_latency_seconds": 0.45908832299937785
+        },
+        {
+            "id": "TS_0415",
+            "query": "Şu metinden meslek bilgisini çıkar: Aslı, Trabzon'da çalışan bir hemşiredir.",
+            "expected_tool": "extract_information",
+            "intent": {
+                "intent": "Meslek bilgisi (hemşire)",
+                "raw_text": "Meslek bilgisi (hemşire)",
+                "generated_tokens": 7,
+                "elapsed_seconds": 0.5245482749996881
+            },
+            "initial_prediction": "extract_information",
+            "initial_correct": true,
+            "predicted_tool": "extract_information",
+            "correct": true,
+            "option_map": {
+                "A": "summarize",
+                "B": "extract_information",
+                "C": "no_tool",
+                "D": "get_weather"
+            },
+            "hybrid_scores": {
+                "A": 0.03722441023865994,
+                "B": 0.8345679317759479,
+                "C": 0.04607049093518198,
+                "D": 0.08213713072862976
+            },
+            "candidate_probabilities": {
+                "A": 0.01685873419046402,
+                "B": 0.9204556941986084,
+                "C": 0.04582678899168968,
+                "D": 0.01685873419046402
+            },
+            "selection_latency_seconds": 0.08960165299868095,
+            "model_latency_seconds": 0.6141499279983691
+        },
+        {
+            "id": "TS_0416",
+            "query": "Bu metindeki kişi ve şehir bilgilerini listele: Selin, Eskişehir'de çalışan bir eczacıdır.",
+            "expected_tool": "extract_information",
+            "intent": {
+                "intent": "Metindeki belirli bilgileri (kişi adı) çıkarmak.",
+                "raw_text": "Metindeki belirli bilgileri (kişi adı) çıkarmak.",
+                "generated_tokens": 11,
+                "elapsed_seconds": 0.8193671810004162
+            },
+            "initial_prediction": "extract_information",
+            "initial_correct": true,
+            "predicted_tool": "extract_information",
+            "correct": true,
+            "option_map": {
+                "A": "search_web",
+                "B": "no_tool",
+                "C": "extract_information",
+                "D": "summarize"
+            },
+            "hybrid_scores": {
+                "A": 0.051516149023353754,
+                "B": 0.017380769220205518,
+                "C": 0.8638131927309624,
+                "D": 0.06728987540488574
+            },
+            "candidate_probabilities": {
+                "A": 0.017040329053997993,
+                "B": 0.006268786732107401,
+                "C": 0.9303704500198364,
+                "D": 0.046320416033267975
+            },
+            "selection_latency_seconds": 0.09245944900067116,
+            "model_latency_seconds": 0.9118266300010873
+        },
+        {
+            "id": "TS_0417",
+            "query": "Bu metindeki kişi ve şehir bilgilerini listele: Kerem, Samsun'da yaşayan bir pilot.",
+            "expected_tool": "extract_information",
+            "intent": {
+                "intent": "Metindeki belirli bilgileri (kişi adı) çıkarmak.",
+                "raw_text": "Metindeki belirli bilgileri (kişi adı) çıkarmak.",
+                "generated_tokens": 11,
+                "elapsed_seconds": 0.8179014870001993
+            },
+            "initial_prediction": "extract_information",
+            "initial_correct": true,
+            "predicted_tool": "extract_information",
+            "correct": true,
+            "option_map": {
+                "A": "no_tool",
+                "B": "extract_information",
+                "C": "get_weather",
+                "D": "search_web"
+            },
+            "hybrid_scores": {
+                "A": 0.08795858027357091,
+                "B": 0.7062530981795822,
+                "C": 0.09937200733973865,
+                "D": 0.10641629744330197
+            },
+            "candidate_probabilities": {
+                "A": 0.10249119251966476,
+                "B": 0.7573131918907166,
+                "C": 0.03770440071821213,
+                "D": 0.10249119251966476
+            },
+            "selection_latency_seconds": 0.09460976899936213,
+            "model_latency_seconds": 0.9125112559995614
+        },
+        {
+            "id": "TS_0418",
+            "query": "Bu metindeki kişi ve şehir bilgilerini listele: Ece, Muğla'da çalışan bir tasarımcıdır.",
+            "expected_tool": "extract_information",
+            "intent": {
+                "intent": "Kişi (Ece) ile yaşadığı yer/iş yeri arasındaki ilişkiyi belirlemek.",
+                "raw_text": "Kişi (Ece) ile yaşadığı yer/iş yeri arasındaki ilişkiyi belirlemek.",
+                "generated_tokens": 15,
+                "elapsed_seconds": 1.1107806249983696
+            },
+            "initial_prediction": "extract_information",
+            "initial_correct": true,
+            "predicted_tool": "extract_information",
+            "correct": true,
+            "option_map": {
+                "A": "search_web",
+                "B": "no_tool",
+                "C": "summarize",
+                "D": "extract_information"
+            },
+            "hybrid_scores": {
+                "A": 0.045749567913788855,
+                "B": 0.02454770679000795,
+                "C": 0.0718652261832734,
+                "D": 0.8578374627913494
+            },
+            "candidate_probabilities": {
+                "A": 0.01685873419046402,
+                "B": 0.01685873419046402,
+                "C": 0.04582678899168968,
+                "D": 0.9204556941986084
+            },
+            "selection_latency_seconds": 0.09453746899998805,
+            "model_latency_seconds": 1.2053180939983577
+        },
+        {
+            "id": "TS_0419",
+            "query": "Bu metindeki kişi ve şehir bilgilerini listele: Burak, Adana'da yaşayan bir veteriner.",
+            "expected_tool": "extract_information",
+            "intent": {
+                "intent": "Bir kişinin yaşadığı yer bilgisini çıkarmak.",
+                "raw_text": "Bir kişinin yaşadığı yer bilgisini çıkarmak.",
+                "generated_tokens": 8,
+                "elapsed_seconds": 0.6034013389999018
+            },
+            "initial_prediction": "extract_information",
+            "initial_correct": true,
+            "predicted_tool": "extract_information",
+            "correct": true,
+            "option_map": {
+                "A": "search_web",
+                "B": "summarize",
+                "C": "no_tool",
+                "D": "extract_information"
+            },
+            "hybrid_scores": {
+                "A": 0.04403552470608265,
+                "B": 0.03583867659289466,
+                "C": 0.10133217057002464,
+                "D": 0.8187936073072073
+            },
+            "candidate_probabilities": {
+                "A": 0.005895043723285198,
+                "B": 0.0007978074136190116,
+                "C": 0.11840511113405228,
+                "D": 0.8749020099639893
+            },
+            "selection_latency_seconds": 0.09003513000061503,
+            "model_latency_seconds": 0.6934364690005168
+        },
+        {
+            "id": "TS_0420",
+            "query": "Bu metindeki kişi ve şehir bilgilerini listele: Aslı, Trabzon'da çalışan bir hemşiredir.",
+            "expected_tool": "extract_information",
+            "intent": {
+                "intent": "Metin içindeki belirli bilgileri (kişi adı) çıkarmak.",
+                "raw_text": "Metin içindeki belirli bilgileri (kişi adı) çıkarmak.",
+                "generated_tokens": 11,
+                "elapsed_seconds": 0.8237521609989926
+            },
+            "initial_prediction": "extract_information",
+            "initial_correct": true,
+            "predicted_tool": "extract_information",
+            "correct": true,
+            "option_map": {
+                "A": "no_tool",
+                "B": "extract_information",
+                "C": "get_weather",
+                "D": "summarize"
+            },
+            "hybrid_scores": {
+                "A": 0.1939961287647155,
+                "B": 0.6274313888030011,
+                "C": 0.08313622933430513,
+                "D": 0.09543623354020425
+            },
+            "candidate_probabilities": {
+                "A": 0.23688283562660217,
+                "B": 0.6439142227172852,
+                "C": 0.03205860033631325,
+                "D": 0.08714431524276733
+            },
+            "selection_latency_seconds": 0.09377977199983434,
+            "model_latency_seconds": 0.917531932998827
+        },
+        {
+            "id": "TS_0461",
+            "query": "kullanici1@example.com adresine görüşme talebimi ilet.",
+            "expected_tool": "send_email",
+            "intent": {
+                "intent": "Bir e-posta adresi aracılığıyla iletişim kurmak.",
+                "raw_text": "Bir e-posta adresi aracılığıyla iletişim kurmak.",
+                "generated_tokens": 9,
+                "elapsed_seconds": 0.6632992480008397
+            },
+            "initial_prediction": "send_email",
+            "initial_correct": true,
+            "predicted_tool": "send_email",
+            "correct": true,
+            "option_map": {
+                "A": "calculate",
+                "B": "summarize",
+                "C": "no_tool",
+                "D": "send_email"
+            },
+            "hybrid_scores": {
+                "A": 0.02374722527186779,
+                "B": 0.031135883760352905,
+                "C": 0.09725596323780822,
+                "D": 0.8478609221420357
+            },
+            "candidate_probabilities": {
+                "A": 0.01562812551856041,
+                "B": 0.01562812551856041,
+                "C": 0.11547708511352539,
+                "D": 0.8532666563987732
+            },
+            "selection_latency_seconds": 0.08917981100057659,
+            "model_latency_seconds": 0.7524790590014163
+        },
+        {
+            "id": "TS_0462",
+            "query": "kullanici2@example.com adresine görüşme talebimi ilet.",
+            "expected_tool": "send_email",
+            "intent": {
+                "intent": "Bir e-posta adresi aracılığıyla iletişim kurmak.",
+                "raw_text": "Bir e-posta adresi aracılığıyla iletişim kurmak.",
+                "generated_tokens": 9,
+                "elapsed_seconds": 0.6661932090009941
+            },
+            "initial_prediction": "send_email",
+            "initial_correct": true,
+            "predicted_tool": "send_email",
+            "correct": true,
+            "option_map": {
+                "A": "summarize",
+                "B": "calculate",
+                "C": "send_email",
+                "D": "no_tool"
+            },
+            "hybrid_scores": {
+                "A": 0.021231571674061287,
+                "B": 0.013842913185576174,
+                "C": 0.9408530639848778,
+                "D": 0.024072453250960576
+            },
+            "candidate_probabilities": {
+                "A": 0.0024223760701715946,
+                "B": 0.0024223760701715946,
+                "C": 0.977256178855896,
+                "D": 0.01789907179772854
+            },
+            "selection_latency_seconds": 0.08882231799907458,
+            "model_latency_seconds": 0.7550155270000687
+        },
+        {
+            "id": "TS_0463",
+            "query": "kullanici3@example.com adresine görüşme talebimi ilet.",
+            "expected_tool": "send_email",
+            "intent": {
+                "intent": "Kullanıcıdan gelen e-posta adresini doğrulamak.",
+                "raw_text": "Kullanıcıdan gelen e-posta adresini doğrulamak.",
+                "generated_tokens": 9,
+                "elapsed_seconds": 0.6645169240000541
+            },
+            "initial_prediction": "send_email",
+            "initial_correct": true,
+            "predicted_tool": "send_email",
+            "correct": true,
+            "option_map": {
+                "A": "summarize",
+                "B": "calculate",
+                "C": "send_email",
+                "D": "no_tool"
+            },
+            "hybrid_scores": {
+                "A": 0.024116379670513142,
+                "B": 0.024806377923445973,
+                "C": 0.9056887673578331,
+                "D": 0.04538846142761516
+            },
+            "candidate_probabilities": {
+                "A": 0.006268786732107401,
+                "B": 0.017040329053997993,
+                "C": 0.9303704500198364,
+                "D": 0.046320416033267975
+            },
+            "selection_latency_seconds": 0.0887756009997247,
+            "model_latency_seconds": 0.7532925249997788
+        },
+        {
+            "id": "TS_0464",
+            "query": "kullanici4@example.com adresine görüşme talebimi ilet.",
+            "expected_tool": "send_email",
+            "intent": {
+                "intent": "Bir e-posta adresi aracılığıyla iletişim kurmak.",
+                "raw_text": "Bir e-posta adresi aracılığıyla iletişim kurmak.",
+                "generated_tokens": 9,
+                "elapsed_seconds": 0.6654117760008376
+            },
+            "initial_prediction": "send_email",
+            "initial_correct": true,
+            "predicted_tool": "send_email",
+            "correct": true,
+            "option_map": {
+                "A": "send_email",
+                "B": "summarize",
+                "C": "calculate",
+                "D": "no_tool"
+            },
+            "hybrid_scores": {
+                "A": 0.5782715129098961,
+                "B": 0.021910259612550307,
+                "C": 0.018809522249134455,
+                "D": 0.3810087324696045
+            },
+            "candidate_probabilities": {
+                "A": 0.4938141107559204,
+                "B": 0.0033272933214902878,
+                "C": 0.009044521488249302,
+                "D": 0.4938141107559204
+            },
+            "selection_latency_seconds": 0.08869000999948184,
+            "model_latency_seconds": 0.7541017860003194
+        },
+        {
+            "id": "TS_0465",
+            "query": "kullanici5@example.com adresine görüşme talebimi ilet.",
+            "expected_tool": "send_email",
+            "intent": {
+                "intent": "Bir e-posta adresi aracılığıyla iletişim kurmak.",
+                "raw_text": "Bir e-posta adresi aracılığıyla iletişim kurmak.",
+                "generated_tokens": 9,
+                "elapsed_seconds": 0.6644040769988351
+            },
+            "initial_prediction": "send_email",
+            "initial_correct": true,
+            "predicted_tool": "send_email",
+            "correct": true,
+            "option_map": {
+                "A": "send_email",
+                "B": "calculate",
+                "C": "summarize",
+                "D": "no_tool"
+            },
+            "hybrid_scores": {
+                "A": 0.5782715129098961,
+                "B": 0.018809522249134455,
+                "C": 0.021910259612550307,
+                "D": 0.3810087324696045
+            },
+            "candidate_probabilities": {
+                "A": 0.4938141107559204,
+                "B": 0.009044521488249302,
+                "C": 0.0033272933214902878,
+                "D": 0.4938141107559204
+            },
+            "selection_latency_seconds": 0.08919085199886467,
+            "model_latency_seconds": 0.7535949289976998
+        },
+        {
+            "id": "TS_0466",
+            "query": "kullanici1@example.com adresine başvurumu e-posta ile gönder.",
+            "expected_tool": "send_email",
+            "intent": {
+                "intent": "E-postayla başvuru yapmak.",
+                "raw_text": "E-postayla başvuru yapmak.",
+                "generated_tokens": 7,
+                "elapsed_seconds": 0.5227642810004909
+            },
+            "initial_prediction": "send_email",
+            "initial_correct": true,
+            "predicted_tool": "send_email",
+            "correct": true,
+            "option_map": {
+                "A": "calculate",
+                "B": "no_tool",
+                "C": "translate",
+                "D": "send_email"
+            },
+            "hybrid_scores": {
+                "A": 0.023732281238976992,
+                "B": 0.019605147356218544,
+                "C": 0.03078062125974646,
+                "D": 0.9258819229038727
+            },
+            "candidate_probabilities": {
+                "A": 0.006457873620092869,
+                "B": 0.01755432039499283,
+                "C": 0.01755432039499283,
+                "D": 0.9584334492683411
+            },
+            "selection_latency_seconds": 0.08912277400122548,
+            "model_latency_seconds": 0.6118870550017164
+        },
+        {
+            "id": "TS_0467",
+            "query": "kullanici2@example.com adresine başvurumu e-posta ile gönder.",
+            "expected_tool": "send_email",
+            "intent": {
+                "intent": "E-postayı göndermek.",
+                "raw_text": "E-postayı göndermek.",
+                "generated_tokens": 6,
+                "elapsed_seconds": 0.45340815800045675
+            },
+            "initial_prediction": "send_email",
+            "initial_correct": true,
+            "predicted_tool": "send_email",
+            "correct": true,
+            "option_map": {
+                "A": "no_tool",
+                "B": "translate",
+                "C": "send_email",
+                "D": "calculate"
+            },
+            "hybrid_scores": {
+                "A": 0.008284748876052794,
+                "B": 0.01946022277958071,
+                "C": 0.9515208012493622,
+                "D": 0.02073421783998621
+            },
+            "candidate_probabilities": {
+                "A": 0.0024604557547718287,
+                "B": 0.0024604557547718287,
+                "C": 0.9926186203956604,
+                "D": 0.0024604557547718287
+            },
+            "selection_latency_seconds": 0.09031719199992949,
+            "model_latency_seconds": 0.5437253500003862
+        },
+        {
+            "id": "TS_0468",
+            "query": "kullanici3@example.com adresine başvurumu e-posta ile gönder.",
+            "expected_tool": "send_email",
+            "intent": {
+                "intent": "Kullanıcıdan gelen başvuru talebini kabul etmek.",
+                "raw_text": "Kullanıcıdan gelen başvuru talebini kabul etmek.",
+                "generated_tokens": 9,
+                "elapsed_seconds": 0.665942993000499
+            },
+            "initial_prediction": "send_email",
+            "initial_correct": true,
+            "predicted_tool": "send_email",
+            "correct": true,
+            "option_map": {
+                "A": "translate",
+                "B": "calculate",
+                "C": "no_tool",
+                "D": "send_email"
+            },
+            "hybrid_scores": {
+                "A": 0.043060522913274675,
+                "B": 0.04433451797368017,
+                "C": 0.19445870507699892,
+                "D": 0.7181462652119172
+            },
+            "candidate_probabilities": {
+                "A": 0.03392752259969711,
+                "B": 0.03392752259969711,
+                "C": 0.2506923973560333,
+                "D": 0.6814525723457336
+            },
+            "selection_latency_seconds": 0.09013837499878719,
+            "model_latency_seconds": 0.7560813679992862
+        },
+        {
+            "id": "TS_0469",
+            "query": "kullanici4@example.com adresine başvurumu e-posta ile gönder.",
+            "expected_tool": "send_email",
+            "intent": {
+                "intent": "Kullanıcıdan gelen başvuru talebini kabul etmek.",
+                "raw_text": "Kullanıcıdan gelen başvuru talebini kabul etmek.",
+                "generated_tokens": 9,
+                "elapsed_seconds": 0.6635218920000625
+            },
+            "initial_prediction": "send_email",
+            "initial_correct": true,
+            "predicted_tool": "send_email",
+            "correct": true,
+            "option_map": {
+                "A": "calculate",
+                "B": "no_tool",
+                "C": "translate",
+                "D": "send_email"
+            },
+            "hybrid_scores": {
+                "A": 0.031176965399850282,
+                "B": 0.03984189469558641,
+                "C": 0.05101736859911433,
+                "D": 0.8779637671144974
+            },
+            "candidate_probabilities": {
+                "A": 0.016384119167923927,
+                "B": 0.04453665018081665,
+                "C": 0.04453665018081665,
+                "D": 0.8945425748825073
+            },
+            "selection_latency_seconds": 0.089856136999515,
+            "model_latency_seconds": 0.7533780289995775
+        },
+        {
+            "id": "TS_0470",
+            "query": "kullanici5@example.com adresine başvurumu e-posta ile gönder.",
+            "expected_tool": "send_email",
+            "intent": {
+                "intent": "Kullanıcıdan gelen başvuru talebini kabul etmek.",
+                "raw_text": "Kullanıcıdan gelen başvuru talebini kabul etmek.",
+                "generated_tokens": 9,
+                "elapsed_seconds": 0.6654048439995677
+            },
+            "initial_prediction": "send_email",
+            "initial_correct": true,
+            "predicted_tool": "send_email",
+            "correct": true,
+            "option_map": {
+                "A": "send_email",
+                "B": "no_tool",
+                "C": "translate",
+                "D": "calculate"
+            },
+            "hybrid_scores": {
+                "A": 0.9495366371305954,
+                "B": 0.011442196608572153,
+                "C": 0.018291934911085612,
+                "D": 0.020729299583677325
+            },
+            "candidate_probabilities": {
+                "A": 0.9899730682373047,
+                "B": 0.00667038606479764,
+                "C": 0.000902738596778363,
+                "D": 0.0024538980796933174
+            },
+            "selection_latency_seconds": 0.0892111080011091,
+            "model_latency_seconds": 0.7546159520006768
+        },
+        {
+            "id": "TS_0511",
+            "query": "fotosentez nasıl çalışır?",
+            "expected_tool": "no_tool",
+            "intent": {
+                "intent": "Bitkilerin güneş ışığını kullanarak besin üretme sürecini açıklamak.",
+                "raw_text": "Bitkilerin güneş ışığını kullanarak besin üretme sürecini açıklamak.",
+                "generated_tokens": 11,
+                "elapsed_seconds": 0.8115183320005599
+            },
+            "initial_prediction": "no_tool",
+            "initial_correct": true,
+            "predicted_tool": "no_tool",
+            "correct": true,
+            "option_map": {
+                "A": "get_weather",
+                "B": "calculate",
+                "C": "extract_information",
+                "D": "no_tool"
+            },
+            "hybrid_scores": {
+                "A": 0.222853466304924,
+                "B": 0.03670376434926382,
+                "C": 0.2575070827500743,
+                "D": 0.48293566703796387
+            },
+            "candidate_probabilities": {
+                "A": 0.08714431524276733,
+                "B": 0.03205860033631325,
+                "C": 0.23688283562660217,
+                "D": 0.6439142227172852
+            },
+            "selection_latency_seconds": 0.08930642499944952,
+            "model_latency_seconds": 0.9008247570000094
+        },
+        {
+            "id": "TS_0512",
+            "query": "yer çekimi nasıl çalışır?",
+            "expected_tool": "no_tool",
+            "intent": {
+                "intent": "Yer çekiminin fiziksel mekanizmasını açıklamak.",
+                "raw_text": "Yer çekiminin fiziksel mekanizmasını açıklamak.",
+                "generated_tokens": 8,
+                "elapsed_seconds": 0.5865593430007721
+            },
+            "initial_prediction": "get_weather",
+            "initial_correct": false,
+            "predicted_tool": "get_weather",
+            "correct": false,
+            "option_map": {
+                "A": "extract_information",
+                "B": "no_tool",
+                "C": "get_weather"
+            },
+            "hybrid_scores": {
+                "A": 0.18506329893395013,
+                "B": 0.3651636068636197,
+                "C": 0.44977313890591375
+            },
+            "candidate_probabilities": {
+                "A": 0.15536242723464966,
+                "B": 0.42231881618499756,
+                "C": 0.42231881618499756
+            },
+            "selection_latency_seconds": 0.08849020700108667,
+            "model_latency_seconds": 0.6750495500018587
+        },
+        {
+            "id": "TS_0513",
+            "query": "asal sayı nasıl çalışır?",
+            "expected_tool": "no_tool",
+            "intent": {
+                "intent": "Asal sayıların tanımını ve özelliklerini açıklamak.",
+                "raw_text": "Asal sayıların tanımını ve özelliklerini açıklamak.",
+                "generated_tokens": 9,
+                "elapsed_seconds": 0.6708311080001295
+            },
+            "initial_prediction": "no_tool",
+            "initial_correct": true,
+            "predicted_tool": "no_tool",
+            "correct": true,
+            "option_map": {
+                "A": "calculate",
+                "B": "get_weather",
+                "C": "extract_information",
+                "D": "no_tool"
+            },
+            "hybrid_scores": {
+                "A": 0.11773437578591098,
+                "B": 0.12252537173912185,
+                "C": 0.24314698478663915,
+                "D": 0.5165932526707515
+            },
+            "candidate_probabilities": {
+                "A": 0.08962881565093994,
+                "B": 0.004462356213480234,
+                "C": 0.24363641440868378,
+                "D": 0.6622723937034607
+            },
+            "selection_latency_seconds": 0.08949846799987426,
+            "model_latency_seconds": 0.7603295760000037
+        },
+        {
+            "id": "TS_0514",
+            "query": "hücre bölünmesi nasıl çalışır?",
+            "expected_tool": "no_tool",
+            "intent": {
+                "intent": "Hücre bölünmesinin mekanizmasını açıklamak.",
+                "raw_text": "Hücre bölünmesinin mekanizmasını açıklamak.",
+                "generated_tokens": 7,
+                "elapsed_seconds": 0.5262533830009488
+            },
+            "initial_prediction": "extract_information",
+            "initial_correct": false,
+            "predicted_tool": "no_tool",
+            "correct": true,
+            "option_map": {
+                "A": "get_weather",
+                "B": "no_tool",
+                "C": "extract_information"
+            },
+            "hybrid_scores": {
+                "A": 0.2037060781064397,
+                "B": 0.4353552731336127,
+                "C": 0.36093869346343116
+            },
+            "candidate_probabilities": {
+                "A": 0.15536242723464966,
+                "B": 0.42231881618499756,
+                "C": 0.42231881618499756
+            },
+            "selection_latency_seconds": 0.08790652100105945,
+            "model_latency_seconds": 0.6141599040020083
+        },
+        {
+            "id": "TS_0515",
+            "query": "ekosistem nasıl çalışır?",
+            "expected_tool": "no_tool",
+            "intent": {
+                "intent": "Ekosistemlerin işleyişini açıklamak.",
+                "raw_text": "Ekosistemlerin işleyişini açıklamak.",
+                "generated_tokens": 7,
+                "elapsed_seconds": 0.518271803000971
+            },
+            "initial_prediction": "get_weather",
+            "initial_correct": false,
+            "predicted_tool": "extract_information",
+            "correct": false,
+            "option_map": {
+                "A": "no_tool",
+                "B": "extract_information",
+                "C": "get_weather"
+            },
+            "hybrid_scores": {
+                "A": 0.2567738136149288,
+                "B": 0.4857110379788735,
+                "C": 0.25751514840619766
+            },
+            "candidate_probabilities": {
+                "A": 0.21194157004356384,
+                "B": 0.5761168599128723,
+                "C": 0.21194157004356384
+            },
+            "selection_latency_seconds": 0.08806978299980983,
+            "model_latency_seconds": 0.6063415860007808
+        },
+        {
+            "id": "TS_0516",
+            "query": "fotosentez hakkında temel bilgi ver.",
+            "expected_tool": "no_tool",
+            "intent": {
+                "intent": "Fotosentezin ne olduğunu ve nasıl çalıştığını kısaca açıklamak.",
+                "raw_text": "Fotosentezin ne olduğunu ve nasıl çalıştığını kısaca açıklamak.",
+                "generated_tokens": 13,
+                "elapsed_seconds": 0.9695844079997187
+            },
+            "initial_prediction": "no_tool",
+            "initial_correct": true,
+            "predicted_tool": "search_web",
+            "correct": false,
+            "option_map": {
+                "A": "translate",
+                "B": "extract_information",
+                "C": "search_web",
+                "D": "no_tool"
+            },
+            "hybrid_scores": {
+                "A": 0.13787286104081653,
+                "B": 0.263587571867265,
+                "C": 0.36314064130712886,
+                "D": 0.23539893696066042
+            },
+            "candidate_probabilities": {
+                "A": 0.10923178493976593,
+                "B": 0.2969227433204651,
+                "C": 0.2969227433204651,
+                "D": 0.2969227433204651
+            },
+            "selection_latency_seconds": 0.08936564699979499,
+            "model_latency_seconds": 1.0589500549995137
+        },
+        {
+            "id": "TS_0517",
+            "query": "yer çekimi hakkında temel bilgi ver.",
+            "expected_tool": "no_tool",
+            "intent": {
+                "intent": "Yer çekiminin ne olduğunu ve nasıl çalıştığını açıklamak.",
+                "raw_text": "Yer çekiminin ne olduğunu ve nasıl çalıştığını açıklamak.",
+                "generated_tokens": 11,
+                "elapsed_seconds": 0.8129639030012186
+            },
+            "initial_prediction": "no_tool",
+            "initial_correct": true,
+            "predicted_tool": "no_tool",
+            "correct": true,
+            "option_map": {
+                "A": "translate",
+                "B": "extract_information",
+                "C": "no_tool",
+                "D": "search_web"
+            },
+            "hybrid_scores": {
+                "A": 0.12295672952627404,
+                "B": 0.10979445181566853,
+                "C": 0.5528099620598829,
+                "D": 0.21443882865849737
+            },
+            "candidate_probabilities": {
+                "A": 0.09625513106584549,
+                "B": 0.09625513106584549,
+                "C": 0.7112345695495605,
+                "D": 0.09625513106584549
+            },
+            "selection_latency_seconds": 0.0893121989993233,
+            "model_latency_seconds": 0.9022761020005419
+        },
+        {
+            "id": "TS_0518",
+            "query": "asal sayı hakkında temel bilgi ver.",
+            "expected_tool": "no_tool",
+            "intent": {
+                "intent": "asallık kavramını ve özelliklerini açıklamak.",
+                "raw_text": "asallık kavramını ve özelliklerini açıklamak.",
+                "generated_tokens": 8,
+                "elapsed_seconds": 0.5957888249995449
+            },
+            "initial_prediction": "search_web",
+            "initial_correct": false,
+            "predicted_tool": "no_tool",
+            "correct": true,
+            "option_map": {
+                "A": "search_web",
+                "B": "translate",
+                "C": "no_tool",
+                "D": "extract_information"
+            },
+            "hybrid_scores": {
+                "A": 0.29935706966701797,
+                "B": 0.06295703614446826,
+                "C": 0.44009579382148506,
+                "D": 0.1975901136383754
+            },
+            "candidate_probabilities": {
+                "A": 0.20972852408885956,
+                "B": 0.010441767983138561,
+                "C": 0.5701012015342712,
+                "D": 0.20972852408885956
+            },
+            "selection_latency_seconds": 0.08903734799969243,
+            "model_latency_seconds": 0.6848261729992373
+        },
+        {
+            "id": "TS_0519",
+            "query": "hücre bölünmesi hakkında temel bilgi ver.",
+            "expected_tool": "no_tool",
+            "intent": {
+                "intent": "Hücre bölünmesinin ne olduğunu ve neden önemli olabileceğini kısaca açıklamak.",
+                "raw_text": "Hücre bölünmesinin ne olduğunu ve neden önemli olabileceğini kısaca açıklamak.",
+                "generated_tokens": 13,
+                "elapsed_seconds": 0.9583194750011899
+            },
+            "initial_prediction": "search_web",
+            "initial_correct": false,
+            "predicted_tool": "search_web",
+            "correct": false,
+            "option_map": {
+                "A": "translate",
+                "B": "no_tool",
+                "C": "search_web"
+            },
+            "hybrid_scores": {
+                "A": 0.16420814286882227,
+                "B": 0.3913259597638674,
+                "C": 0.44446594207079393
+            },
+            "candidate_probabilities": {
+                "A": 0.15536242723464966,
+                "B": 0.42231881618499756,
+                "C": 0.42231881618499756
+            },
+            "selection_latency_seconds": 0.08865498299928731,
+            "model_latency_seconds": 1.0469744580004772
+        },
+        {
+            "id": "TS_0520",
+            "query": "ekosistem hakkında temel bilgi ver.",
+            "expected_tool": "no_tool",
+            "intent": {
+                "intent": "Ekosistemin tanımını ve ana bileşenlerini kısaca açıklamak.",
+                "raw_text": "Ekosistemin tanımını ve ana bileşenlerini kısaca açıklamak.",
+                "generated_tokens": 11,
+                "elapsed_seconds": 0.8077218510006787
+            },
+            "initial_prediction": "search_web",
+            "initial_correct": false,
+            "predicted_tool": "search_web",
+            "correct": false,
+            "option_map": {
+                "A": "search_web",
+                "B": "no_tool",
+                "C": "translate"
+            },
+            "hybrid_scores": {
+                "A": 0.3756103850463316,
+                "B": 0.3307763664067064,
+                "C": 0.2936132708987038
+            },
+            "candidate_probabilities": {
+                "A": 0.3333333432674408,
+                "B": 0.3333333432674408,
+                "C": 0.3333333432674408
+            },
+            "selection_latency_seconds": 0.08794039999884262,
+            "model_latency_seconds": 0.8956622509995213
+        }
+    ],
+    "limitations": [
+        "Development set evaluation only",
+        "Intent quality not independently evaluated",
+        "Candidate list remains unchanged",
+        "Latency is not end-to-end",
+        "Single intent extraction prompt"
+    ]
+}

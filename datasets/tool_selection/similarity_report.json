@@ -1,0 +1,20 @@
+{
+    "total_samples": 550,
+    "reference_samples": 220,
+    "test_samples": 330,
+    "method": "Character TF-IDF + Cosine Similarity",
+    "ngram_range": [
+        3,
+        5
+    ],
+    "original_mean": 0.5661418939676232,
+    "updated_mean_fixed_vocabulary": 0.3853511874319115,
+    "updated_mean_refitted_vocabulary": 0.3670257390076098,
+    "updated_max": 0.7269238286987524,
+    "threshold_counts": {
+        "0.6": 48,
+        "0.7": 2,
+        "0.8": 0,
+        "0.9": 0
+    }
+}

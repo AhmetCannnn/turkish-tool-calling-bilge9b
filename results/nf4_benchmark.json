@@ -1,0 +1,58 @@
+{
+    "model": "BILGEM-AI/Bilge-9B-base",
+    "precision": "4-bit NF4",
+    "quantization": "bitsandbytes NF4",
+    "compute_dtype": "bfloat16",
+    "non_quantized_dtype": "bfloat16",
+    "double_quantization": false,
+    "gpu": "NVIDIA L4",
+    "torch_version": "2.14.1+cu130",
+    "transformers_version": "5.24.1",
+    "bitsandbytes_version": "0.50.2",
+    "prompt": "Yapay zekânın eğitim alanındaki en önemli avantajları",
+    "max_new_tokens": 100,
+    "warmup_runs": 1,
+    "test_runs": 5,
+    "do_sample": false,
+    "load_time_seconds": 431.811298738,
+    "mean_tokens_per_second": 14.014175178846626,
+    "std_tokens_per_second": 0.14350188044808346,
+    "peak_vram_gib": 6.3734211921691895,
+    "results": [
+        {
+            "generated_text": " nelerdir?\nHarika bir soru! Yapay zekâ, eğitimi kökten değiştirme potansiyeline sahip ve birçok alanda devrim niteliğinde avantajlar sunuyor. İşte yapay zekanın eğitimdeki **en öneml avantajlarının** detaylı açıklaması:\n\n### 1) Kişiselleştirilmiş Öğrenme\nBu belki de AI'nın eğitime getirdiği *bir numaralı* avantajdır.\n-   Her öğrencinin öğrenme hızı farklıdır: Kimi konuları çabuk kavrarken kimi daha fazla zamana ihtiyaç duyar.\n\n    -     Geleneksel sınıflarda bu fark göz ardı edilir veya öğretmen tüm sınıfa aynı tempoda anlatmak zorunda kalırdı.\n",
+            "generated_tokens": 100,
+            "elapsed_seconds": 7.20932032099995,
+            "tokens_per_second": 13.870933118162485,
+            "peak_vram_gib": 6.3734211921691895
+        },
+        {
+            "generated_text": " nelerdir?\nHarika bir soru! Yapay zekâ, eğitimi kökten değiştirme potansiyeline sahip ve birçok alanda devrim niteliğinde avantajlar sunuyor. İşte yapay zekanın eğitimdeki **en öneml avantajlarının** detaylı açıklaması:\n\n### 1) Kişiselleştirilmiş Öğrenme\nBu belki de AI'nın eğitime getirdiği *bir numaralı* avantajdır.\n-   Her öğrencinin öğrenme hızı farklıdır: Kimi konuları çabuk kavrarken kimi daha fazla zamana ihtiyaç duyar.\n\n    -     Geleneksel sınıflarda bu fark göz ardı edilir veya öğretmen tüm sınıfa aynı tempoda anlatmak zorunda kalırdı.\n",
+            "generated_tokens": 100,
+            "elapsed_seconds": 7.207428967999931,
+            "tokens_per_second": 13.874573088959641,
+            "peak_vram_gib": 6.3734211921691895
+        },
+        {
+            "generated_text": " nelerdir?\nHarika bir soru! Yapay zekâ, eğitimi kökten değiştirme potansiyeline sahip ve birçok alanda devrim niteliğinde avantajlar sunuyor. İşte yapay zekanın eğitimdeki **en öneml avantajlarının** detaylı açıklaması:\n\n### 1) Kişiselleştirilmiş Öğrenme\nBu belki de AI'nın eğitime getirdiği *bir numaralı* avantajdır.\n-   Her öğrencinin öğrenme hızı farklıdır: Kimi konuları çabuk kavrarken kimi daha fazla zamana ihtiyaç duyar.\n\n    -     Geleneksel sınıflarda bu fark göz ardı edilir veya öğretmen tüm sınıfa aynı tempoda anlatmak zorunda kalırdı.\n",
+            "generated_tokens": 100,
+            "elapsed_seconds": 7.135722994000162,
+            "tokens_per_second": 14.013996911606815,
+            "peak_vram_gib": 6.3734211921691895
+        },
+        {
+            "generated_text": " nelerdir?\nHarika bir soru! Yapay zekâ, eğitimi kökten değiştirme potansiyeline sahip ve birçok alanda devrim niteliğinde avantajlar sunuyor. İşte yapay zekanın eğitimdeki **en öneml avantajlarının** detaylı açıklaması:\n\n### 1) Kişiselleştirilmiş Öğrenme\nBu belki de AI'nın eğitime getirdiği *bir numaralı* avantajdır.\n-   Her öğrencinin öğrenme hızı farklıdır: Kimi konuları çabuk kavrarken kimi daha fazla zamana ihtiyaç duyar.\n\n    -     Geleneksel sınıflarda bu fark göz ardı edilir veya öğretmen tüm sınıfa aynı tempoda anlatmak zorunda kalırdı.\n",
+            "generated_tokens": 100,
+            "elapsed_seconds": 7.081311848000041,
+            "tokens_per_second": 14.12167719011595,
+            "peak_vram_gib": 6.3734211921691895
+        },
+        {
+            "generated_text": " nelerdir?\nHarika bir soru! Yapay zekâ, eğitimi kökten değiştirme potansiyeline sahip ve birçok alanda devrim niteliğinde avantajlar sunuyor. İşte yapay zekanın eğitimdeki **en öneml avantajlarının** detaylı açıklaması:\n\n### 1) Kişiselleştirilmiş Öğrenme\nBu belki de AI'nın eğitime getirdiği *bir numaralı* avantajdır.\n-   Her öğrencinin öğrenme hızı farklıdır: Kimi konuları çabuk kavrarken kimi daha fazla zamana ihtiyaç duyar.\n\n    -     Geleneksel sınıflarda bu fark göz ardı edilir veya öğretmen tüm sınıfa aynı tempoda anlatmak zorunda kalırdı.\n",
+            "generated_tokens": 100,
+            "elapsed_seconds": 7.047367535000149,
+            "tokens_per_second": 14.189695585388238,
+            "peak_vram_gib": 6.3734211921691895
+        }
+    ]
+}

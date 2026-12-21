@@ -1,0 +1,589 @@
+{
+    "timestamp": "2026-12-12T13:48:25.893659+00:00",
+    "model": "BILGEM-AI/Bilge-9B-base",
+    "precision": "NF4",
+    "experiment": "repetition_penalty_diagnostic",
+    "dataset_sha256": "913863fd3d70acfa964329f0c3a3deee8fff415c78399937e657a5152fd156de",
+    "split": "development",
+    "sample_count": 11,
+    "sample_ids": [
+        "TC_0006",
+        "TC_0041",
+        "TC_0181",
+        "TC_0216",
+        "TC_0251",
+        "TC_0146",
+        "TC_0076",
+        "TC_0111",
+        "TC_0286",
+        "TC_0321",
+        "TC_0356"
+    ],
+    "prompt_type": "simplified_zero_shot",
+    "do_sample": false,
+    "max_new_tokens": 256,
+    "configurations": [
+        {
+            "repetition_penalty": 1.1,
+            "metrics": {
+                "json_valid": 0.0,
+                "schema_valid": 0.0,
+                "arguments_correct": 0.0,
+                "call_correct": 0.0
+            },
+            "mean_latency_seconds": 2.749044267091118,
+            "mean_generated_tokens": 37.36363636363637,
+            "peak_vram_gib": 6.397474765777588,
+            "results": [
+                {
+                    "id": "TC_0006",
+                    "query": "Adana için yarının hava tahminini getir.",
+                    "expected_tool": "get_weather",
+                    "expected_call": {
+                        "tool": "get_weather",
+                        "arguments": {
+                            "city": "Adana",
+                            "date": "tomorrow"
+                        }
+                    },
+                    "response": " {\n  \"api\": \"/get-latest-weather\",\n  \t\"params\":\n     - name:\"city\"\n       value:'Adana'\n      +name:\n        type\":\"date\", \n         format=\"YYYY-MM-DD\"\n\n    return data",
+                    "json_valid": false,
+                    "schema_valid": false,
+                    "arguments_correct": false,
+                    "call_correct": false,
+                    "parsed_output": null,
+                    "elapsed_seconds": 3.6137557000001834,
+                    "generated_tokens": 49,
+                    "reached_token_limit": false,
+                    "peak_vram_gib": 6.39398717880249
+                },
+                {
+                    "id": "TC_0041",
+                    "query": "21 sayısının 8 katını hesapla.",
+                    "expected_tool": "calculate",
+                    "expected_call": {
+                        "tool": "calculate",
+                        "arguments": {
+                            "expression": "21*8"
+                        }
+                    },
+                    "response": " {\n    \"expression\": '7 + (3 * -2)',\n}",
+                    "json_valid": false,
+                    "schema_valid": false,
+                    "arguments_correct": false,
+                    "call_correct": false,
+                    "parsed_output": null,
+                    "elapsed_seconds": 1.1977371609991678,
+                    "generated_tokens": 16,
+                    "reached_token_limit": false,
+                    "peak_vram_gib": 6.393068790435791
+                },
+                {
+                    "id": "TC_0181",
+                    "query": "'kuantum bilgisayarlar' hakkında web kaynakları bul.",
+                    "expected_tool": "search_web",
+                    "expected_call": {
+                        "tool": "search_web",
+                        "arguments": {
+                            "query": "kuantum bilgisayarlar"
+                        }
+                    },
+                    "response": " {\n  \"query\": [\"quantum computers\"],\n}",
+                    "json_valid": false,
+                    "schema_valid": false,
+                    "arguments_correct": false,
+                    "call_correct": false,
+                    "parsed_output": null,
+                    "elapsed_seconds": 0.8307713770009286,
+                    "generated_tokens": 11,
+                    "reached_token_limit": false,
+                    "peak_vram_gib": 6.393620014190674
+                },
+                {
+                    "id": "TC_0216",
+                    "query": "Şu metnin Türkçe karşılığını yaz: 'The system is ready.'",
+                    "expected_tool": "translate",
+                    "expected_call": {
+                        "tool": "translate",
+                        "arguments": {
+                            "text": "The system is ready.",
+                            "target_language": "tr"
+                        }
+                    },
+                    "response": " {\n  \"text\": [\n    \"'Sistem hazır.'\",\n   ],\n\t\"target_langue\":\"tr\"\n}",
+                    "json_valid": false,
+                    "schema_valid": false,
+                    "arguments_correct": false,
+                    "call_correct": false,
+                    "parsed_output": null,
+                    "elapsed_seconds": 1.7721309990010923,
+                    "generated_tokens": 24,
+                    "reached_token_limit": false,
+                    "peak_vram_gib": 6.394721508026123
+                },
+                {
+                    "id": "TC_0251",
+                    "query": "Aşağıdaki metnin kısa bir özetini çıkar: 'Araştırmacılar yeni bir algoritma geliştirdi. Algoritma işlem süresini azalttı.'",
+                    "expected_tool": "summarize",
+                    "expected_call": {
+                        "tool": "summarize",
+                        "arguments": {
+                            "text": "Araştırmacılar yeni bir algoritma geliştirdi. Algoritma işlem süresini azalttı."
+                        }
+                    },
+                    "response": " {\n  \"action\": [\"summarize\"],\n  \t\"parameters\":\n     - {\"text\":\"Aşağıdaki metinin kisa özetini cikar:\"}\n    }\n}",
+                    "json_valid": false,
+                    "schema_valid": false,
+                    "arguments_correct": false,
+                    "call_correct": false,
+                    "parsed_output": null,
+                    "elapsed_seconds": 2.548597785000311,
+                    "generated_tokens": 35,
+                    "reached_token_limit": false,
+                    "peak_vram_gib": 6.395455837249756
+                },
+                {
+                    "id": "TC_0146",
+                    "query": "Tokyo için güncel yerel saati getir.",
+                    "expected_tool": "get_current_time",
+                    "expected_call": {
+                        "tool": "get_current_time",
+                        "arguments": {
+                            "location": "Tokyo"
+                        }
+                    },
+                    "response": " {\n  \"location\": null,\n   // Eğer konum belirtilmemişse, varsayılan olarak 'Tokyo' kabul edilebilir veya hata verilebilir. Bu örnekte konumu yok sayıyoruz çünkü kullanıcı sadece şehir adı vermiş ve saat istemiş gibi görünüyor (get_latest_tweet ile karıştırılmış olabilir). Ancak talimatlara göre mevcut istek bir API çağrısı değil; bu nedenle doğrudan veri döndüren basit yanıt formatı kullanmalıyız:\n    return {\"currentTime\":\"Bilinmiyor\"};\n}",
+                    "json_valid": false,
+                    "schema_valid": false,
+                    "arguments_correct": false,
+                    "call_correct": false,
+                    "parsed_output": null,
+                    "elapsed_seconds": 6.4546620629989775,
+                    "generated_tokens": 88,
+                    "reached_token_limit": false,
+                    "peak_vram_gib": 6.393252849578857
+                },
+                {
+                    "id": "TC_0076",
+                    "query": "200 euroyu Amerikan dolarına dönüştür.",
+                    "expected_tool": "convert_currency",
+                    "expected_call": {
+                        "tool": "convert_currency",
+                        "arguments": {
+                            "amount": 200,
+                            "from_currency": "EUR",
+                            "to_currency": "USD"
+                        }
+                    },
+                    "response": " {\n    \"amount\": null,\n  \t\"fromCurrency\":\"EUR\",\n\t  \ttoCurrence:\"USD\"\n}",
+                    "json_valid": false,
+                    "schema_valid": false,
+                    "arguments_correct": false,
+                    "call_correct": false,
+                    "parsed_output": null,
+                    "elapsed_seconds": 1.8441763880000508,
+                    "generated_tokens": 25,
+                    "reached_token_limit": false,
+                    "peak_vram_gib": 6.395823001861572
+                },
+                {
+                    "id": "TC_0111",
+                    "query": "11 kilogramı gram cinsinden yaz.",
+                    "expected_tool": "convert_unit",
+                    "expected_call": {
+                        "tool": "convert_unit",
+                        "arguments": {
+                            "value": 11,
+                            "from_unit": "kg",
+                            "to_unit": "g"
+                        }
+                    },
+                    "response": " {\n    \"value\": -,\n\"from_meter_squared_to_cubic_centimeter_per_second2d3a4b5c6e7f8g9h0i1jkl:mno:pqrs_tu_vw_xy_z_a_b_cc_d_e_f_g_h_i_j_k_l_m_n_o_p_q_r_st_u_wx_y^z[abcdefghijklmnopqrstuvwxyz]:01234567890-\"\n}",
+                    "json_valid": false,
+                    "schema_valid": false,
+                    "arguments_correct": false,
+                    "call_correct": false,
+                    "parsed_output": null,
+                    "elapsed_seconds": 7.283653581000181,
+                    "generated_tokens": 99,
+                    "reached_token_limit": false,
+                    "peak_vram_gib": 6.3950886726379395
+                },
+                {
+                    "id": "TC_0286",
+                    "query": "Şu kayıttaki ad ve meslek bilgilerini belirle: 'Deniz meslek olarak mühendis unvanıyla çalışıyor.'",
+                    "expected_tool": "extract_information",
+                    "expected_call": {
+                        "tool": "extract_information",
+                        "arguments": {
+                            "text": "Deniz meslek olarak mühendis unvanıyla çalışıyor.",
+                            "fields": [
+                                "ad",
+                                "meslek"
+                            ]
+                        }
+                    },
+                    "response": " {\n  \"text\": null,\n  \t\"fields\":[\"name\",\"occupation\"],\n    \tname:\"\",\n      occupation\":\"mühendis\"\n}",
+                    "json_valid": false,
+                    "schema_valid": false,
+                    "arguments_correct": false,
+                    "call_correct": false,
+                    "parsed_output": null,
+                    "elapsed_seconds": 1.9755860900004336,
+                    "generated_tokens": 27,
+                    "reached_token_limit": false,
+                    "peak_vram_gib": 6.396190166473389
+                },
+                {
+                    "id": "TC_0321",
+                    "query": "arastirma1@example.com adresine 'Deney' konulu ve 'Deney sonuçları hazır.' içerikli bir e-posta gönder.",
+                    "expected_tool": "send_email",
+                    "expected_call": {
+                        "tool": "send_email",
+                        "arguments": {
+                            "recipient": "arastirma1@example.com",
+                            "subject": "Deney",
+                            "body": "Deney sonuçları hazır."
+                        }
+                    },
+                    "response": " {\n  \"recipient\": \"@arasdirmaye-ornek\",\n  \t\"subject\":\"Deneyin Sonuçları Hazır.\",\n    }\n",
+                    "json_valid": false,
+                    "schema_valid": false,
+                    "arguments_correct": false,
+                    "call_correct": false,
+                    "parsed_output": null,
+                    "elapsed_seconds": 2.0479891470004077,
+                    "generated_tokens": 28,
+                    "reached_token_limit": false,
+                    "peak_vram_gib": 6.397474765777588
+                },
+                {
+                    "id": "TC_0356",
+                    "query": "Veri tabanı kavramını açıkla.",
+                    "expected_tool": "no_tool",
+                    "expected_call": {
+                        "tool": "no_tool",
+                        "arguments": {}
+                    },
+                    "response": " {\"action\": \"no_action\", }",
+                    "json_valid": false,
+                    "schema_valid": false,
+                    "arguments_correct": false,
+                    "call_correct": false,
+                    "parsed_output": null,
+                    "elapsed_seconds": 0.6704266470005678,
+                    "generated_tokens": 9,
+                    "reached_token_limit": false,
+                    "peak_vram_gib": 6.392518520355225
+                }
+            ]
+        },
+        {
+            "repetition_penalty": 1.0,
+            "metrics": {
+                "json_valid": 1.0,
+                "schema_valid": 0.0,
+                "arguments_correct": 0.0,
+                "call_correct": 0.0
+            },
+            "mean_latency_seconds": 2.0739598848181644,
+            "mean_generated_tokens": 27.454545454545453,
+            "peak_vram_gib": 6.397474765777588,
+            "results": [
+                {
+                    "id": "TC_0006",
+                    "query": "Adana için yarının hava tahminini getir.",
+                    "expected_tool": "get_weather",
+                    "expected_call": {
+                        "tool": "get_weather",
+                        "arguments": {
+                            "city": "Adana",
+                            "date": "tomorrow"
+                        }
+                    },
+                    "response": " {\n  \"api\": \"get_weather\",\n  \"params\": {\n    \"city\": \"Adana\",\n    \"date\": \"yarın\"\n  }\n}",
+                    "json_valid": true,
+                    "schema_valid": false,
+                    "arguments_correct": false,
+                    "call_correct": false,
+                    "parsed_output": {
+                        "api": "get_weather",
+                        "params": {
+                            "city": "Adana",
+                            "date": "yarın"
+                        }
+                    },
+                    "elapsed_seconds": 2.6210512699999526,
+                    "generated_tokens": 34,
+                    "reached_token_limit": false,
+                    "peak_vram_gib": 6.39398717880249
+                },
+                {
+                    "id": "TC_0041",
+                    "query": "21 sayısının 8 katını hesapla.",
+                    "expected_tool": "calculate",
+                    "expected_call": {
+                        "tool": "calculate",
+                        "arguments": {
+                            "expression": "21*8"
+                        }
+                    },
+                    "response": " {\n  \"expression\": \"8 * 21\"\n}",
+                    "json_valid": true,
+                    "schema_valid": false,
+                    "arguments_correct": false,
+                    "call_correct": false,
+                    "parsed_output": {
+                        "expression": "8 * 21"
+                    },
+                    "elapsed_seconds": 0.9852257369984727,
+                    "generated_tokens": 13,
+                    "reached_token_limit": false,
+                    "peak_vram_gib": 6.393068790435791
+                },
+                {
+                    "id": "TC_0181",
+                    "query": "'kuantum bilgisayarlar' hakkında web kaynakları bul.",
+                    "expected_tool": "search_web",
+                    "expected_call": {
+                        "tool": "search_web",
+                        "arguments": {
+                            "query": "kuantum bilgisayarlar"
+                        }
+                    },
+                    "response": " {\n  \"query\": \"kuantum bilgisayarlar\",\n  \"type\": \"search_web\"\n}",
+                    "json_valid": true,
+                    "schema_valid": false,
+                    "arguments_correct": false,
+                    "call_correct": false,
+                    "parsed_output": {
+                        "query": "kuantum bilgisayarlar",
+                        "type": "search_web"
+                    },
+                    "elapsed_seconds": 1.4993550879989925,
+                    "generated_tokens": 20,
+                    "reached_token_limit": false,
+                    "peak_vram_gib": 6.393620014190674
+                },
+                {
+                    "id": "TC_0216",
+                    "query": "Şu metnin Türkçe karşılığını yaz: 'The system is ready.'",
+                    "expected_tool": "translate",
+                    "expected_call": {
+                        "tool": "translate",
+                        "arguments": {
+                            "text": "The system is ready.",
+                            "target_language": "tr"
+                        }
+                    },
+                    "response": " {\n  \"text\": \"The system is ready.\",\n  \"target_language\": \"tr\"\n}",
+                    "json_valid": true,
+                    "schema_valid": false,
+                    "arguments_correct": false,
+                    "call_correct": false,
+                    "parsed_output": {
+                        "text": "The system is ready.",
+                        "target_language": "tr"
+                    },
+                    "elapsed_seconds": 1.5629466810005397,
+                    "generated_tokens": 21,
+                    "reached_token_limit": false,
+                    "peak_vram_gib": 6.394721508026123
+                },
+                {
+                    "id": "TC_0251",
+                    "query": "Aşağıdaki metnin kısa bir özetini çıkar: 'Araştırmacılar yeni bir algoritma geliştirdi. Algoritma işlem süresini azalttı.'",
+                    "expected_tool": "summarize",
+                    "expected_call": {
+                        "tool": "summarize",
+                        "arguments": {
+                            "text": "Araştırmacılar yeni bir algoritma geliştirdi. Algoritma işlem süresini azalttı."
+                        }
+                    },
+                    "response": " {\n  \"action\": \"summarize\",\n  \"parameters\": {\n    \"text\": \"Araştırmacılar yeni bir algoritma geliştirdi. Algoritma işlem süresini azalttı.\"\n  }\n}",
+                    "json_valid": true,
+                    "schema_valid": false,
+                    "arguments_correct": false,
+                    "call_correct": false,
+                    "parsed_output": {
+                        "action": "summarize",
+                        "parameters": {
+                            "text": "Araştırmacılar yeni bir algoritma geliştirdi. Algoritma işlem süresini azalttı."
+                        }
+                    },
+                    "elapsed_seconds": 2.8823802130009426,
+                    "generated_tokens": 37,
+                    "reached_token_limit": false,
+                    "peak_vram_gib": 6.395455837249756
+                },
+                {
+                    "id": "TC_0146",
+                    "query": "Tokyo için güncel yerel saati getir.",
+                    "expected_tool": "get_current_time",
+                    "expected_call": {
+                        "tool": "get_current_time",
+                        "arguments": {
+                            "location": "Tokyo"
+                        }
+                    },
+                    "response": " {\n  \"location\": \"Tokyo\",\n  \"current_time\": \"2023-10-05T14:30:00Z\"\n}",
+                    "json_valid": true,
+                    "schema_valid": false,
+                    "arguments_correct": false,
+                    "call_correct": false,
+                    "parsed_output": {
+                        "location": "Tokyo",
+                        "current_time": "2023-10-05T14:30:00Z"
+                    },
+                    "elapsed_seconds": 2.2198325299996213,
+                    "generated_tokens": 30,
+                    "reached_token_limit": false,
+                    "peak_vram_gib": 6.393252849578857
+                },
+                {
+                    "id": "TC_0076",
+                    "query": "200 euroyu Amerikan dolarına dönüştür.",
+                    "expected_tool": "convert_currency",
+                    "expected_call": {
+                        "tool": "convert_currency",
+                        "arguments": {
+                            "amount": 200,
+                            "from_currency": "EUR",
+                            "to_currency": "USD"
+                        }
+                    },
+                    "response": " {\n  \"amount\": 200,\n  \"from_currency\": \"EUR\",\n  \"to_currency\": \"USD\"\n}",
+                    "json_valid": true,
+                    "schema_valid": false,
+                    "arguments_correct": false,
+                    "call_correct": false,
+                    "parsed_output": {
+                        "amount": 200,
+                        "from_currency": "EUR",
+                        "to_currency": "USD"
+                    },
+                    "elapsed_seconds": 2.062006931000724,
+                    "generated_tokens": 28,
+                    "reached_token_limit": false,
+                    "peak_vram_gib": 6.395823001861572
+                },
+                {
+                    "id": "TC_0111",
+                    "query": "11 kilogramı gram cinsinden yaz.",
+                    "expected_tool": "convert_unit",
+                    "expected_call": {
+                        "tool": "convert_unit",
+                        "arguments": {
+                            "value": 11,
+                            "from_unit": "kg",
+                            "to_unit": "g"
+                        }
+                    },
+                    "response": " {\n  \"value\": 11,\n  \"from_unit\": \"kilogram\",\n  \"to_unit\": \"gram\"\n}",
+                    "json_valid": true,
+                    "schema_valid": false,
+                    "arguments_correct": false,
+                    "call_correct": false,
+                    "parsed_output": {
+                        "value": 11,
+                        "from_unit": "kilogram",
+                        "to_unit": "gram"
+                    },
+                    "elapsed_seconds": 2.0745141100014735,
+                    "generated_tokens": 27,
+                    "reached_token_limit": false,
+                    "peak_vram_gib": 6.3950886726379395
+                },
+                {
+                    "id": "TC_0286",
+                    "query": "Şu kayıttaki ad ve meslek bilgilerini belirle: 'Deniz meslek olarak mühendis unvanıyla çalışıyor.'",
+                    "expected_tool": "extract_information",
+                    "expected_call": {
+                        "tool": "extract_information",
+                        "arguments": {
+                            "text": "Deniz meslek olarak mühendis unvanıyla çalışıyor.",
+                            "fields": [
+                                "ad",
+                                "meslek"
+                            ]
+                        }
+                    },
+                    "response": " {\n  \"text\": \"Şu kayıttaki ad ve meslek bilgilerini belirle: 'Deniz meslek olarak mühendis unvanıyla çalışıyor.'\",\n  \"fields\": [\"Deniz\", \"meslek\", \"mühendis\", \"unvanıyla\"]\n}",
+                    "json_valid": true,
+                    "schema_valid": false,
+                    "arguments_correct": false,
+                    "call_correct": false,
+                    "parsed_output": {
+                        "text": "Şu kayıttaki ad ve meslek bilgilerini belirle: 'Deniz meslek olarak mühendis unvanıyla çalışıyor.'",
+                        "fields": [
+                            "Deniz",
+                            "meslek",
+                            "mühendis",
+                            "unvanıyla"
+                        ]
+                    },
+                    "elapsed_seconds": 3.547045188000993,
+                    "generated_tokens": 47,
+                    "reached_token_limit": false,
+                    "peak_vram_gib": 6.396190166473389
+                },
+                {
+                    "id": "TC_0321",
+                    "query": "arastirma1@example.com adresine 'Deney' konulu ve 'Deney sonuçları hazır.' içerikli bir e-posta gönder.",
+                    "expected_tool": "send_email",
+                    "expected_call": {
+                        "tool": "send_email",
+                        "arguments": {
+                            "recipient": "arastirma1@example.com",
+                            "subject": "Deney",
+                            "body": "Deney sonuçları hazır."
+                        }
+                    },
+                    "response": " {\n  \"recipient\": \"arastirma1@example.com\",\n  \"subject\": \"Deney\",\n  \"body\": \"Deney sonuçları hazır.\"\n}",
+                    "json_valid": true,
+                    "schema_valid": false,
+                    "arguments_correct": false,
+                    "call_correct": false,
+                    "parsed_output": {
+                        "recipient": "arastirma1@example.com",
+                        "subject": "Deney",
+                        "body": "Deney sonuçları hazır."
+                    },
+                    "elapsed_seconds": 2.385643284998878,
+                    "generated_tokens": 32,
+                    "reached_token_limit": false,
+                    "peak_vram_gib": 6.397474765777588
+                },
+                {
+                    "id": "TC_0356",
+                    "query": "Veri tabanı kavramını açıkla.",
+                    "expected_tool": "no_tool",
+                    "expected_call": {
+                        "tool": "no_tool",
+                        "arguments": {}
+                    },
+                    "response": " {\"action\": \"no_tool\", \"parameters\": []}",
+                    "json_valid": true,
+                    "schema_valid": false,
+                    "arguments_correct": false,
+                    "call_correct": false,
+                    "parsed_output": {
+                        "action": "no_tool",
+                        "parameters": []
+                    },
+                    "elapsed_seconds": 0.973557699999219,
+                    "generated_tokens": 13,
+                    "reached_token_limit": false,
+                    "peak_vram_gib": 6.392518520355225
+                }
+            ]
+        }
+    ],
+    "limitations": [
+        "Small diagnostic subset of 11 samples",
+        "One development sample per tool",
+        "Single model and quantization configuration",
+        "Simplified prompt only",
+        "No held-out test evaluation"
+    ]
+}

@@ -1,0 +1,116 @@
+{
+  "created_at": "2026-12-13T16:12:52.291705+00:00",
+  "precision": "NF4",
+  "architecture_version": "1.0",
+  "architecture_sha256": "a4aa8c1f32f03b6ee0b1766c1c750d27f344222cff74c3d8f24a453b8c54a3b2",
+  "source_reports": {
+    "selection_baseline": "nf4_baseline_tool_selection_test.json",
+    "selection_hybrid": "nf4_hybrid_tool_selection_test.json",
+    "agent_baseline": "nf4_baseline_agent_end_to_end_test.json",
+    "agent_hybrid": "nf4_hybrid_agent_end_to_end_test.json"
+  },
+  "comparison": {
+    "tool_selection": {
+      "baseline_metrics": {
+        "total_samples": 330,
+        "correct_predictions": 234,
+        "accuracy": 0.7090909090909091,
+        "valid_selection_rate": 1,
+        "exact_match_rate": 0.9878787878787879,
+        "mean_latency_seconds": 0.23939099283028498,
+        "mean_generated_tokens": 2.175757575757576,
+        "peak_vram_gib": 6.501650810241699,
+        "experiment_elapsed_seconds": 79.4382912860001
+      },
+      "hybrid_metrics": {
+        "total_samples": 330,
+        "correct_predictions": 290,
+        "accuracy": 0.8787878787878788,
+        "retrieval_recall": 0.9545454545454546,
+        "conditional_accuracy": 0.9206349206349206,
+        "retrieval_errors": 15,
+        "selection_errors": 25,
+        "mean_latency_seconds": 0.09719162296969168,
+        "median_latency_seconds": 0.09750801749964921,
+        "peak_vram_gib": 6.39094877243042,
+        "experiment_elapsed_seconds": 32.19072729399977
+      },
+      "accuracy_gain_percentage_points": 16.96969696969697,
+      "observed_latency_reduction_percent": 59.400467903738054
+    },
+    "end_to_end": {
+      "baseline_metrics": {
+        "tool_selection_accuracy": 0.7181818181818181,
+        "json_validity": 0.0,
+        "schema_compliance": 0.0,
+        "strict_call_accuracy": 0.0,
+        "semantic_call_accuracy": 0.0,
+        "total_samples": 220,
+        "conditional_semantic_argument_accuracy": 0.0,
+        "mean_latency_seconds": 6.534684069777296,
+        "median_latency_seconds": 4.427834751999853,
+        "p95_latency_seconds": 19.37179603874997,
+        "mean_selection_latency_seconds": 0.24145793704090632,
+        "mean_argument_latency_seconds": 6.292336360250056,
+        "peak_vram_gib": 6.56201171875,
+        "mean_generated_tokens": 84.49545454545455,
+        "experiment_elapsed_seconds": 1438.153423535001
+      },
+      "hybrid_metrics": {
+        "tool_selection_accuracy": 0.7863636363636364,
+        "json_validity": 1.0,
+        "schema_compliance": 1.0,
+        "strict_call_accuracy": 0.7727272727272727,
+        "semantic_call_accuracy": 0.7772727272727272,
+        "total_samples": 220,
+        "retrieval_recall": 0.8545454545454545,
+        "conditional_semantic_argument_accuracy": 0.9884393063583815,
+        "mean_latency_seconds": 4.291132913077296,
+        "median_latency_seconds": 2.821195773999989,
+        "p95_latency_seconds": 21.647351929800312,
+        "mean_selection_latency_seconds": 0.0954740906999942,
+        "mean_argument_latency_seconds": 4.194098854090901,
+        "peak_vram_gib": 6.60908317565918,
+        "mean_generated_tokens": 52.60909090909091,
+        "fallback_count": 47,
+        "correction_count": 0,
+        "experiment_elapsed_seconds": 944.491960414
+      },
+      "accuracy_gain_percentage_points": 77.72727272727272,
+      "observed_latency_reduction_percent": 34.33297054216213
+    }
+  },
+  "selection_statistics": {
+    "created_at": "2026-12-13T12:32:14.598666+00:00",
+    "precision": "NF4",
+    "dataset_sha256": "de5c70f42566c54dff8f4df0b8bbc85ef456c063e87ea3ad6c436f60ecb9fb34",
+    "architecture_sha256": "a4aa8c1f32f03b6ee0b1766c1c750d27f344222cff74c3d8f24a453b8c54a3b2",
+    "total_samples": 330,
+    "both_correct": 219,
+    "baseline_only_correct": 15,
+    "hybrid_only_correct": 71,
+    "both_wrong": 25,
+    "net_improvement": 56,
+    "statistical_test": "Exact McNemar",
+    "alternative": "two-sided",
+    "p_value": 7.076057190944836e-10,
+    "significance_level": 0.05,
+    "statistically_significant": true
+  },
+  "end_to_end_statistics": {
+    "both_correct": 0,
+    "baseline_only": 0,
+    "hybrid_only": 171,
+    "both_wrong": 49,
+    "statistical_test": "Exact McNemar",
+    "p_value": 6.681911775230489e-52
+  },
+  "limitations": [
+    "Synthetic template-based datasets",
+    "Potential dependence between samples",
+    "Different baseline and hybrid decoding configurations",
+    "Selection latency measurement boundaries differ",
+    "Peak PyTorch allocated memory, not total GPU memory",
+    "No actual external tool execution"
+  ]
+}

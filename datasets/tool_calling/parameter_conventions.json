@@ -1,0 +1,77 @@
+{
+    "date": {
+        "format": "ISO 8601 or relative keyword",
+        "relative_values": [
+            "today",
+            "tomorrow",
+            "yesterday"
+        ]
+    },
+    "currency": {
+        "format": "ISO 4217",
+        "examples": [
+            "TRY",
+            "USD",
+            "EUR",
+            "GBP",
+            "JPY"
+        ]
+    },
+    "language": {
+        "format": "ISO 639-1",
+        "examples": [
+            "tr",
+            "en",
+            "de",
+            "fr",
+            "es"
+        ]
+    },
+    "unit": {
+        "format": "canonical unit symbol",
+        "examples": [
+            "km",
+            "m",
+            "cm",
+            "mm",
+            "kg",
+            "g",
+            "mg",
+            "L",
+            "mL",
+            "h",
+            "min",
+            "s",
+            "°C",
+            "°F"
+        ]
+    },
+    "number": {
+        "format": "JSON number"
+    },
+    "location": {
+        "format": "location name from user request"
+    },
+    "text": {
+        "format": "preserve source content"
+    },
+    "expression": {
+        "format": "arithmetic expression",
+        "operators": [
+            "+",
+            "-",
+            "*",
+            "/",
+            "**"
+        ]
+    },
+    "fields": {
+        "format": "array of requested field names"
+    },
+    "email": {
+        "format": "explicit recipient, subject and body"
+    },
+    "no_tool": {
+        "arguments": {}
+    }
+}

@@ -1,0 +1,125 @@
+{
+    "model": "BILGEM-AI/Bilge-9B-base",
+    "precision": "4-bit NF4",
+    "quantization": "bitsandbytes NF4",
+    "compute_dtype": "bfloat16",
+    "double_quantization": false,
+    "gpu": "NVIDIA L4",
+    "method": "multiple_choice",
+    "scoring": "exact_match",
+    "max_new_tokens": 20,
+    "do_sample": false,
+    "total_questions": 6,
+    "correct_answers": 4,
+    "accuracy": 0.6666666666666666,
+    "results": [
+        {
+            "question": "Konya'nın hava durumunu öğren.",
+            "options": [
+                "calculate",
+                "get_weather",
+                "search_web"
+            ],
+            "expected": "B",
+            "response": "B",
+            "correct": true,
+            "metrics": {
+                "generated_text": " B",
+                "generated_tokens": 2,
+                "elapsed_seconds": 0.18822847900014494,
+                "tokens_per_second": 10.625384695365147,
+                "peak_vram_gib": 6.369338035583496
+            }
+        },
+        {
+            "question": "245 ile 18'i çarp.",
+            "options": [
+                "calculate",
+                "search_web",
+                "get_weather"
+            ],
+            "expected": "A",
+            "response": "A",
+            "correct": true,
+            "metrics": {
+                "generated_text": " A",
+                "generated_tokens": 2,
+                "elapsed_seconds": 0.15897705500015036,
+                "tokens_per_second": 12.580431811358617,
+                "peak_vram_gib": 6.39361572265625
+            }
+        },
+        {
+            "question": "Türkiye'nin güncel nüfusunu araştır.",
+            "options": [
+                "get_weather",
+                "calculate",
+                "search_web"
+            ],
+            "expected": "C",
+            "response": "A)\n\nAçıklama:\n\nBu soru, bir web sitesinden veri çekme (web scraping veya API kullanımı gibi yöntemlerle",
+            "correct": false,
+            "metrics": {
+                "generated_text": " A)\n\nAçıklama:\n\nBu soru, bir web sitesinden veri çekme (web scraping veya API kullanımı gibi yöntemlerle",
+                "generated_tokens": 20,
+                "elapsed_seconds": 1.4452323190000698,
+                "tokens_per_second": 13.83860555639777,
+                "peak_vram_gib": 6.369338035583496
+            }
+        },
+        {
+            "question": "İstanbul'da yarın yağmur yağacak mı?",
+            "options": [
+                "get_weather",
+                "search_web",
+                "calculate"
+            ],
+            "expected": "A",
+            "response": "A",
+            "correct": true,
+            "metrics": {
+                "generated_text": " A",
+                "generated_tokens": 2,
+                "elapsed_seconds": 0.15705508199994256,
+                "tokens_per_second": 12.7343857615555,
+                "peak_vram_gib": 6.39361572265625
+            }
+        },
+        {
+            "question": "144 sayısının karekökünü hesapla.",
+            "options": [
+                "search_web",
+                "calculate",
+                "get_weather"
+            ],
+            "expected": "B",
+            "response": "A",
+            "correct": false,
+            "metrics": {
+                "generated_text": " A",
+                "generated_tokens": 2,
+                "elapsed_seconds": 0.15782324499991773,
+                "tokens_per_second": 12.672404499103047,
+                "peak_vram_gib": 6.39361572265625
+            }
+        },
+        {
+            "question": "En son yayımlanan yapay zekâ araştırmalarını bul.",
+            "options": [
+                "calculate",
+                "get_weather",
+                "search_web"
+            ],
+            "expected": "C",
+            "response": "C",
+            "correct": true,
+            "metrics": {
+                "generated_text": " C",
+                "generated_tokens": 2,
+                "elapsed_seconds": 0.15731054799994126,
+                "tokens_per_second": 12.713705631492344,
+                "peak_vram_gib": 6.39361572265625
+            }
+        }
+    ]
+}

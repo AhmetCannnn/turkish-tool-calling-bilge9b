@@ -1,0 +1,78 @@
+{
+    "model": "BILGEM-AI/Bilge-9B-base",
+    "precision": "BF16",
+    "quantization": null,
+    "gpu": "NVIDIA L4",
+    "method": "multiple_choice",
+    "total_questions": 6,
+    "correct_answers": 4,
+    "accuracy": 0.6666666666666666,
+    "results": [
+        {
+            "question": "Konya'nın hava durumunu öğren.",
+            "options": [
+                "calculate",
+                "get_weather",
+                "search_web"
+            ],
+            "expected": "B",
+            "response": "B",
+            "correct": true
+        },
+        {
+            "question": "245 ile 18'i çarp.",
+            "options": [
+                "calculate",
+                "search_web",
+                "get_weather"
+            ],
+            "expected": "A",
+            "response": "A",
+            "correct": true
+        },
+        {
+            "question": "Türkiye'nin güncel nüfusunu araştır.",
+            "options": [
+                "get_weather",
+                "calculate",
+                "search_web"
+            ],
+            "expected": "C",
+            "response": "B",
+            "correct": false
+        },
+        {
+            "question": "İstanbul'da yarın yağmur yağacak mı?",
+            "options": [
+                "get_weather",
+                "search_web",
+                "calculate"
+            ],
+            "expected": "A",
+            "response": "A",
+            "correct": true
+        },
+        {
+            "question": "144 sayısının karekökünü hesapla.",
+            "options": [
+                "search_web",
+                "calculate",
+                "get_weather"
+            ],
+            "expected": "B",
+            "response": "A",
+            "correct": false
+        },
+        {
+            "question": "En son yayımlanan yapay zekâ araştırmalarını bul.",
+            "options": [
+                "calculate",
+                "get_weather",
+                "search_web"
+            ],
+            "expected": "C",
+            "response": "C",
+            "correct": true
+        }
+    ]
+}

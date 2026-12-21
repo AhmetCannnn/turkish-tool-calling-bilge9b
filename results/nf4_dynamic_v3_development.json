@@ -1,0 +1,4561 @@
+{
+    "timestamp": "2026-12-12T11:29:15.551010+00:00",
+    "model": "BILGEM-AI/Bilge-9B-base",
+    "precision": "NF4",
+    "compute_dtype": "bfloat16",
+    "double_quantization": false,
+    "method": "dynamic_few_shot_v3",
+    "split": "development",
+    "dataset_sha256": "de5c70f42566c54dff8f4df0b8bbc85ef456c063e87ea3ad6c436f60ecb9fb34",
+    "seed": 42,
+    "gpu": "NVIDIA L4",
+    "torch_version": "2.14.1+cu130",
+    "transformers_version": "5.24.1",
+    "bitsandbytes_version": "0.50.2",
+    "max_new_tokens": 20,
+    "do_sample": false,
+    "warmup_runs": 1,
+    "total_questions": 110,
+    "correct_answers": 40,
+    "accuracy": 0.36363636363636365,
+    "exact_match": 0.2727272727272727,
+    "valid_selection_rate": 0.8727272727272727,
+    "mean_latency_seconds": 0.3312217796273134,
+    "mean_generated_tokens": 3.327272727272727,
+    "peak_vram_gib": 6.523648738861084,
+    "results": [
+        {
+            "id": "TS_0011",
+            "query": "Adana'nın güncel hava durumunu getir.",
+            "expected_tool": "get_weather",
+            "expected_label": "F",
+            "predicted_label": "F",
+            "predicted_tool": "get_weather",
+            "response": "F",
+            "correct": true,
+            "exact_match": true,
+            "valid_selection": true,
+            "elapsed_seconds": 0.22637374500027363,
+            "generated_tokens": 2,
+            "peak_vram_gib": 6.509631633758545,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0002",
+                    "query": "Ankara'nın yarınki hava tahminini göster.",
+                    "expected_tool": "get_weather",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.2536578025381131
+                },
+                {
+                    "id": "TS_0209",
+                    "query": "Roma için güncel yerel saati göster.",
+                    "expected_tool": "get_current_time",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.19379068633006474
+                },
+                {
+                    "id": "TS_0207",
+                    "query": "Seul için güncel yerel saati göster.",
+                    "expected_tool": "get_current_time",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.19299155034018378
+                }
+            ]
+        },
+        {
+            "id": "TS_0012",
+            "query": "Eskişehir'de yarın kaç derece olacak?",
+            "expected_tool": "get_weather",
+            "expected_label": "A",
+            "predicted_label": "F",
+            "predicted_tool": "get_current_time",
+            "response": "F",
+            "correct": false,
+            "exact_match": false,
+            "valid_selection": true,
+            "elapsed_seconds": 0.22805162699933135,
+            "generated_tokens": 2,
+            "peak_vram_gib": 6.50927209854126,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0004",
+                    "query": "Bursa'da sıcaklık kaç derece?",
+                    "expected_tool": "get_weather",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.31342980582875996
+                },
+                {
+                    "id": "TS_0005",
+                    "query": "Antalya'da hafta sonu hava nasıl olacak?",
+                    "expected_tool": "get_weather",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.1866791319465263
+                },
+                {
+                    "id": "TS_0003",
+                    "query": "İzmir'de yağmur bekleniyor mu?",
+                    "expected_tool": "get_weather",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.16543892011816114
+                }
+            ]
+        },
+        {
+            "id": "TS_0013",
+            "query": "Mersin'de yağış ihtimali nedir?",
+            "expected_tool": "get_weather",
+            "expected_label": "J",
+            "predicted_label": "G",
+            "predicted_tool": "get_current_time",
+            "response": "G",
+            "correct": false,
+            "exact_match": false,
+            "valid_selection": true,
+            "elapsed_seconds": 0.23585032499977387,
+            "generated_tokens": 2,
+            "peak_vram_gib": 6.505768299102783,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0504",
+                    "query": "işletim sistemi nedir?",
+                    "expected_tool": "no_tool",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.25945270475592813
+                },
+                {
+                    "id": "TS_0501",
+                    "query": "makine öğrenmesi nedir?",
+                    "expected_tool": "no_tool",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.2525412982635275
+                },
+                {
+                    "id": "TS_0503",
+                    "query": "algoritma nedir?",
+                    "expected_tool": "no_tool",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.2119876782186109
+                }
+            ]
+        },
+        {
+            "id": "TS_0014",
+            "query": "Van'da önümüzdeki üç gün hava nasıl?",
+            "expected_tool": "get_weather",
+            "expected_label": "G",
+            "predicted_label": "G",
+            "predicted_tool": "get_weather",
+            "response": "G",
+            "correct": true,
+            "exact_match": true,
+            "valid_selection": true,
+            "elapsed_seconds": 0.2263498089996574,
+            "generated_tokens": 2,
+            "peak_vram_gib": 6.510350704193115,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0001",
+                    "query": "Konya'da bugün hava nasıl?",
+                    "expected_tool": "get_weather",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.6505177300350383
+                },
+                {
+                    "id": "TS_0005",
+                    "query": "Antalya'da hafta sonu hava nasıl olacak?",
+                    "expected_tool": "get_weather",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.32384291024407275
+                },
+                {
+                    "id": "TS_0009",
+                    "query": "Trabzon'da açık havada piknik yapmaya uygun hava var mı?",
+                    "expected_tool": "get_weather",
+                    "difficulty": "hard",
+                    "split": "example_pool",
+                    "similarity": 0.1858893425850983
+                }
+            ]
+        },
+        {
+            "id": "TS_0015",
+            "query": "Muğla'daki nem oranını öğren.",
+            "expected_tool": "get_weather",
+            "expected_label": "E",
+            "predicted_label": "E",
+            "predicted_tool": "get_weather",
+            "response": "E",
+            "correct": true,
+            "exact_match": true,
+            "valid_selection": true,
+            "elapsed_seconds": 0.22926202000053308,
+            "generated_tokens": 2,
+            "peak_vram_gib": 6.507186412811279,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0006",
+                    "query": "Samsun'da rüzgârın hızını öğren.",
+                    "expected_tool": "get_weather",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.3588721044175694
+                },
+                {
+                    "id": "TS_0501",
+                    "query": "makine öğrenmesi nedir?",
+                    "expected_tool": "no_tool",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.2557685220484862
+                },
+                {
+                    "id": "TS_0506",
+                    "query": "makine öğrenmesi kavramını açıkla.",
+                    "expected_tool": "no_tool",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.16929059257366533
+                }
+            ]
+        },
+        {
+            "id": "TS_0016",
+            "query": "Kars'ta hissedilen sıcaklık kaç derece?",
+            "expected_tool": "get_weather",
+            "expected_label": "J",
+            "predicted_label": "F",
+            "predicted_tool": "get_current_time",
+            "response": "F",
+            "correct": false,
+            "exact_match": false,
+            "valid_selection": true,
+            "elapsed_seconds": 0.22921348599993507,
+            "generated_tokens": 2,
+            "peak_vram_gib": 6.508912563323975,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0004",
+                    "query": "Bursa'da sıcaklık kaç derece?",
+                    "expected_tool": "get_weather",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.8116384041873395
+                },
+                {
+                    "id": "TS_0103",
+                    "query": "351 dolar kaç TL?",
+                    "expected_tool": "convert_currency",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.04366605008064009
+                },
+                {
+                    "id": "TS_0104",
+                    "query": "331 dolar kaç TL?",
+                    "expected_tool": "convert_currency",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.04366605008064008
+                }
+            ]
+        },
+        {
+            "id": "TS_0017",
+            "query": "Aksaray'da bu akşam hava soğuyacak mı?",
+            "expected_tool": "get_weather",
+            "expected_label": "K",
+            "predicted_label": "A",
+            "predicted_tool": "summarize",
+            "response": "A",
+            "correct": false,
+            "exact_match": false,
+            "valid_selection": true,
+            "elapsed_seconds": 0.2318700620007803,
+            "generated_tokens": 2,
+            "peak_vram_gib": 6.5107102394104,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0001",
+                    "query": "Konya'da bugün hava nasıl?",
+                    "expected_tool": "get_weather",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.33442294467980327
+                },
+                {
+                    "id": "TS_0005",
+                    "query": "Antalya'da hafta sonu hava nasıl olacak?",
+                    "expected_tool": "get_weather",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.24462472785876999
+                },
+                {
+                    "id": "TS_0009",
+                    "query": "Trabzon'da açık havada piknik yapmaya uygun hava var mı?",
+                    "expected_tool": "get_weather",
+                    "difficulty": "hard",
+                    "split": "example_pool",
+                    "similarity": 0.21011190055507098
+                }
+            ]
+        },
+        {
+            "id": "TS_0018",
+            "query": "Denizli'de çamaşırları dışarı asmak için hava uygun mu?",
+            "expected_tool": "get_weather",
+            "expected_label": "F",
+            "predicted_label": "A",
+            "predicted_tool": "search_web",
+            "response": "A",
+            "correct": false,
+            "exact_match": false,
+            "valid_selection": true,
+            "elapsed_seconds": 0.23013620099936816,
+            "generated_tokens": 2,
+            "peak_vram_gib": 6.5110697746276855,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0009",
+                    "query": "Trabzon'da açık havada piknik yapmaya uygun hava var mı?",
+                    "expected_tool": "get_weather",
+                    "difficulty": "hard",
+                    "split": "example_pool",
+                    "similarity": 0.2826755168079777
+                },
+                {
+                    "id": "TS_0001",
+                    "query": "Konya'da bugün hava nasıl?",
+                    "expected_tool": "get_weather",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.1467834026678451
+                },
+                {
+                    "id": "TS_0010",
+                    "query": "Kayseri'de gece don olayı bekleniyor mu?",
+                    "expected_tool": "get_weather",
+                    "difficulty": "hard",
+                    "split": "example_pool",
+                    "similarity": 0.10172627655416573
+                }
+            ]
+        },
+        {
+            "id": "TS_0019",
+            "query": "Bolu'da sabah yola çıkarken sisle karşılaşır mıyım?",
+            "expected_tool": "get_weather",
+            "expected_label": "B",
+            "predicted_label": "A",
+            "predicted_tool": "convert_unit",
+            "response": "A",
+            "correct": false,
+            "exact_match": false,
+            "valid_selection": true,
+            "elapsed_seconds": 0.23202930899969942,
+            "generated_tokens": 2,
+            "peak_vram_gib": 6.5132269859313965,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0404",
+                    "query": "Şu metinden kişi adını çıkar: Mert, Bursa'da çalışan bir mimardır.",
+                    "expected_tool": "extract_information",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.13839512470850368
+                },
+                {
+                    "id": "TS_0402",
+                    "query": "Şu metinden kişi adını çıkar: Elif, Konya'da çalışan bir mühendistir.",
+                    "expected_tool": "extract_information",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.13539700588475026
+                },
+                {
+                    "id": "TS_0308",
+                    "query": "'Yarın toplantıya katılacağım.' cümlesinin Almanca karşılığını yaz.",
+                    "expected_tool": "translate",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.1306574559707232
+                }
+            ]
+        },
+        {
+            "id": "TS_0020",
+            "query": "Sinop'ta fırtına riski bulunuyor mu?",
+            "expected_tool": "get_weather",
+            "expected_label": "E",
+            "predicted_label": "A",
+            "predicted_tool": "calculate",
+            "response": "A",
+            "correct": false,
+            "exact_match": false,
+            "valid_selection": true,
+            "elapsed_seconds": 0.21888202500031184,
+            "generated_tokens": 2,
+            "peak_vram_gib": 6.5094523429870605,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0003",
+                    "query": "İzmir'de yağmur bekleniyor mu?",
+                    "expected_tool": "get_weather",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.25534822331703577
+                },
+                {
+                    "id": "TS_0007",
+                    "query": "Erzurum'da kar yağışı bekleniyor mu?",
+                    "expected_tool": "get_weather",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.22798465765941328
+                },
+                {
+                    "id": "TS_0010",
+                    "query": "Kayseri'de gece don olayı bekleniyor mu?",
+                    "expected_tool": "get_weather",
+                    "difficulty": "hard",
+                    "split": "example_pool",
+                    "similarity": 0.21099192936709832
+                }
+            ]
+        },
+        {
+            "id": "TS_0061",
+            "query": "131 ile 5 sayısının toplamını bul.",
+            "expected_tool": "calculate",
+            "expected_label": "C",
+            "predicted_label": "A",
+            "predicted_tool": "get_current_time",
+            "response": "A",
+            "correct": false,
+            "exact_match": false,
+            "valid_selection": true,
+            "elapsed_seconds": 0.2417911330003335,
+            "generated_tokens": 2,
+            "peak_vram_gib": 6.5094523429870605,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0053",
+                    "query": "160 ile 5 sayısını çarp.",
+                    "expected_tool": "calculate",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.5330184034422693
+                },
+                {
+                    "id": "TS_0060",
+                    "query": "35 sayısının yüzde 3'si kaçtır?",
+                    "expected_tool": "calculate",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.27802323516192373
+                },
+                {
+                    "id": "TS_0051",
+                    "query": "347 ile 3 sayısını çarp.",
+                    "expected_tool": "calculate",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.27441800673767397
+                }
+            ]
+        },
+        {
+            "id": "TS_0062",
+            "query": "278 ile 11 sayısının toplamını bul.",
+            "expected_tool": "calculate",
+            "expected_label": "A",
+            "predicted_label": "A",
+            "predicted_tool": "calculate",
+            "response": "A",
+            "correct": true,
+            "exact_match": true,
+            "valid_selection": true,
+            "elapsed_seconds": 0.23215847600022244,
+            "generated_tokens": 2,
+            "peak_vram_gib": 6.5094523429870605,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0052",
+                    "query": "32 ile 13 sayısını çarp.",
+                    "expected_tool": "calculate",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.36400528406384763
+                },
+                {
+                    "id": "TS_0051",
+                    "query": "347 ile 3 sayısını çarp.",
+                    "expected_tool": "calculate",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.30185712132241177
+                },
+                {
+                    "id": "TS_0058",
+                    "query": "64 sayısının yüzde 11'si kaçtır?",
+                    "expected_tool": "calculate",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.3004465278789337
+                }
+            ]
+        },
+        {
+            "id": "TS_0063",
+            "query": "33 ile 10 sayısının toplamını bul.",
+            "expected_tool": "calculate",
+            "expected_label": "G",
+            "predicted_label": "A",
+            "predicted_tool": "extract_information",
+            "response": "A\nextract",
+            "correct": false,
+            "exact_match": false,
+            "valid_selection": true,
+            "elapsed_seconds": 0.38318312100000185,
+            "generated_tokens": 4,
+            "peak_vram_gib": 6.50927209854126,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0052",
+                    "query": "32 ile 13 sayısını çarp.",
+                    "expected_tool": "calculate",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.35924232880240775
+                },
+                {
+                    "id": "TS_0051",
+                    "query": "347 ile 3 sayısını çarp.",
+                    "expected_tool": "calculate",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.29790736557119185
+                },
+                {
+                    "id": "TS_0055",
+                    "query": "397 ile 3 sayısını çarp.",
+                    "expected_tool": "calculate",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.29610671747711675
+                }
+            ]
+        },
+        {
+            "id": "TS_0064",
+            "query": "121 ile 13 sayısının toplamını bul.",
+            "expected_tool": "calculate",
+            "expected_label": "A",
+            "predicted_label": "A",
+            "predicted_tool": "calculate",
+            "response": "A\ncalculate",
+            "correct": true,
+            "exact_match": false,
+            "valid_selection": true,
+            "elapsed_seconds": 0.3849425420003172,
+            "generated_tokens": 4,
+            "peak_vram_gib": 6.50927209854126,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0052",
+                    "query": "32 ile 13 sayısını çarp.",
+                    "expected_tool": "calculate",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.5746674100413695
+                },
+                {
+                    "id": "TS_0051",
+                    "query": "347 ile 3 sayısını çarp.",
+                    "expected_tool": "calculate",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.3208222698360551
+                },
+                {
+                    "id": "TS_0055",
+                    "query": "397 ile 3 sayısını çarp.",
+                    "expected_tool": "calculate",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.318883116678128
+                }
+            ]
+        },
+        {
+            "id": "TS_0065",
+            "query": "352 ile 13 sayısının toplamını bul.",
+            "expected_tool": "calculate",
+            "expected_label": "A",
+            "predicted_label": null,
+            "predicted_tool": null,
+            "response": "sum",
+            "correct": false,
+            "exact_match": false,
+            "valid_selection": false,
+            "elapsed_seconds": 0.22754495200024394,
+            "generated_tokens": 2,
+            "peak_vram_gib": 6.50927209854126,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0052",
+                    "query": "32 ile 13 sayısını çarp.",
+                    "expected_tool": "calculate",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.6304658646582905
+                },
+                {
+                    "id": "TS_0051",
+                    "query": "347 ile 3 sayısını çarp.",
+                    "expected_tool": "calculate",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.31425834292327703
+                },
+                {
+                    "id": "TS_0055",
+                    "query": "397 ile 3 sayısını çarp.",
+                    "expected_tool": "calculate",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.3123588642543054
+                }
+            ]
+        },
+        {
+            "id": "TS_0066",
+            "query": "299 sayısını 8 sayısına böl.",
+            "expected_tool": "calculate",
+            "expected_label": "E",
+            "predicted_label": "E",
+            "predicted_tool": "calculate",
+            "response": "E\ncalculate",
+            "correct": true,
+            "exact_match": false,
+            "valid_selection": true,
+            "elapsed_seconds": 0.3744381409997004,
+            "generated_tokens": 4,
+            "peak_vram_gib": 6.509092807769775,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0051",
+                    "query": "347 ile 3 sayısını çarp.",
+                    "expected_tool": "calculate",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.4342935396955729
+                },
+                {
+                    "id": "TS_0055",
+                    "query": "397 ile 3 sayısını çarp.",
+                    "expected_tool": "calculate",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.43166852962567226
+                },
+                {
+                    "id": "TS_0052",
+                    "query": "32 ile 13 sayısını çarp.",
+                    "expected_tool": "calculate",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.424466599093843
+                }
+            ]
+        },
+        {
+            "id": "TS_0067",
+            "query": "132 sayısını 9 sayısına böl.",
+            "expected_tool": "calculate",
+            "expected_label": "G",
+            "predicted_label": "D",
+            "predicted_tool": "convert_unit",
+            "response": "D\nget_answer",
+            "correct": false,
+            "exact_match": false,
+            "valid_selection": true,
+            "elapsed_seconds": 0.44975076099945,
+            "generated_tokens": 5,
+            "peak_vram_gib": 6.509092807769775,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0052",
+                    "query": "32 ile 13 sayısını çarp.",
+                    "expected_tool": "calculate",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.4578494422502086
+                },
+                {
+                    "id": "TS_0051",
+                    "query": "347 ile 3 sayısını çarp.",
+                    "expected_tool": "calculate",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.4342935396955729
+                },
+                {
+                    "id": "TS_0055",
+                    "query": "397 ile 3 sayısını çarp.",
+                    "expected_tool": "calculate",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.43166852962567226
+                }
+            ]
+        },
+        {
+            "id": "TS_0068",
+            "query": "321 sayısını 6 sayısına böl.",
+            "expected_tool": "calculate",
+            "expected_label": "K",
+            "predicted_label": "G",
+            "predicted_tool": "convert_currency",
+            "response": "G",
+            "correct": false,
+            "exact_match": false,
+            "valid_selection": true,
+            "elapsed_seconds": 0.22623260300042602,
+            "generated_tokens": 2,
+            "peak_vram_gib": 6.509092807769775,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0051",
+                    "query": "347 ile 3 sayısını çarp.",
+                    "expected_tool": "calculate",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.4142401322930593
+                },
+                {
+                    "id": "TS_0055",
+                    "query": "397 ile 3 sayısını çarp.",
+                    "expected_tool": "calculate",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.4117363314780886
+                },
+                {
+                    "id": "TS_0052",
+                    "query": "32 ile 13 sayısını çarp.",
+                    "expected_tool": "calculate",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.40486694848344024
+                }
+            ]
+        },
+        {
+            "id": "TS_0069",
+            "query": "434 sayısını 15 sayısına böl.",
+            "expected_tool": "calculate",
+            "expected_label": "K",
+            "predicted_label": "H",
+            "predicted_tool": "convert_unit",
+            "response": "H\nget_answer",
+            "correct": false,
+            "exact_match": false,
+            "valid_selection": true,
+            "elapsed_seconds": 0.43908176900004037,
+            "generated_tokens": 5,
+            "peak_vram_gib": 6.509092807769775,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0054",
+                    "query": "134 ile 4 sayısını çarp.",
+                    "expected_tool": "calculate",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.4842810970086427
+                },
+                {
+                    "id": "TS_0053",
+                    "query": "160 ile 5 sayısını çarp.",
+                    "expected_tool": "calculate",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.45447871162505665
+                },
+                {
+                    "id": "TS_0051",
+                    "query": "347 ile 3 sayısını çarp.",
+                    "expected_tool": "calculate",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.3922915240883735
+                }
+            ]
+        },
+        {
+            "id": "TS_0070",
+            "query": "23 sayısını 14 sayısına böl.",
+            "expected_tool": "calculate",
+            "expected_label": "C",
+            "predicted_label": "H",
+            "predicted_tool": "convert_unit",
+            "response": "H\ncalculate",
+            "correct": false,
+            "exact_match": false,
+            "valid_selection": true,
+            "elapsed_seconds": 0.36805836699932115,
+            "generated_tokens": 4,
+            "peak_vram_gib": 6.509092807769775,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0051",
+                    "query": "347 ile 3 sayısını çarp.",
+                    "expected_tool": "calculate",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.46362380237786743
+                },
+                {
+                    "id": "TS_0055",
+                    "query": "397 ile 3 sayısını çarp.",
+                    "expected_tool": "calculate",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.46082151075100924
+                },
+                {
+                    "id": "TS_0054",
+                    "query": "134 ile 4 sayısını çarp.",
+                    "expected_tool": "calculate",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.45702835028358385
+                }
+            ]
+        },
+        {
+            "id": "TS_0111",
+            "query": "132 sterlinin Türk lirası karşılığını bul.",
+            "expected_tool": "convert_currency",
+            "expected_label": "E",
+            "predicted_label": "E",
+            "predicted_tool": "convert_currency",
+            "response": "E\nPara birimi dönüşümü.",
+            "correct": true,
+            "exact_match": false,
+            "valid_selection": true,
+            "elapsed_seconds": 0.5835222239993527,
+            "generated_tokens": 7,
+            "peak_vram_gib": 6.510890483856201,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0308",
+                    "query": "'Yarın toplantıya katılacağım.' cümlesinin Almanca karşılığını yaz.",
+                    "expected_tool": "translate",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.274255021106172
+                },
+                {
+                    "id": "TS_0306",
+                    "query": "'Bugün yeni bir proje başlattık.' cümlesinin Almanca karşılığını yaz.",
+                    "expected_tool": "translate",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.25542309059615553
+                },
+                {
+                    "id": "TS_0309",
+                    "query": "'Teknoloji hayatımızı değiştiriyor.' cümlesinin Almanca karşılığını yaz.",
+                    "expected_tool": "translate",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.24621955110493893
+                }
+            ]
+        },
+        {
+            "id": "TS_0112",
+            "query": "186 sterlinin Türk lirası karşılığını bul.",
+            "expected_tool": "convert_currency",
+            "expected_label": "D",
+            "predicted_label": "A",
+            "predicted_tool": "calculate",
+            "response": "A",
+            "correct": false,
+            "exact_match": false,
+            "valid_selection": true,
+            "elapsed_seconds": 0.22655114699955448,
+            "generated_tokens": 2,
+            "peak_vram_gib": 6.510890483856201,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0308",
+                    "query": "'Yarın toplantıya katılacağım.' cümlesinin Almanca karşılığını yaz.",
+                    "expected_tool": "translate",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.2750738241164931
+                },
+                {
+                    "id": "TS_0306",
+                    "query": "'Bugün yeni bir proje başlattık.' cümlesinin Almanca karşılığını yaz.",
+                    "expected_tool": "translate",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.2561856698723422
+                },
+                {
+                    "id": "TS_0309",
+                    "query": "'Teknoloji hayatımızı değiştiriyor.' cümlesinin Almanca karşılığını yaz.",
+                    "expected_tool": "translate",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.24695465272251918
+                }
+            ]
+        },
+        {
+            "id": "TS_0113",
+            "query": "413 sterlinin Türk lirası karşılığını bul.",
+            "expected_tool": "convert_currency",
+            "expected_label": "F",
+            "predicted_label": "F",
+            "predicted_tool": "convert_currency",
+            "response": "F",
+            "correct": true,
+            "exact_match": true,
+            "valid_selection": true,
+            "elapsed_seconds": 0.2271796290006023,
+            "generated_tokens": 2,
+            "peak_vram_gib": 6.510890483856201,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0308",
+                    "query": "'Yarın toplantıya katılacağım.' cümlesinin Almanca karşılığını yaz.",
+                    "expected_tool": "translate",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.2688943807403257
+                },
+                {
+                    "id": "TS_0306",
+                    "query": "'Bugün yeni bir proje başlattık.' cümlesinin Almanca karşılığını yaz.",
+                    "expected_tool": "translate",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.2504305426956784
+                },
+                {
+                    "id": "TS_0309",
+                    "query": "'Teknoloji hayatımızı değiştiriyor.' cümlesinin Almanca karşılığını yaz.",
+                    "expected_tool": "translate",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.24140689732310466
+                }
+            ]
+        },
+        {
+            "id": "TS_0114",
+            "query": "48 sterlinin Türk lirası karşılığını bul.",
+            "expected_tool": "convert_currency",
+            "expected_label": "J",
+            "predicted_label": "I",
+            "predicted_tool": "convert_unit",
+            "response": "I",
+            "correct": false,
+            "exact_match": false,
+            "valid_selection": true,
+            "elapsed_seconds": 0.22687072000007902,
+            "generated_tokens": 2,
+            "peak_vram_gib": 6.510890483856201,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0308",
+                    "query": "'Yarın toplantıya katılacağım.' cümlesinin Almanca karşılığını yaz.",
+                    "expected_tool": "translate",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.27747959202478967
+                },
+                {
+                    "id": "TS_0306",
+                    "query": "'Bugün yeni bir proje başlattık.' cümlesinin Almanca karşılığını yaz.",
+                    "expected_tool": "translate",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.25842624388960406
+                },
+                {
+                    "id": "TS_0309",
+                    "query": "'Teknoloji hayatımızı değiştiriyor.' cümlesinin Almanca karşılığını yaz.",
+                    "expected_tool": "translate",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.2491144931952818
+                }
+            ]
+        },
+        {
+            "id": "TS_0115",
+            "query": "440 sterlinin Türk lirası karşılığını bul.",
+            "expected_tool": "convert_currency",
+            "expected_label": "F",
+            "predicted_label": "F",
+            "predicted_tool": "convert_currency",
+            "response": "F",
+            "correct": true,
+            "exact_match": true,
+            "valid_selection": true,
+            "elapsed_seconds": 0.22837178800000402,
+            "generated_tokens": 2,
+            "peak_vram_gib": 6.510890483856201,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0308",
+                    "query": "'Yarın toplantıya katılacağım.' cümlesinin Almanca karşılığını yaz.",
+                    "expected_tool": "translate",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.27747959202478967
+                },
+                {
+                    "id": "TS_0306",
+                    "query": "'Bugün yeni bir proje başlattık.' cümlesinin Almanca karşılığını yaz.",
+                    "expected_tool": "translate",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.25842624388960406
+                },
+                {
+                    "id": "TS_0309",
+                    "query": "'Teknoloji hayatımızı değiştiriyor.' cümlesinin Almanca karşılığını yaz.",
+                    "expected_tool": "translate",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.2491144931952818
+                }
+            ]
+        },
+        {
+            "id": "TS_0116",
+            "query": "432 TL kaç dolar eder?",
+            "expected_tool": "convert_currency",
+            "expected_label": "C",
+            "predicted_label": "A",
+            "predicted_tool": "search_web",
+            "response": "A",
+            "correct": false,
+            "exact_match": false,
+            "valid_selection": true,
+            "elapsed_seconds": 0.2246937230002004,
+            "generated_tokens": 2,
+            "peak_vram_gib": 6.508912563323975,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0103",
+                    "query": "351 dolar kaç TL?",
+                    "expected_tool": "convert_currency",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.3961192881863477
+                },
+                {
+                    "id": "TS_0104",
+                    "query": "331 dolar kaç TL?",
+                    "expected_tool": "convert_currency",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.3961192881863477
+                },
+                {
+                    "id": "TS_0105",
+                    "query": "107 dolar kaç TL?",
+                    "expected_tool": "convert_currency",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.3925455205007429
+                }
+            ]
+        },
+        {
+            "id": "TS_0117",
+            "query": "225 TL kaç euro eder?",
+            "expected_tool": "convert_currency",
+            "expected_label": "I",
+            "predicted_label": "I",
+            "predicted_tool": "convert_currency",
+            "response": "I",
+            "correct": true,
+            "exact_match": true,
+            "valid_selection": true,
+            "elapsed_seconds": 0.22506945300028747,
+            "generated_tokens": 2,
+            "peak_vram_gib": 6.508912563323975,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0156",
+                    "query": "410 kilogram kaç gram eder?",
+                    "expected_tool": "convert_unit",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.30270125748669424
+                },
+                {
+                    "id": "TS_0160",
+                    "query": "347 kilogram kaç gram eder?",
+                    "expected_tool": "convert_unit",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.30167143500636123
+                },
+                {
+                    "id": "TS_0159",
+                    "query": "172 kilogram kaç gram eder?",
+                    "expected_tool": "convert_unit",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.3006393621884562
+                }
+            ]
+        },
+        {
+            "id": "TS_0118",
+            "query": "53 TL kaç sterlin eder?",
+            "expected_tool": "convert_currency",
+            "expected_label": "H",
+            "predicted_label": "H",
+            "predicted_tool": "convert_currency",
+            "response": "H",
+            "correct": true,
+            "exact_match": true,
+            "valid_selection": true,
+            "elapsed_seconds": 0.2287168129996644,
+            "generated_tokens": 2,
+            "peak_vram_gib": 6.509631633758545,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0108",
+                    "query": "214 euroyu sterlin para birimine dönüştür.",
+                    "expected_tool": "convert_currency",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.3408541120179181
+                },
+                {
+                    "id": "TS_0204",
+                    "query": "Berlin şehrinde şu an saat kaç?",
+                    "expected_tool": "get_current_time",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.22708066000883975
+                },
+                {
+                    "id": "TS_0156",
+                    "query": "410 kilogram kaç gram eder?",
+                    "expected_tool": "convert_unit",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.2161526861238522
+                }
+            ]
+        },
+        {
+            "id": "TS_0119",
+            "query": "487 TL kaç Japon yeni eder?",
+            "expected_tool": "convert_currency",
+            "expected_label": "D",
+            "predicted_label": "A",
+            "predicted_tool": "search_web",
+            "response": "A",
+            "correct": false,
+            "exact_match": false,
+            "valid_selection": true,
+            "elapsed_seconds": 0.22738063099950523,
+            "generated_tokens": 2,
+            "peak_vram_gib": 6.509811878204346,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0109",
+                    "query": "493 euroyu Japon yeni para birimine dönüştür.",
+                    "expected_tool": "convert_currency",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.4189843307363208
+                },
+                {
+                    "id": "TS_0156",
+                    "query": "410 kilogram kaç gram eder?",
+                    "expected_tool": "convert_unit",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.18231887335386926
+                },
+                {
+                    "id": "TS_0160",
+                    "query": "347 kilogram kaç gram eder?",
+                    "expected_tool": "convert_unit",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.18169860478964933
+                }
+            ]
+        },
+        {
+            "id": "TS_0120",
+            "query": "468 TL kaç İsviçre frangı eder?",
+            "expected_tool": "convert_currency",
+            "expected_label": "G",
+            "predicted_label": "A",
+            "predicted_tool": "calculate",
+            "response": "A",
+            "correct": false,
+            "exact_match": false,
+            "valid_selection": true,
+            "elapsed_seconds": 0.22669605299961404,
+            "generated_tokens": 2,
+            "peak_vram_gib": 6.510171413421631,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0110",
+                    "query": "372 euroyu İsviçre frangı para birimine dönüştür.",
+                    "expected_tool": "convert_currency",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.5482003084207624
+                },
+                {
+                    "id": "TS_0156",
+                    "query": "410 kilogram kaç gram eder?",
+                    "expected_tool": "convert_unit",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.14104051776923646
+                },
+                {
+                    "id": "TS_0160",
+                    "query": "347 kilogram kaç gram eder?",
+                    "expected_tool": "convert_unit",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.1405606826438638
+                }
+            ]
+        },
+        {
+            "id": "TS_0161",
+            "query": "331 litreyi mililitreye çevir.",
+            "expected_tool": "convert_unit",
+            "expected_label": "I",
+            "predicted_label": "I",
+            "predicted_tool": "convert_unit",
+            "response": "I\nconvert",
+            "correct": true,
+            "exact_match": false,
+            "valid_selection": true,
+            "elapsed_seconds": 0.37177020399940375,
+            "generated_tokens": 4,
+            "peak_vram_gib": 6.510890483856201,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0303",
+                    "query": "'Yarın toplantıya katılacağım.' ifadesini İngilizceye çevir.",
+                    "expected_tool": "translate",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.22736931858550946
+                },
+                {
+                    "id": "TS_0301",
+                    "query": "'Bugün yeni bir proje başlattık.' ifadesini İngilizceye çevir.",
+                    "expected_tool": "translate",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.22097274868869327
+                },
+                {
+                    "id": "TS_0304",
+                    "query": "'Teknoloji hayatımızı değiştiriyor.' ifadesini İngilizceye çevir.",
+                    "expected_tool": "translate",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.2126395983740561
+                }
+            ]
+        },
+        {
+            "id": "TS_0162",
+            "query": "98 litreyi mililitreye çevir.",
+            "expected_tool": "convert_unit",
+            "expected_label": "K",
+            "predicted_label": "A",
+            "predicted_tool": "get_weather",
+            "response": "A",
+            "correct": false,
+            "exact_match": false,
+            "valid_selection": true,
+            "elapsed_seconds": 0.2285900720007703,
+            "generated_tokens": 2,
+            "peak_vram_gib": 6.510890483856201,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0303",
+                    "query": "'Yarın toplantıya katılacağım.' ifadesini İngilizceye çevir.",
+                    "expected_tool": "translate",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.2412385370743651
+                },
+                {
+                    "id": "TS_0301",
+                    "query": "'Bugün yeni bir proje başlattık.' ifadesini İngilizceye çevir.",
+                    "expected_tool": "translate",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.23445178513350676
+                },
+                {
+                    "id": "TS_0304",
+                    "query": "'Teknoloji hayatımızı değiştiriyor.' ifadesini İngilizceye çevir.",
+                    "expected_tool": "translate",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.22561032400924416
+                }
+            ]
+        },
+        {
+            "id": "TS_0163",
+            "query": "410 litreyi mililitreye çevir.",
+            "expected_tool": "convert_unit",
+            "expected_label": "H",
+            "predicted_label": "H",
+            "predicted_tool": "convert_unit",
+            "response": "H",
+            "correct": true,
+            "exact_match": true,
+            "valid_selection": true,
+            "elapsed_seconds": 0.2276397370005725,
+            "generated_tokens": 2,
+            "peak_vram_gib": 6.510890483856201,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0303",
+                    "query": "'Yarın toplantıya katılacağım.' ifadesini İngilizceye çevir.",
+                    "expected_tool": "translate",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.22736931858550946
+                },
+                {
+                    "id": "TS_0301",
+                    "query": "'Bugün yeni bir proje başlattık.' ifadesini İngilizceye çevir.",
+                    "expected_tool": "translate",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.22097274868869327
+                },
+                {
+                    "id": "TS_0304",
+                    "query": "'Teknoloji hayatımızı değiştiriyor.' ifadesini İngilizceye çevir.",
+                    "expected_tool": "translate",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.2126395983740561
+                }
+            ]
+        },
+        {
+            "id": "TS_0164",
+            "query": "296 litreyi mililitreye çevir.",
+            "expected_tool": "convert_unit",
+            "expected_label": "A",
+            "predicted_label": "H",
+            "predicted_tool": "convert_currency",
+            "response": "H",
+            "correct": false,
+            "exact_match": false,
+            "valid_selection": true,
+            "elapsed_seconds": 0.2268911430001026,
+            "generated_tokens": 2,
+            "peak_vram_gib": 6.510890483856201,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0303",
+                    "query": "'Yarın toplantıya katılacağım.' ifadesini İngilizceye çevir.",
+                    "expected_tool": "translate",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.2412385370743651
+                },
+                {
+                    "id": "TS_0301",
+                    "query": "'Bugün yeni bir proje başlattık.' ifadesini İngilizceye çevir.",
+                    "expected_tool": "translate",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.23445178513350676
+                },
+                {
+                    "id": "TS_0304",
+                    "query": "'Teknoloji hayatımızı değiştiriyor.' ifadesini İngilizceye çevir.",
+                    "expected_tool": "translate",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.22561032400924416
+                }
+            ]
+        },
+        {
+            "id": "TS_0165",
+            "query": "492 litreyi mililitreye çevir.",
+            "expected_tool": "convert_unit",
+            "expected_label": "B",
+            "predicted_label": "B",
+            "predicted_tool": "convert_unit",
+            "response": "B",
+            "correct": true,
+            "exact_match": true,
+            "valid_selection": true,
+            "elapsed_seconds": 0.22756252799990762,
+            "generated_tokens": 2,
+            "peak_vram_gib": 6.510890483856201,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0303",
+                    "query": "'Yarın toplantıya katılacağım.' ifadesini İngilizceye çevir.",
+                    "expected_tool": "translate",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.2412385370743651
+                },
+                {
+                    "id": "TS_0301",
+                    "query": "'Bugün yeni bir proje başlattık.' ifadesini İngilizceye çevir.",
+                    "expected_tool": "translate",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.23445178513350676
+                },
+                {
+                    "id": "TS_0304",
+                    "query": "'Teknoloji hayatımızı değiştiriyor.' ifadesini İngilizceye çevir.",
+                    "expected_tool": "translate",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.22561032400924416
+                }
+            ]
+        },
+        {
+            "id": "TS_0166",
+            "query": "490 santimetre kaç milimetredir?",
+            "expected_tool": "convert_unit",
+            "expected_label": "J",
+            "predicted_label": "F",
+            "predicted_tool": "convert_currency",
+            "response": "F",
+            "correct": false,
+            "exact_match": false,
+            "valid_selection": true,
+            "elapsed_seconds": 0.2264841210007944,
+            "generated_tokens": 2,
+            "peak_vram_gib": 6.509092807769775,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0153",
+                    "query": "21 kilometre kaç metredir?",
+                    "expected_tool": "convert_unit",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.711014967029191
+                },
+                {
+                    "id": "TS_0152",
+                    "query": "100 kilometre kaç metredir?",
+                    "expected_tool": "convert_unit",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.6925134608275045
+                },
+                {
+                    "id": "TS_0151",
+                    "query": "170 kilometre kaç metredir?",
+                    "expected_tool": "convert_unit",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.6925134608275045
+                }
+            ]
+        },
+        {
+            "id": "TS_0167",
+            "query": "326 santimetre kaç milimetredir?",
+            "expected_tool": "convert_unit",
+            "expected_label": "F",
+            "predicted_label": "F",
+            "predicted_tool": "convert_unit",
+            "response": "F\nCevap:\n\nconvert",
+            "correct": true,
+            "exact_match": false,
+            "valid_selection": true,
+            "elapsed_seconds": 0.5154687719996218,
+            "generated_tokens": 6,
+            "peak_vram_gib": 6.509092807769775,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0153",
+                    "query": "21 kilometre kaç metredir?",
+                    "expected_tool": "convert_unit",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.6929988780533259
+                },
+                {
+                    "id": "TS_0152",
+                    "query": "100 kilometre kaç metredir?",
+                    "expected_tool": "convert_unit",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.6749661732093793
+                },
+                {
+                    "id": "TS_0151",
+                    "query": "170 kilometre kaç metredir?",
+                    "expected_tool": "convert_unit",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.6749661732093793
+                }
+            ]
+        },
+        {
+            "id": "TS_0168",
+            "query": "270 santimetre kaç milimetredir?",
+            "expected_tool": "convert_unit",
+            "expected_label": "D",
+            "predicted_label": "D",
+            "predicted_tool": "convert_unit",
+            "response": "D",
+            "correct": true,
+            "exact_match": true,
+            "valid_selection": true,
+            "elapsed_seconds": 0.22652215600010095,
+            "generated_tokens": 2,
+            "peak_vram_gib": 6.509092807769775,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0151",
+                    "query": "170 kilometre kaç metredir?",
+                    "expected_tool": "convert_unit",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.7086491635264784
+                },
+                {
+                    "id": "TS_0153",
+                    "query": "21 kilometre kaç metredir?",
+                    "expected_tool": "convert_unit",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.6987353836034972
+                },
+                {
+                    "id": "TS_0152",
+                    "query": "100 kilometre kaç metredir?",
+                    "expected_tool": "convert_unit",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.6805534076500317
+                }
+            ]
+        },
+        {
+            "id": "TS_0169",
+            "query": "77 santimetre kaç milimetredir?",
+            "expected_tool": "convert_unit",
+            "expected_label": "A",
+            "predicted_label": "A",
+            "predicted_tool": "convert_unit",
+            "response": "A",
+            "correct": true,
+            "exact_match": true,
+            "valid_selection": true,
+            "elapsed_seconds": 0.22699598200051696,
+            "generated_tokens": 2,
+            "peak_vram_gib": 6.509092807769775,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0153",
+                    "query": "21 kilometre kaç metredir?",
+                    "expected_tool": "convert_unit",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.711014967029191
+                },
+                {
+                    "id": "TS_0152",
+                    "query": "100 kilometre kaç metredir?",
+                    "expected_tool": "convert_unit",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.6925134608275045
+                },
+                {
+                    "id": "TS_0151",
+                    "query": "170 kilometre kaç metredir?",
+                    "expected_tool": "convert_unit",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.6925134608275045
+                }
+            ]
+        },
+        {
+            "id": "TS_0170",
+            "query": "469 santimetre kaç milimetredir?",
+            "expected_tool": "convert_unit",
+            "expected_label": "D",
+            "predicted_label": "A",
+            "predicted_tool": "extract_information",
+            "response": "A\nextract",
+            "correct": false,
+            "exact_match": false,
+            "valid_selection": true,
+            "elapsed_seconds": 0.37134283799969126,
+            "generated_tokens": 4,
+            "peak_vram_gib": 6.509092807769775,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0153",
+                    "query": "21 kilometre kaç metredir?",
+                    "expected_tool": "convert_unit",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.711014967029191
+                },
+                {
+                    "id": "TS_0152",
+                    "query": "100 kilometre kaç metredir?",
+                    "expected_tool": "convert_unit",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.6925134608275045
+                },
+                {
+                    "id": "TS_0151",
+                    "query": "170 kilometre kaç metredir?",
+                    "expected_tool": "convert_unit",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.6925134608275045
+                }
+            ]
+        },
+        {
+            "id": "TS_0211",
+            "query": "Tokyo şehrinde şu anda günün hangi saatindeyiz?",
+            "expected_tool": "get_current_time",
+            "expected_label": "H",
+            "predicted_label": "H",
+            "predicted_tool": "get_current_time",
+            "response": "H",
+            "correct": true,
+            "exact_match": true,
+            "valid_selection": true,
+            "elapsed_seconds": 0.22779397400063317,
+            "generated_tokens": 2,
+            "peak_vram_gib": 6.509811878204346,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0201",
+                    "query": "Tokyo şehrinde şu an saat kaç?",
+                    "expected_tool": "get_current_time",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.7408182219655968
+                },
+                {
+                    "id": "TS_0205",
+                    "query": "Dubai şehrinde şu an saat kaç?",
+                    "expected_tool": "get_current_time",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.4488181580328723
+                },
+                {
+                    "id": "TS_0204",
+                    "query": "Berlin şehrinde şu an saat kaç?",
+                    "expected_tool": "get_current_time",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.44335477223334824
+                }
+            ]
+        },
+        {
+            "id": "TS_0212",
+            "query": "Londra şehrinde şu anda günün hangi saatindeyiz?",
+            "expected_tool": "get_current_time",
+            "expected_label": "A",
+            "predicted_label": "A",
+            "predicted_tool": "get_current_time",
+            "response": "A",
+            "correct": true,
+            "exact_match": true,
+            "valid_selection": true,
+            "elapsed_seconds": 0.22813745299936272,
+            "generated_tokens": 2,
+            "peak_vram_gib": 6.509811878204346,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0202",
+                    "query": "Londra şehrinde şu an saat kaç?",
+                    "expected_tool": "get_current_time",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.7517301021642911
+                },
+                {
+                    "id": "TS_0205",
+                    "query": "Dubai şehrinde şu an saat kaç?",
+                    "expected_tool": "get_current_time",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.43942785187297634
+                },
+                {
+                    "id": "TS_0204",
+                    "query": "Berlin şehrinde şu an saat kaç?",
+                    "expected_tool": "get_current_time",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.43407877264596734
+                }
+            ]
+        },
+        {
+            "id": "TS_0213",
+            "query": "New York şehrinde şu anda günün hangi saatindeyiz?",
+            "expected_tool": "get_current_time",
+            "expected_label": "F",
+            "predicted_label": "A",
+            "predicted_tool": "translate",
+            "response": "A",
+            "correct": false,
+            "exact_match": false,
+            "valid_selection": true,
+            "elapsed_seconds": 0.22811645300043892,
+            "generated_tokens": 2,
+            "peak_vram_gib": 6.510171413421631,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0203",
+                    "query": "New York şehrinde şu an saat kaç?",
+                    "expected_tool": "get_current_time",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.7782093017098997
+                },
+                {
+                    "id": "TS_0205",
+                    "query": "Dubai şehrinde şu an saat kaç?",
+                    "expected_tool": "get_current_time",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.41569906116797045
+                },
+                {
+                    "id": "TS_0204",
+                    "query": "Berlin şehrinde şu an saat kaç?",
+                    "expected_tool": "get_current_time",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.4106388284055201
+                }
+            ]
+        },
+        {
+            "id": "TS_0214",
+            "query": "Berlin şehrinde şu anda günün hangi saatindeyiz?",
+            "expected_tool": "get_current_time",
+            "expected_label": "I",
+            "predicted_label": "A",
+            "predicted_tool": "convert_currency",
+            "response": "A",
+            "correct": false,
+            "exact_match": false,
+            "valid_selection": true,
+            "elapsed_seconds": 0.2211803720001626,
+            "generated_tokens": 2,
+            "peak_vram_gib": 6.509811878204346,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0204",
+                    "query": "Berlin şehrinde şu an saat kaç?",
+                    "expected_tool": "get_current_time",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.7402114147659417
+                },
+                {
+                    "id": "TS_0205",
+                    "query": "Dubai şehrinde şu an saat kaç?",
+                    "expected_tool": "get_current_time",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.4493341926769602
+                },
+                {
+                    "id": "TS_0201",
+                    "query": "Tokyo şehrinde şu an saat kaç?",
+                    "expected_tool": "get_current_time",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.4433362696233152
+                }
+            ]
+        },
+        {
+            "id": "TS_0215",
+            "query": "Dubai şehrinde şu anda günün hangi saatindeyiz?",
+            "expected_tool": "get_current_time",
+            "expected_label": "A",
+            "predicted_label": "A",
+            "predicted_tool": "get_current_time",
+            "response": "A",
+            "correct": true,
+            "exact_match": true,
+            "valid_selection": true,
+            "elapsed_seconds": 0.2281094399995709,
+            "generated_tokens": 2,
+            "peak_vram_gib": 6.509811878204346,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0205",
+                    "query": "Dubai şehrinde şu an saat kaç?",
+                    "expected_tool": "get_current_time",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.7338890227889204
+                },
+                {
+                    "id": "TS_0204",
+                    "query": "Berlin şehrinde şu an saat kaç?",
+                    "expected_tool": "get_current_time",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.44913884796197284
+                },
+                {
+                    "id": "TS_0201",
+                    "query": "Tokyo şehrinde şu an saat kaç?",
+                    "expected_tool": "get_current_time",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.4486043151885601
+                }
+            ]
+        },
+        {
+            "id": "TS_0216",
+            "query": "Paris için bugünün yerel tarihini öğren.",
+            "expected_tool": "get_current_time",
+            "expected_label": "D",
+            "predicted_label": "A",
+            "predicted_tool": "summarize",
+            "response": "A",
+            "correct": false,
+            "exact_match": false,
+            "valid_selection": true,
+            "elapsed_seconds": 0.22787793000043166,
+            "generated_tokens": 2,
+            "peak_vram_gib": 6.5094523429870605,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0206",
+                    "query": "Paris için güncel yerel saati göster.",
+                    "expected_tool": "get_current_time",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.5044883374869361
+                },
+                {
+                    "id": "TS_0209",
+                    "query": "Roma için güncel yerel saati göster.",
+                    "expected_tool": "get_current_time",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.233908029898801
+                },
+                {
+                    "id": "TS_0207",
+                    "query": "Seul için güncel yerel saati göster.",
+                    "expected_tool": "get_current_time",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.23294346174253833
+                }
+            ]
+        },
+        {
+            "id": "TS_0217",
+            "query": "Seul için bugünün yerel tarihini öğren.",
+            "expected_tool": "get_current_time",
+            "expected_label": "F",
+            "predicted_label": "F",
+            "predicted_tool": "get_current_time",
+            "response": "F\nS",
+            "correct": true,
+            "exact_match": false,
+            "valid_selection": true,
+            "elapsed_seconds": 0.3726167720005833,
+            "generated_tokens": 4,
+            "peak_vram_gib": 6.5094523429870605,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0207",
+                    "query": "Seul için güncel yerel saati göster.",
+                    "expected_tool": "get_current_time",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.4711744227763511
+                },
+                {
+                    "id": "TS_0206",
+                    "query": "Paris için güncel yerel saati göster.",
+                    "expected_tool": "get_current_time",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.25485036946266615
+                },
+                {
+                    "id": "TS_0209",
+                    "query": "Roma için güncel yerel saati göster.",
+                    "expected_tool": "get_current_time",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.24238374932019813
+                }
+            ]
+        },
+        {
+            "id": "TS_0218",
+            "query": "Toronto için bugünün yerel tarihini öğren.",
+            "expected_tool": "get_current_time",
+            "expected_label": "J",
+            "predicted_label": "J",
+            "predicted_tool": "get_current_time",
+            "response": "J\nTamam, kullanıcıdan gelen isteklere göre hangi aracın kullanılacağına karar vermem gerekiyor. Her seçenek",
+            "correct": true,
+            "exact_match": false,
+            "valid_selection": true,
+            "elapsed_seconds": 1.538232063000578,
+            "generated_tokens": 20,
+            "peak_vram_gib": 6.5094523429870605,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0208",
+                    "query": "Toronto için güncel yerel saati göster.",
+                    "expected_tool": "get_current_time",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.5455067249872811
+                },
+                {
+                    "id": "TS_0206",
+                    "query": "Paris için güncel yerel saati göster.",
+                    "expected_tool": "get_current_time",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.2343855448175278
+                },
+                {
+                    "id": "TS_0209",
+                    "query": "Roma için güncel yerel saati göster.",
+                    "expected_tool": "get_current_time",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.2229200109033084
+                }
+            ]
+        },
+        {
+            "id": "TS_0219",
+            "query": "Roma için bugünün yerel tarihini öğren.",
+            "expected_tool": "get_current_time",
+            "expected_label": "G",
+            "predicted_label": "G",
+            "predicted_tool": "get_current_time",
+            "response": "G",
+            "correct": true,
+            "exact_match": true,
+            "valid_selection": true,
+            "elapsed_seconds": 0.2273867230005635,
+            "generated_tokens": 2,
+            "peak_vram_gib": 6.5094523429870605,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0209",
+                    "query": "Roma için güncel yerel saati göster.",
+                    "expected_tool": "get_current_time",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.4663292784871531
+                },
+                {
+                    "id": "TS_0206",
+                    "query": "Paris için güncel yerel saati göster.",
+                    "expected_tool": "get_current_time",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.25614835064848845
+                },
+                {
+                    "id": "TS_0207",
+                    "query": "Seul için güncel yerel saati göster.",
+                    "expected_tool": "get_current_time",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.24261362642478917
+                }
+            ]
+        },
+        {
+            "id": "TS_0220",
+            "query": "Sidney için bugünün yerel tarihini öğren.",
+            "expected_tool": "get_current_time",
+            "expected_label": "I",
+            "predicted_label": "I",
+            "predicted_tool": "get_current_time",
+            "response": "I\nS",
+            "correct": true,
+            "exact_match": false,
+            "valid_selection": true,
+            "elapsed_seconds": 0.3746596020000652,
+            "generated_tokens": 4,
+            "peak_vram_gib": 6.5094523429870605,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0210",
+                    "query": "Sidney için güncel yerel saati göster.",
+                    "expected_tool": "get_current_time",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.5254156017608926
+                },
+                {
+                    "id": "TS_0206",
+                    "query": "Paris için güncel yerel saati göster.",
+                    "expected_tool": "get_current_time",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.2400264070351878
+                },
+                {
+                    "id": "TS_0209",
+                    "query": "Roma için güncel yerel saati göster.",
+                    "expected_tool": "get_current_time",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.22828493674821815
+                }
+            ]
+        },
+        {
+            "id": "TS_0261",
+            "query": "yapay zekâ konusunda güncel akademik yayınları araştır.",
+            "expected_tool": "search_web",
+            "expected_label": "J",
+            "predicted_label": "A",
+            "predicted_tool": "get_current_time",
+            "response": "A\nget\\_current\\-time",
+            "correct": false,
+            "exact_match": false,
+            "valid_selection": true,
+            "elapsed_seconds": 0.7327502200005256,
+            "generated_tokens": 9,
+            "peak_vram_gib": 6.5094523429870605,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0251",
+                    "query": "Türkiye'deki güncel yapay zekâ gelişmelerini araştır.",
+                    "expected_tool": "search_web",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.4773157931214056
+                },
+                {
+                    "id": "TS_0256",
+                    "query": "yapay zekâ hakkında yayımlanan son haberleri bul.",
+                    "expected_tool": "search_web",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.3152282240669545
+                },
+                {
+                    "id": "TS_0252",
+                    "query": "Türkiye'deki güncel robotik gelişmelerini araştır.",
+                    "expected_tool": "search_web",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.24259136457859004
+                }
+            ]
+        },
+        {
+            "id": "TS_0262",
+            "query": "robotik konusunda güncel akademik yayınları araştır.",
+            "expected_tool": "search_web",
+            "expected_label": "G",
+            "predicted_label": null,
+            "predicted_tool": null,
+            "response": "research_paper\nR",
+            "correct": false,
+            "exact_match": false,
+            "valid_selection": false,
+            "elapsed_seconds": 0.518211586999314,
+            "generated_tokens": 6,
+            "peak_vram_gib": 6.508912563323975,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0252",
+                    "query": "Türkiye'deki güncel robotik gelişmelerini araştır.",
+                    "expected_tool": "search_web",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.43867315721648636
+                },
+                {
+                    "id": "TS_0257",
+                    "query": "robotik hakkında yayımlanan son haberleri bul.",
+                    "expected_tool": "search_web",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.28021255358402974
+                },
+                {
+                    "id": "TS_0254",
+                    "query": "Türkiye'deki güncel eğitim gelişmelerini araştır.",
+                    "expected_tool": "search_web",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.2475974041796627
+                }
+            ]
+        },
+        {
+            "id": "TS_0263",
+            "query": "enerji konusunda güncel akademik yayınları araştır.",
+            "expected_tool": "search_web",
+            "expected_label": "H",
+            "predicted_label": "A",
+            "predicted_tool": "convert_unit",
+            "response": "A",
+            "correct": false,
+            "exact_match": false,
+            "valid_selection": true,
+            "elapsed_seconds": 0.22670362799999566,
+            "generated_tokens": 2,
+            "peak_vram_gib": 6.508912563323975,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0253",
+                    "query": "Türkiye'deki güncel enerji gelişmelerini araştır.",
+                    "expected_tool": "search_web",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.39595412904295746
+                },
+                {
+                    "id": "TS_0252",
+                    "query": "Türkiye'deki güncel robotik gelişmelerini araştır.",
+                    "expected_tool": "search_web",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.25949932409599863
+                },
+                {
+                    "id": "TS_0254",
+                    "query": "Türkiye'deki güncel eğitim gelişmelerini araştır.",
+                    "expected_tool": "search_web",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.25941757036251356
+                }
+            ]
+        },
+        {
+            "id": "TS_0264",
+            "query": "eğitim konusunda güncel akademik yayınları araştır.",
+            "expected_tool": "search_web",
+            "expected_label": "D",
+            "predicted_label": "A",
+            "predicted_tool": "summarize",
+            "response": "A",
+            "correct": false,
+            "exact_match": false,
+            "valid_selection": true,
+            "elapsed_seconds": 0.23228908799956116,
+            "generated_tokens": 2,
+            "peak_vram_gib": 6.508912563323975,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0254",
+                    "query": "Türkiye'deki güncel eğitim gelişmelerini araştır.",
+                    "expected_tool": "search_web",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.3923561659475864
+                },
+                {
+                    "id": "TS_0252",
+                    "query": "Türkiye'deki güncel robotik gelişmelerini araştır.",
+                    "expected_tool": "search_web",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.26365140380072605
+                },
+                {
+                    "id": "TS_0253",
+                    "query": "Türkiye'deki güncel enerji gelişmelerini araştır.",
+                    "expected_tool": "search_web",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.2622758999661299
+                }
+            ]
+        },
+        {
+            "id": "TS_0265",
+            "query": "siber güvenlik konusunda güncel akademik yayınları araştır.",
+            "expected_tool": "search_web",
+            "expected_label": "G",
+            "predicted_label": "A",
+            "predicted_tool": "calculate",
+            "response": "A",
+            "correct": false,
+            "exact_match": false,
+            "valid_selection": true,
+            "elapsed_seconds": 0.2283617190005316,
+            "generated_tokens": 2,
+            "peak_vram_gib": 6.5094523429870605,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0255",
+                    "query": "Türkiye'deki güncel siber güvenlik gelişmelerini araştır.",
+                    "expected_tool": "search_web",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.5524243843279074
+                },
+                {
+                    "id": "TS_0260",
+                    "query": "siber güvenlik hakkında yayımlanan son haberleri bul.",
+                    "expected_tool": "search_web",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.4328188584098949
+                },
+                {
+                    "id": "TS_0252",
+                    "query": "Türkiye'deki güncel robotik gelişmelerini araştır.",
+                    "expected_tool": "search_web",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.22254865636982307
+                }
+            ]
+        },
+        {
+            "id": "TS_0266",
+            "query": "yapay zekâ ile ilgili güvenilir internet kaynaklarını bul.",
+            "expected_tool": "search_web",
+            "expected_label": "K",
+            "predicted_label": null,
+            "predicted_tool": null,
+            "response": "**search\\_web**",
+            "correct": false,
+            "exact_match": false,
+            "valid_selection": false,
+            "elapsed_seconds": 0.5163094159997854,
+            "generated_tokens": 6,
+            "peak_vram_gib": 6.511969089508057,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0256",
+                    "query": "yapay zekâ hakkında yayımlanan son haberleri bul.",
+                    "expected_tool": "search_web",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.26422540125453886
+                },
+                {
+                    "id": "TS_0251",
+                    "query": "Türkiye'deki güncel yapay zekâ gelişmelerini araştır.",
+                    "expected_tool": "search_web",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.23097231597477716
+                },
+                {
+                    "id": "TS_0358",
+                    "query": "Bu metni tek cümleye indir: Yapay zekâ verilerden örüntüler öğrenebilir. Birçok sektörde kullanılmaktadır. İnsan denetimi önemlidir.",
+                    "expected_tool": "summarize",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.15361647252660285
+                }
+            ]
+        },
+        {
+            "id": "TS_0267",
+            "query": "robotik ile ilgili güvenilir internet kaynaklarını bul.",
+            "expected_tool": "search_web",
+            "expected_label": "I",
+            "predicted_label": null,
+            "predicted_tool": null,
+            "response": "i",
+            "correct": false,
+            "exact_match": false,
+            "valid_selection": false,
+            "elapsed_seconds": 0.22833309400084545,
+            "generated_tokens": 2,
+            "peak_vram_gib": 6.50927209854126,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0257",
+                    "query": "robotik hakkında yayımlanan son haberleri bul.",
+                    "expected_tool": "search_web",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.22747494538531302
+                },
+                {
+                    "id": "TS_0252",
+                    "query": "Türkiye'deki güncel robotik gelişmelerini araştır.",
+                    "expected_tool": "search_web",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.18944870309627085
+                },
+                {
+                    "id": "TS_0260",
+                    "query": "siber güvenlik hakkında yayımlanan son haberleri bul.",
+                    "expected_tool": "search_web",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.14494724823966904
+                }
+            ]
+        },
+        {
+            "id": "TS_0268",
+            "query": "enerji ile ilgili güvenilir internet kaynaklarını bul.",
+            "expected_tool": "search_web",
+            "expected_label": "K",
+            "predicted_label": null,
+            "predicted_tool": null,
+            "response": "arama_bilgisi",
+            "correct": false,
+            "exact_match": false,
+            "valid_selection": false,
+            "elapsed_seconds": 0.44829974999993283,
+            "generated_tokens": 5,
+            "peak_vram_gib": 6.514126300811768,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0356",
+                    "query": "Bu metni tek cümleye indir: Güneş enerjisi yenilenebilir bir kaynaktır. Elektrik üretiminde kullanılabilir. Fosil yakıtlara bağımlılığı azaltabilir.",
+                    "expected_tool": "summarize",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.18204052286135897
+                },
+                {
+                    "id": "TS_0258",
+                    "query": "enerji hakkında yayımlanan son haberleri bul.",
+                    "expected_tool": "search_web",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.17848133328521687
+                },
+                {
+                    "id": "TS_0351",
+                    "query": "Şu metni özetle: Güneş enerjisi yenilenebilir bir kaynaktır. Elektrik üretiminde kullanılabilir. Fosil yakıtlara bağımlılığı azaltabilir.",
+                    "expected_tool": "summarize",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.17801250724337495
+                }
+            ]
+        },
+        {
+            "id": "TS_0269",
+            "query": "eğitim ile ilgili güvenilir internet kaynaklarını bul.",
+            "expected_tool": "search_web",
+            "expected_label": "K",
+            "predicted_label": null,
+            "predicted_tool": null,
+            "response": "**search\\_web**\n\nAçıklama:\n\n*   \"Eğitim\" gibi genel, çok yönlü konular için internette",
+            "correct": false,
+            "exact_match": false,
+            "valid_selection": false,
+            "elapsed_seconds": 1.5369014640000387,
+            "generated_tokens": 20,
+            "peak_vram_gib": 6.513766765594482,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0259",
+                    "query": "eğitim hakkında yayımlanan son haberleri bul.",
+                    "expected_tool": "search_web",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.1691151981290816
+                },
+                {
+                    "id": "TS_0359",
+                    "query": "Bu metni tek cümleye indir: Su kaynakları sınırlıdır. Tasarruflu kullanım çevreyi korur. İsrafın azaltılması gerekir.",
+                    "expected_tool": "summarize",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.15183027429747267
+                },
+                {
+                    "id": "TS_0354",
+                    "query": "Şu metni özetle: Su kaynakları sınırlıdır. Tasarruflu kullanım çevreyi korur. İsrafın azaltılması gerekir.",
+                    "expected_tool": "summarize",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.1467013748058508
+                }
+            ]
+        },
+        {
+            "id": "TS_0270",
+            "query": "siber güvenlik ile ilgili güvenilir internet kaynaklarını bul.",
+            "expected_tool": "search_web",
+            "expected_label": "F",
+            "predicted_label": "F",
+            "predicted_tool": "search_web",
+            "response": "F",
+            "correct": true,
+            "exact_match": true,
+            "valid_selection": true,
+            "elapsed_seconds": 0.22991283800001838,
+            "generated_tokens": 2,
+            "peak_vram_gib": 6.512148380279541,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0260",
+                    "query": "siber güvenlik hakkında yayımlanan son haberleri bul.",
+                    "expected_tool": "search_web",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.4161203064834258
+                },
+                {
+                    "id": "TS_0255",
+                    "query": "Türkiye'deki güncel siber güvenlik gelişmelerini araştır.",
+                    "expected_tool": "search_web",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.37879820444984474
+                },
+                {
+                    "id": "TS_0359",
+                    "query": "Bu metni tek cümleye indir: Su kaynakları sınırlıdır. Tasarruflu kullanım çevreyi korur. İsrafın azaltılması gerekir.",
+                    "expected_tool": "summarize",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.12441265156407746
+                }
+            ]
+        },
+        {
+            "id": "TS_0311",
+            "query": "'Dosyaları dün teslim ettim.' ifadesini Fransızcaya aktar.",
+            "expected_tool": "translate",
+            "expected_label": "G",
+            "predicted_label": "G",
+            "predicted_tool": "translate",
+            "response": "G",
+            "correct": true,
+            "exact_match": true,
+            "valid_selection": true,
+            "elapsed_seconds": 0.22434747300030722,
+            "generated_tokens": 2,
+            "peak_vram_gib": 6.511788845062256,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0303",
+                    "query": "'Yarın toplantıya katılacağım.' ifadesini İngilizceye çevir.",
+                    "expected_tool": "translate",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.295150951280848
+                },
+                {
+                    "id": "TS_0302",
+                    "query": "'Araştırma sonuçları oldukça umut verici.' ifadesini İngilizceye çevir.",
+                    "expected_tool": "translate",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.2524075499408541
+                },
+                {
+                    "id": "TS_0301",
+                    "query": "'Bugün yeni bir proje başlattık.' ifadesini İngilizceye çevir.",
+                    "expected_tool": "translate",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.2368878529626593
+                }
+            ]
+        },
+        {
+            "id": "TS_0312",
+            "query": "'Tren istasyona geç ulaştı.' ifadesini Fransızcaya aktar.",
+            "expected_tool": "translate",
+            "expected_label": "I",
+            "predicted_label": "I",
+            "predicted_tool": "translate",
+            "response": "I\ni",
+            "correct": true,
+            "exact_match": false,
+            "valid_selection": true,
+            "elapsed_seconds": 0.37428033800006233,
+            "generated_tokens": 4,
+            "peak_vram_gib": 6.511969089508057,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0303",
+                    "query": "'Yarın toplantıya katılacağım.' ifadesini İngilizceye çevir.",
+                    "expected_tool": "translate",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.24770627489910996
+                },
+                {
+                    "id": "TS_0301",
+                    "query": "'Bugün yeni bir proje başlattık.' ifadesini İngilizceye çevir.",
+                    "expected_tool": "translate",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.23172560038906803
+                },
+                {
+                    "id": "TS_0302",
+                    "query": "'Araştırma sonuçları oldukça umut verici.' ifadesini İngilizceye çevir.",
+                    "expected_tool": "translate",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.23135915317184663
+                }
+            ]
+        },
+        {
+            "id": "TS_0313",
+            "query": "'Bu kitap oldukça sürükleyici.' ifadesini Fransızcaya aktar.",
+            "expected_tool": "translate",
+            "expected_label": "F",
+            "predicted_label": "F",
+            "predicted_tool": "translate",
+            "response": "F",
+            "correct": true,
+            "exact_match": true,
+            "valid_selection": true,
+            "elapsed_seconds": 0.23102781899979163,
+            "generated_tokens": 2,
+            "peak_vram_gib": 6.512148380279541,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0302",
+                    "query": "'Araştırma sonuçları oldukça umut verici.' ifadesini İngilizceye çevir.",
+                    "expected_tool": "translate",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.4218204830034379
+                },
+                {
+                    "id": "TS_0307",
+                    "query": "'Araştırma sonuçları oldukça umut verici.' cümlesinin Almanca karşılığını yaz.",
+                    "expected_tool": "translate",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.25959190613219835
+                },
+                {
+                    "id": "TS_0305",
+                    "query": "'Bu konuda daha fazla bilgi edinmek istiyorum.' ifadesini İngilizceye çevir.",
+                    "expected_tool": "translate",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.2039293348989702
+                }
+            ]
+        },
+        {
+            "id": "TS_0314",
+            "query": "'Pencereyi kapatabilir misiniz?' ifadesini Fransızcaya aktar.",
+            "expected_tool": "translate",
+            "expected_label": "D",
+            "predicted_label": "A",
+            "predicted_tool": "summarize",
+            "response": "A",
+            "correct": false,
+            "exact_match": false,
+            "valid_selection": true,
+            "elapsed_seconds": 0.22889804399983404,
+            "generated_tokens": 2,
+            "peak_vram_gib": 6.5116095542907715,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0303",
+                    "query": "'Yarın toplantıya katılacağım.' ifadesini İngilizceye çevir.",
+                    "expected_tool": "translate",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.20337292853511127
+                },
+                {
+                    "id": "TS_0301",
+                    "query": "'Bugün yeni bir proje başlattık.' ifadesini İngilizceye çevir.",
+                    "expected_tool": "translate",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.1922104794644275
+                },
+                {
+                    "id": "TS_0304",
+                    "query": "'Teknoloji hayatımızı değiştiriyor.' ifadesini İngilizceye çevir.",
+                    "expected_tool": "translate",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.18489108077876154
+                }
+            ]
+        },
+        {
+            "id": "TS_0315",
+            "query": "'Yeni bir dil öğreniyorum.' ifadesini Fransızcaya aktar.",
+            "expected_tool": "translate",
+            "expected_label": "G",
+            "predicted_label": "G",
+            "predicted_tool": "translate",
+            "response": "G",
+            "correct": true,
+            "exact_match": true,
+            "valid_selection": true,
+            "elapsed_seconds": 0.22959316699962073,
+            "generated_tokens": 2,
+            "peak_vram_gib": 6.512148380279541,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0305",
+                    "query": "'Bu konuda daha fazla bilgi edinmek istiyorum.' ifadesini İngilizceye çevir.",
+                    "expected_tool": "translate",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.3007896866593958
+                },
+                {
+                    "id": "TS_0301",
+                    "query": "'Bugün yeni bir proje başlattık.' ifadesini İngilizceye çevir.",
+                    "expected_tool": "translate",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.2901615144819734
+                },
+                {
+                    "id": "TS_0303",
+                    "query": "'Yarın toplantıya katılacağım.' ifadesini İngilizceye çevir.",
+                    "expected_tool": "translate",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.22107326631612184
+                }
+            ]
+        },
+        {
+            "id": "TS_0316",
+            "query": "'Dosyaları dün teslim ettim.' cümlesini İspanyolcaya tercüme et.",
+            "expected_tool": "translate",
+            "expected_label": "E",
+            "predicted_label": "E",
+            "predicted_tool": "translate",
+            "response": "E",
+            "correct": true,
+            "exact_match": true,
+            "valid_selection": true,
+            "elapsed_seconds": 0.22934341300060623,
+            "generated_tokens": 2,
+            "peak_vram_gib": 6.511969089508057,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0308",
+                    "query": "'Yarın toplantıya katılacağım.' cümlesinin Almanca karşılığını yaz.",
+                    "expected_tool": "translate",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.2617412555105414
+                },
+                {
+                    "id": "TS_0307",
+                    "query": "'Araştırma sonuçları oldukça umut verici.' cümlesinin Almanca karşılığını yaz.",
+                    "expected_tool": "translate",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.2254377775310682
+                },
+                {
+                    "id": "TS_0306",
+                    "query": "'Bugün yeni bir proje başlattık.' cümlesinin Almanca karşılığını yaz.",
+                    "expected_tool": "translate",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.20728646393835967
+                }
+            ]
+        },
+        {
+            "id": "TS_0317",
+            "query": "'Tren istasyona geç ulaştı.' cümlesini İspanyolcaya tercüme et.",
+            "expected_tool": "translate",
+            "expected_label": "B",
+            "predicted_label": "B",
+            "predicted_tool": "translate",
+            "response": "B",
+            "correct": true,
+            "exact_match": true,
+            "valid_selection": true,
+            "elapsed_seconds": 0.23105136799949832,
+            "generated_tokens": 2,
+            "peak_vram_gib": 6.512507915496826,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0308",
+                    "query": "'Yarın toplantıya katılacağım.' cümlesinin Almanca karşılığını yaz.",
+                    "expected_tool": "translate",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.21545751211699454
+                },
+                {
+                    "id": "TS_0310",
+                    "query": "'Bu konuda daha fazla bilgi edinmek istiyorum.' cümlesinin Almanca karşılığını yaz.",
+                    "expected_tool": "translate",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.20598161721594707
+                },
+                {
+                    "id": "TS_0307",
+                    "query": "'Araştırma sonuçları oldukça umut verici.' cümlesinin Almanca karşılığını yaz.",
+                    "expected_tool": "translate",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.20504838078735388
+                }
+            ]
+        },
+        {
+            "id": "TS_0318",
+            "query": "'Bu kitap oldukça sürükleyici.' cümlesini İspanyolcaya tercüme et.",
+            "expected_tool": "translate",
+            "expected_label": "K",
+            "predicted_label": "A",
+            "predicted_tool": "search_web",
+            "response": "A",
+            "correct": false,
+            "exact_match": false,
+            "valid_selection": true,
+            "elapsed_seconds": 0.23049283799991827,
+            "generated_tokens": 2,
+            "peak_vram_gib": 6.512328624725342,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0307",
+                    "query": "'Araştırma sonuçları oldukça umut verici.' cümlesinin Almanca karşılığını yaz.",
+                    "expected_tool": "translate",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.39718977218119367
+                },
+                {
+                    "id": "TS_0302",
+                    "query": "'Araştırma sonuçları oldukça umut verici.' ifadesini İngilizceye çevir.",
+                    "expected_tool": "translate",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.31967641591834844
+                },
+                {
+                    "id": "TS_0310",
+                    "query": "'Bu konuda daha fazla bilgi edinmek istiyorum.' cümlesinin Almanca karşılığını yaz.",
+                    "expected_tool": "translate",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.18195786667829472
+                }
+            ]
+        },
+        {
+            "id": "TS_0319",
+            "query": "'Pencereyi kapatabilir misiniz?' cümlesini İspanyolcaya tercüme et.",
+            "expected_tool": "translate",
+            "expected_label": "H",
+            "predicted_label": "A",
+            "predicted_tool": "convert_unit",
+            "response": "A",
+            "correct": false,
+            "exact_match": false,
+            "valid_selection": true,
+            "elapsed_seconds": 0.23273032999986754,
+            "generated_tokens": 2,
+            "peak_vram_gib": 6.514126300811768,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0356",
+                    "query": "Bu metni tek cümleye indir: Güneş enerjisi yenilenebilir bir kaynaktır. Elektrik üretiminde kullanılabilir. Fosil yakıtlara bağımlılığı azaltabilir.",
+                    "expected_tool": "summarize",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.17021235469292348
+                },
+                {
+                    "id": "TS_0308",
+                    "query": "'Yarın toplantıya katılacağım.' cümlesinin Almanca karşılığını yaz.",
+                    "expected_tool": "translate",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.16997680211895155
+                },
+                {
+                    "id": "TS_0306",
+                    "query": "'Bugün yeni bir proje başlattık.' cümlesinin Almanca karşılığını yaz.",
+                    "expected_tool": "translate",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.16232514922352367
+                }
+            ]
+        },
+        {
+            "id": "TS_0320",
+            "query": "'Yeni bir dil öğreniyorum.' cümlesini İspanyolcaya tercüme et.",
+            "expected_tool": "translate",
+            "expected_label": "E",
+            "predicted_label": "A",
+            "predicted_tool": "search_web",
+            "response": "A",
+            "correct": false,
+            "exact_match": false,
+            "valid_selection": true,
+            "elapsed_seconds": 0.23320570700070675,
+            "generated_tokens": 2,
+            "peak_vram_gib": 6.512867450714111,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0310",
+                    "query": "'Bu konuda daha fazla bilgi edinmek istiyorum.' cümlesinin Almanca karşılığını yaz.",
+                    "expected_tool": "translate",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.2771075879017
+                },
+                {
+                    "id": "TS_0306",
+                    "query": "'Bugün yeni bir proje başlattık.' cümlesinin Almanca karşılığını yaz.",
+                    "expected_tool": "translate",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.26275294060542176
+                },
+                {
+                    "id": "TS_0305",
+                    "query": "'Bu konuda daha fazla bilgi edinmek istiyorum.' ifadesini İngilizceye çevir.",
+                    "expected_tool": "translate",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.20450420082888865
+                }
+            ]
+        },
+        {
+            "id": "TS_0361",
+            "query": "Şu paragrafın ana fikrini yaz: Elektrikli araçlar bataryalarla çalışır. Şarj altyapısının yaygınlaşması kullanımı kolaylaştırır.",
+            "expected_tool": "summarize",
+            "expected_label": "A",
+            "predicted_label": "A",
+            "predicted_tool": "summarize",
+            "response": "A",
+            "correct": true,
+            "exact_match": true,
+            "valid_selection": true,
+            "elapsed_seconds": 0.2910209669998949,
+            "generated_tokens": 2,
+            "peak_vram_gib": 6.523427486419678,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0354",
+                    "query": "Şu metni özetle: Su kaynakları sınırlıdır. Tasarruflu kullanım çevreyi korur. İsrafın azaltılması gerekir.",
+                    "expected_tool": "summarize",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.18460268955845438
+                },
+                {
+                    "id": "TS_0359",
+                    "query": "Bu metni tek cümleye indir: Su kaynakları sınırlıdır. Tasarruflu kullanım çevreyi korur. İsrafın azaltılması gerekir.",
+                    "expected_tool": "summarize",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.17550989254900243
+                },
+                {
+                    "id": "TS_0351",
+                    "query": "Şu metni özetle: Güneş enerjisi yenilenebilir bir kaynaktır. Elektrik üretiminde kullanılabilir. Fosil yakıtlara bağımlılığı azaltabilir.",
+                    "expected_tool": "summarize",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.17149221256667108
+                }
+            ]
+        },
+        {
+            "id": "TS_0362",
+            "query": "Şu paragrafın ana fikrini yaz: Arılar bitkilerin tozlaşmasına katkı sağlar. Yaşam alanlarının korunması önemlidir.",
+            "expected_tool": "summarize",
+            "expected_label": "J",
+            "predicted_label": null,
+            "predicted_tool": null,
+            "response": "özet",
+            "correct": false,
+            "exact_match": false,
+            "valid_selection": false,
+            "elapsed_seconds": 0.2910727680000491,
+            "generated_tokens": 2,
+            "peak_vram_gib": 6.523205280303955,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0354",
+                    "query": "Şu metni özetle: Su kaynakları sınırlıdır. Tasarruflu kullanım çevreyi korur. İsrafın azaltılması gerekir.",
+                    "expected_tool": "summarize",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.17251158604283817
+                },
+                {
+                    "id": "TS_0359",
+                    "query": "Bu metni tek cümleye indir: Su kaynakları sınırlıdır. Tasarruflu kullanım çevreyi korur. İsrafın azaltılması gerekir.",
+                    "expected_tool": "summarize",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.165745989011492
+                },
+                {
+                    "id": "TS_0352",
+                    "query": "Şu metni özetle: Düzenli egzersiz fiziksel sağlığı destekler. Uyku kalitesini iyileştirebilir. Günlük hareket önemlidir.",
+                    "expected_tool": "summarize",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.15188854130012708
+                }
+            ]
+        },
+        {
+            "id": "TS_0363",
+            "query": "Şu paragrafın ana fikrini yaz: Uzaktan çalışma ulaşım ihtiyacını azaltabilir. Ancak ekip iletişimi dikkatle yönetilmelidir.",
+            "expected_tool": "summarize",
+            "expected_label": "H",
+            "predicted_label": null,
+            "predicted_tool": null,
+            "response": "özet",
+            "correct": false,
+            "exact_match": false,
+            "valid_selection": false,
+            "elapsed_seconds": 0.294013036999786,
+            "generated_tokens": 2,
+            "peak_vram_gib": 6.523648738861084,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0351",
+                    "query": "Şu metni özetle: Güneş enerjisi yenilenebilir bir kaynaktır. Elektrik üretiminde kullanılabilir. Fosil yakıtlara bağımlılığı azaltabilir.",
+                    "expected_tool": "summarize",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.21899303950583693
+                },
+                {
+                    "id": "TS_0356",
+                    "query": "Bu metni tek cümleye indir: Güneş enerjisi yenilenebilir bir kaynaktır. Elektrik üretiminde kullanılabilir. Fosil yakıtlara bağımlılığı azaltabilir.",
+                    "expected_tool": "summarize",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.20876030053182737
+                },
+                {
+                    "id": "TS_0353",
+                    "query": "Şu metni özetle: Yapay zekâ verilerden örüntüler öğrenebilir. Birçok sektörde kullanılmaktadır. İnsan denetimi önemlidir.",
+                    "expected_tool": "summarize",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.1374936038217624
+                }
+            ]
+        },
+        {
+            "id": "TS_0364",
+            "query": "Şu paragrafın ana fikrini yaz: Şehirlerde yeşil alanlar sıcaklık artışını sınırlayabilir. Parklar sosyal yaşamı destekler.",
+            "expected_tool": "summarize",
+            "expected_label": "E",
+            "predicted_label": "A",
+            "predicted_tool": "get_current_time",
+            "response": "A\ngetCurrentTime",
+            "correct": false,
+            "exact_match": false,
+            "valid_selection": true,
+            "elapsed_seconds": 0.530997075000414,
+            "generated_tokens": 6,
+            "peak_vram_gib": 6.516103267669678,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0004",
+                    "query": "Bursa'da sıcaklık kaç derece?",
+                    "expected_tool": "get_weather",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.24630965932627097
+                },
+                {
+                    "id": "TS_0354",
+                    "query": "Şu metni özetle: Su kaynakları sınırlıdır. Tasarruflu kullanım çevreyi korur. İsrafın azaltılması gerekir.",
+                    "expected_tool": "summarize",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.15961936496523532
+                },
+                {
+                    "id": "TS_0359",
+                    "query": "Bu metni tek cümleye indir: Su kaynakları sınırlıdır. Tasarruflu kullanım çevreyi korur. İsrafın azaltılması gerekir.",
+                    "expected_tool": "summarize",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.15447001023076218
+                }
+            ]
+        },
+        {
+            "id": "TS_0365",
+            "query": "Şu paragrafın ana fikrini yaz: Veri güvenliği düzenli yedekleme gerektirir. Erişim yetkileri kontrol edilmelidir.",
+            "expected_tool": "summarize",
+            "expected_label": "D",
+            "predicted_label": null,
+            "predicted_tool": null,
+            "response": "özet",
+            "correct": false,
+            "exact_match": false,
+            "valid_selection": false,
+            "elapsed_seconds": 0.2316694640003334,
+            "generated_tokens": 2,
+            "peak_vram_gib": 6.5132269859313965,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0255",
+                    "query": "Türkiye'deki güncel siber güvenlik gelişmelerini araştır.",
+                    "expected_tool": "search_web",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.19307555206646318
+                },
+                {
+                    "id": "TS_0352",
+                    "query": "Şu metni özetle: Düzenli egzersiz fiziksel sağlığı destekler. Uyku kalitesini iyileştirebilir. Günlük hareket önemlidir.",
+                    "expected_tool": "summarize",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.1759610874949591
+                },
+                {
+                    "id": "TS_0260",
+                    "query": "siber güvenlik hakkında yayımlanan son haberleri bul.",
+                    "expected_tool": "search_web",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.17475453553868225
+                }
+            ]
+        },
+        {
+            "id": "TS_0366",
+            "query": "Bu metindeki temel noktaları kısaca aktar: Elektrikli araçlar bataryalarla çalışır. Şarj altyapısının yaygınlaşması kullanımı kolaylaştırır.",
+            "expected_tool": "summarize",
+            "expected_label": "G",
+            "predicted_label": null,
+            "predicted_tool": null,
+            "response": "özet",
+            "correct": false,
+            "exact_match": false,
+            "valid_selection": false,
+            "elapsed_seconds": 0.2904308370007129,
+            "generated_tokens": 2,
+            "peak_vram_gib": 6.522318363189697,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0402",
+                    "query": "Şu metinden kişi adını çıkar: Elif, Konya'da çalışan bir mühendistir.",
+                    "expected_tool": "extract_information",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.19547395675224982
+                },
+                {
+                    "id": "TS_0407",
+                    "query": "Bu metindeki şehir bilgisini belirle: Elif, Konya'da çalışan bir mühendistir.",
+                    "expected_tool": "extract_information",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.19507020702387343
+                },
+                {
+                    "id": "TS_0356",
+                    "query": "Bu metni tek cümleye indir: Güneş enerjisi yenilenebilir bir kaynaktır. Elektrik üretiminde kullanılabilir. Fosil yakıtlara bağımlılığı azaltabilir.",
+                    "expected_tool": "summarize",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.1868018725347975
+                }
+            ]
+        },
+        {
+            "id": "TS_0367",
+            "query": "Bu metindeki temel noktaları kısaca aktar: Arılar bitkilerin tozlaşmasına katkı sağlar. Yaşam alanlarının korunması önemlidir.",
+            "expected_tool": "summarize",
+            "expected_label": "K",
+            "predicted_label": null,
+            "predicted_tool": null,
+            "response": "özet",
+            "correct": false,
+            "exact_match": false,
+            "valid_selection": false,
+            "elapsed_seconds": 0.2932095610003671,
+            "generated_tokens": 2,
+            "peak_vram_gib": 6.522984027862549,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0406",
+                    "query": "Bu metindeki şehir bilgisini belirle: Ali, Ankara'da yaşayan bir doktordur.",
+                    "expected_tool": "extract_information",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.16839467692633273
+                },
+                {
+                    "id": "TS_0358",
+                    "query": "Bu metni tek cümleye indir: Yapay zekâ verilerden örüntüler öğrenebilir. Birçok sektörde kullanılmaktadır. İnsan denetimi önemlidir.",
+                    "expected_tool": "summarize",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.16551558629852953
+                },
+                {
+                    "id": "TS_0357",
+                    "query": "Bu metni tek cümleye indir: Düzenli egzersiz fiziksel sağlığı destekler. Uyku kalitesini iyileştirebilir. Günlük hareket önemlidir.",
+                    "expected_tool": "summarize",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.16187233483904057
+                }
+            ]
+        },
+        {
+            "id": "TS_0368",
+            "query": "Bu metindeki temel noktaları kısaca aktar: Uzaktan çalışma ulaşım ihtiyacını azaltabilir. Ancak ekip iletişimi dikkatle yönetilmelidir.",
+            "expected_tool": "summarize",
+            "expected_label": "K",
+            "predicted_label": null,
+            "predicted_tool": null,
+            "response": "özet",
+            "correct": false,
+            "exact_match": false,
+            "valid_selection": false,
+            "elapsed_seconds": 0.2920894799999587,
+            "generated_tokens": 2,
+            "peak_vram_gib": 6.523427486419678,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0356",
+                    "query": "Bu metni tek cümleye indir: Güneş enerjisi yenilenebilir bir kaynaktır. Elektrik üretiminde kullanılabilir. Fosil yakıtlara bağımlılığı azaltabilir.",
+                    "expected_tool": "summarize",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.22730235507784605
+                },
+                {
+                    "id": "TS_0351",
+                    "query": "Şu metni özetle: Güneş enerjisi yenilenebilir bir kaynaktır. Elektrik üretiminde kullanılabilir. Fosil yakıtlara bağımlılığı azaltabilir.",
+                    "expected_tool": "summarize",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.21560066360516333
+                },
+                {
+                    "id": "TS_0407",
+                    "query": "Bu metindeki şehir bilgisini belirle: Elif, Konya'da çalışan bir mühendistir.",
+                    "expected_tool": "extract_information",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.17528702677340302
+                }
+            ]
+        },
+        {
+            "id": "TS_0369",
+            "query": "Bu metindeki temel noktaları kısaca aktar: Şehirlerde yeşil alanlar sıcaklık artışını sınırlayabilir. Parklar sosyal yaşamı destekler.",
+            "expected_tool": "summarize",
+            "expected_label": "E",
+            "predicted_label": null,
+            "predicted_tool": null,
+            "response": "özet",
+            "correct": false,
+            "exact_match": false,
+            "valid_selection": false,
+            "elapsed_seconds": 0.23225531000025512,
+            "generated_tokens": 2,
+            "peak_vram_gib": 6.515204906463623,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0004",
+                    "query": "Bursa'da sıcaklık kaç derece?",
+                    "expected_tool": "get_weather",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.23962704477686153
+                },
+                {
+                    "id": "TS_0408",
+                    "query": "Bu metindeki şehir bilgisini belirle: Deniz, İzmir'de yaşayan bir öğretmendir.",
+                    "expected_tool": "extract_information",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.1986442315092284
+                },
+                {
+                    "id": "TS_0406",
+                    "query": "Bu metindeki şehir bilgisini belirle: Ali, Ankara'da yaşayan bir doktordur.",
+                    "expected_tool": "extract_information",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.1941248028612103
+                }
+            ]
+        },
+        {
+            "id": "TS_0370",
+            "query": "Bu metindeki temel noktaları kısaca aktar: Veri güvenliği düzenli yedekleme gerektirir. Erişim yetkileri kontrol edilmelidir.",
+            "expected_tool": "summarize",
+            "expected_label": "D",
+            "predicted_label": "H",
+            "predicted_tool": "extract_information",
+            "response": "H",
+            "correct": false,
+            "exact_match": false,
+            "valid_selection": true,
+            "elapsed_seconds": 0.23284795500057953,
+            "generated_tokens": 2,
+            "peak_vram_gib": 6.515384197235107,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0255",
+                    "query": "Türkiye'deki güncel siber güvenlik gelişmelerini araştır.",
+                    "expected_tool": "search_web",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.1924898195783507
+                },
+                {
+                    "id": "TS_0357",
+                    "query": "Bu metni tek cümleye indir: Düzenli egzersiz fiziksel sağlığı destekler. Uyku kalitesini iyileştirebilir. Günlük hareket önemlidir.",
+                    "expected_tool": "summarize",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.18424744342114055
+                },
+                {
+                    "id": "TS_0352",
+                    "query": "Şu metni özetle: Düzenli egzersiz fiziksel sağlığı destekler. Uyku kalitesini iyileştirebilir. Günlük hareket önemlidir.",
+                    "expected_tool": "summarize",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.16865812399422325
+                }
+            ]
+        },
+        {
+            "id": "TS_0411",
+            "query": "Şu metinden meslek bilgisini çıkar: Selin, Eskişehir'de çalışan bir eczacıdır.",
+            "expected_tool": "extract_information",
+            "expected_label": "E",
+            "predicted_label": "A",
+            "predicted_tool": "search_web",
+            "response": "A\nsearch\\_web",
+            "correct": false,
+            "exact_match": false,
+            "valid_selection": true,
+            "elapsed_seconds": 0.5201845020001201,
+            "generated_tokens": 6,
+            "peak_vram_gib": 6.515384197235107,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0404",
+                    "query": "Şu metinden kişi adını çıkar: Mert, Bursa'da çalışan bir mimardır.",
+                    "expected_tool": "extract_information",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.417906973920704
+                },
+                {
+                    "id": "TS_0409",
+                    "query": "Bu metindeki şehir bilgisini belirle: Mert, Bursa'da çalışan bir mimardır.",
+                    "expected_tool": "extract_information",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.41698733178673847
+                },
+                {
+                    "id": "TS_0402",
+                    "query": "Şu metinden kişi adını çıkar: Elif, Konya'da çalışan bir mühendistir.",
+                    "expected_tool": "extract_information",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.3937326578546559
+                }
+            ]
+        },
+        {
+            "id": "TS_0412",
+            "query": "Şu metinden meslek bilgisini çıkar: Kerem, Samsun'da yaşayan bir pilot.",
+            "expected_tool": "extract_information",
+            "expected_label": "A",
+            "predicted_label": "A",
+            "predicted_tool": "extract_information",
+            "response": "A",
+            "correct": true,
+            "exact_match": true,
+            "valid_selection": true,
+            "elapsed_seconds": 0.2312359090001337,
+            "generated_tokens": 2,
+            "peak_vram_gib": 6.515204906463623,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0401",
+                    "query": "Şu metinden kişi adını çıkar: Ali, Ankara'da yaşayan bir doktordur.",
+                    "expected_tool": "extract_information",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.40510013195296174
+                },
+                {
+                    "id": "TS_0405",
+                    "query": "Şu metinden kişi adını çıkar: Zeynep, Antalya'da yaşayan bir avukattır.",
+                    "expected_tool": "extract_information",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.3892122771339958
+                },
+                {
+                    "id": "TS_0406",
+                    "query": "Bu metindeki şehir bilgisini belirle: Ali, Ankara'da yaşayan bir doktordur.",
+                    "expected_tool": "extract_information",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.3731082723586316
+                }
+            ]
+        },
+        {
+            "id": "TS_0413",
+            "query": "Şu metinden meslek bilgisini çıkar: Ece, Muğla'da çalışan bir tasarımcıdır.",
+            "expected_tool": "extract_information",
+            "expected_label": "J",
+            "predicted_label": "G",
+            "predicted_tool": "translate",
+            "response": "G",
+            "correct": false,
+            "exact_match": false,
+            "valid_selection": true,
+            "elapsed_seconds": 0.23242058100004215,
+            "generated_tokens": 2,
+            "peak_vram_gib": 6.515384197235107,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0404",
+                    "query": "Şu metinden kişi adını çıkar: Mert, Bursa'da çalışan bir mimardır.",
+                    "expected_tool": "extract_information",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.47309307642705833
+                },
+                {
+                    "id": "TS_0402",
+                    "query": "Şu metinden kişi adını çıkar: Elif, Konya'da çalışan bir mühendistir.",
+                    "expected_tool": "extract_information",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.4709544872181957
+                },
+                {
+                    "id": "TS_0409",
+                    "query": "Bu metindeki şehir bilgisini belirle: Mert, Bursa'da çalışan bir mimardır.",
+                    "expected_tool": "extract_information",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.436102534249689
+                }
+            ]
+        },
+        {
+            "id": "TS_0414",
+            "query": "Şu metinden meslek bilgisini çıkar: Burak, Adana'da yaşayan bir veteriner.",
+            "expected_tool": "extract_information",
+            "expected_label": "A",
+            "predicted_label": "A",
+            "predicted_tool": "extract_information",
+            "response": "A",
+            "correct": true,
+            "exact_match": true,
+            "valid_selection": true,
+            "elapsed_seconds": 0.30454713000017364,
+            "generated_tokens": 3,
+            "peak_vram_gib": 6.515204906463623,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0401",
+                    "query": "Şu metinden kişi adını çıkar: Ali, Ankara'da yaşayan bir doktordur.",
+                    "expected_tool": "extract_information",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.4693606917328619
+                },
+                {
+                    "id": "TS_0405",
+                    "query": "Şu metinden kişi adını çıkar: Zeynep, Antalya'da yaşayan bir avukattır.",
+                    "expected_tool": "extract_information",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.4511266141381142
+                },
+                {
+                    "id": "TS_0406",
+                    "query": "Bu metindeki şehir bilgisini belirle: Ali, Ankara'da yaşayan bir doktordur.",
+                    "expected_tool": "extract_information",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.42938481153487906
+                }
+            ]
+        },
+        {
+            "id": "TS_0415",
+            "query": "Şu metinden meslek bilgisini çıkar: Aslı, Trabzon'da çalışan bir hemşiredir.",
+            "expected_tool": "extract_information",
+            "expected_label": "B",
+            "predicted_label": null,
+            "predicted_tool": null,
+            "response": "özet",
+            "correct": false,
+            "exact_match": false,
+            "valid_selection": false,
+            "elapsed_seconds": 0.23163509000005433,
+            "generated_tokens": 2,
+            "peak_vram_gib": 6.515384197235107,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0404",
+                    "query": "Şu metinden kişi adını çıkar: Mert, Bursa'da çalışan bir mimardır.",
+                    "expected_tool": "extract_information",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.41407180151508555
+                },
+                {
+                    "id": "TS_0402",
+                    "query": "Şu metinden kişi adını çıkar: Elif, Konya'da çalışan bir mühendistir.",
+                    "expected_tool": "extract_information",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.4052243496444439
+                },
+                {
+                    "id": "TS_0409",
+                    "query": "Bu metindeki şehir bilgisini belirle: Mert, Bursa'da çalışan bir mimardır.",
+                    "expected_tool": "extract_information",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.380795169632327
+                }
+            ]
+        },
+        {
+            "id": "TS_0416",
+            "query": "Bu metindeki kişi ve şehir bilgilerini listele: Selin, Eskişehir'de çalışan bir eczacıdır.",
+            "expected_tool": "extract_information",
+            "expected_label": "F",
+            "predicted_label": "A",
+            "predicted_tool": "get_weather",
+            "response": "A\nget\\_temperature",
+            "correct": false,
+            "exact_match": false,
+            "valid_selection": true,
+            "elapsed_seconds": 0.5810494719999042,
+            "generated_tokens": 6,
+            "peak_vram_gib": 6.5214314460754395,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0409",
+                    "query": "Bu metindeki şehir bilgisini belirle: Mert, Bursa'da çalışan bir mimardır.",
+                    "expected_tool": "extract_information",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.47429160049463415
+                },
+                {
+                    "id": "TS_0407",
+                    "query": "Bu metindeki şehir bilgisini belirle: Elif, Konya'da çalışan bir mühendistir.",
+                    "expected_tool": "extract_information",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.4567117067830922
+                },
+                {
+                    "id": "TS_0408",
+                    "query": "Bu metindeki şehir bilgisini belirle: Deniz, İzmir'de yaşayan bir öğretmendir.",
+                    "expected_tool": "extract_information",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.39362804145607455
+                }
+            ]
+        },
+        {
+            "id": "TS_0417",
+            "query": "Bu metindeki kişi ve şehir bilgilerini listele: Kerem, Samsun'da yaşayan bir pilot.",
+            "expected_tool": "extract_information",
+            "expected_label": "H",
+            "predicted_label": "H",
+            "predicted_tool": "extract_information",
+            "response": "H",
+            "correct": true,
+            "exact_match": true,
+            "valid_selection": true,
+            "elapsed_seconds": 0.2892832769994129,
+            "generated_tokens": 2,
+            "peak_vram_gib": 6.521210193634033,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0406",
+                    "query": "Bu metindeki şehir bilgisini belirle: Ali, Ankara'da yaşayan bir doktordur.",
+                    "expected_tool": "extract_information",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.45246609555274536
+                },
+                {
+                    "id": "TS_0410",
+                    "query": "Bu metindeki şehir bilgisini belirle: Zeynep, Antalya'da yaşayan bir avukattır.",
+                    "expected_tool": "extract_information",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.4383995310325388
+                },
+                {
+                    "id": "TS_0408",
+                    "query": "Bu metindeki şehir bilgisini belirle: Deniz, İzmir'de yaşayan bir öğretmendir.",
+                    "expected_tool": "extract_information",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.40453444162066743
+                }
+            ]
+        },
+        {
+            "id": "TS_0418",
+            "query": "Bu metindeki kişi ve şehir bilgilerini listele: Ece, Muğla'da çalışan bir tasarımcıdır.",
+            "expected_tool": "extract_information",
+            "expected_label": "D",
+            "predicted_label": "A",
+            "predicted_tool": "convert_currency",
+            "response": "A\nconvert",
+            "correct": false,
+            "exact_match": false,
+            "valid_selection": true,
+            "elapsed_seconds": 0.3779652349994649,
+            "generated_tokens": 4,
+            "peak_vram_gib": 6.516103267669678,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0407",
+                    "query": "Bu metindeki şehir bilgisini belirle: Elif, Konya'da çalışan bir mühendistir.",
+                    "expected_tool": "extract_information",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.5183416583981011
+                },
+                {
+                    "id": "TS_0409",
+                    "query": "Bu metindeki şehir bilgisini belirle: Mert, Bursa'da çalışan bir mimardır.",
+                    "expected_tool": "extract_information",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.5163799535163727
+                },
+                {
+                    "id": "TS_0404",
+                    "query": "Şu metinden kişi adını çıkar: Mert, Bursa'da çalışan bir mimardır.",
+                    "expected_tool": "extract_information",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.36816406745552455
+                }
+            ]
+        },
+        {
+            "id": "TS_0419",
+            "query": "Bu metindeki kişi ve şehir bilgilerini listele: Burak, Adana'da yaşayan bir veteriner.",
+            "expected_tool": "extract_information",
+            "expected_label": "H",
+            "predicted_label": "H",
+            "predicted_tool": "extract_information",
+            "response": "H",
+            "correct": true,
+            "exact_match": true,
+            "valid_selection": true,
+            "elapsed_seconds": 0.2917832780003664,
+            "generated_tokens": 2,
+            "peak_vram_gib": 6.521210193634033,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0406",
+                    "query": "Bu metindeki şehir bilgisini belirle: Ali, Ankara'da yaşayan bir doktordur.",
+                    "expected_tool": "extract_information",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.5050646581885214
+                },
+                {
+                    "id": "TS_0410",
+                    "query": "Bu metindeki şehir bilgisini belirle: Zeynep, Antalya'da yaşayan bir avukattır.",
+                    "expected_tool": "extract_information",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.489362874848035
+                },
+                {
+                    "id": "TS_0408",
+                    "query": "Bu metindeki şehir bilgisini belirle: Deniz, İzmir'de yaşayan bir öğretmendir.",
+                    "expected_tool": "extract_information",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.43373768884845554
+                }
+            ]
+        },
+        {
+            "id": "TS_0420",
+            "query": "Bu metindeki kişi ve şehir bilgilerini listele: Aslı, Trabzon'da çalışan bir hemşiredir.",
+            "expected_tool": "extract_information",
+            "expected_label": "A",
+            "predicted_label": "A",
+            "predicted_tool": "extract_information",
+            "response": "A\nextract",
+            "correct": true,
+            "exact_match": false,
+            "valid_selection": true,
+            "elapsed_seconds": 0.436282398000003,
+            "generated_tokens": 4,
+            "peak_vram_gib": 6.521210193634033,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0409",
+                    "query": "Bu metindeki şehir bilgisini belirle: Mert, Bursa'da çalışan bir mimardır.",
+                    "expected_tool": "extract_information",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.4591692248983601
+                },
+                {
+                    "id": "TS_0407",
+                    "query": "Bu metindeki şehir bilgisini belirle: Elif, Konya'da çalışan bir mühendistir.",
+                    "expected_tool": "extract_information",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.4561012745823609
+                },
+                {
+                    "id": "TS_0406",
+                    "query": "Bu metindeki şehir bilgisini belirle: Ali, Ankara'da yaşayan bir doktordur.",
+                    "expected_tool": "extract_information",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.33754906213799096
+                }
+            ]
+        },
+        {
+            "id": "TS_0461",
+            "query": "kullanici1@example.com adresine görüşme talebimi ilet.",
+            "expected_tool": "send_email",
+            "expected_label": "F",
+            "predicted_label": "E",
+            "predicted_tool": "extract_information",
+            "response": "E",
+            "correct": false,
+            "exact_match": false,
+            "valid_selection": true,
+            "elapsed_seconds": 0.23149066399946605,
+            "generated_tokens": 2,
+            "peak_vram_gib": 6.512148380279541,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0456",
+                    "query": "kullanici1@example.com adresine teşekkür e-postası gönder.",
+                    "expected_tool": "send_email",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.6359866587475774
+                },
+                {
+                    "id": "TS_0451",
+                    "query": "kullanici1@example.com adresine toplantı hatırlatması gönder.",
+                    "expected_tool": "send_email",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.6280352670445967
+                },
+                {
+                    "id": "TS_0460",
+                    "query": "kullanici5@example.com adresine teşekkür e-postası gönder.",
+                    "expected_tool": "send_email",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.48060200720625285
+                }
+            ]
+        },
+        {
+            "id": "TS_0462",
+            "query": "kullanici2@example.com adresine görüşme talebimi ilet.",
+            "expected_tool": "send_email",
+            "expected_label": "I",
+            "predicted_label": "A",
+            "predicted_tool": "no_tool",
+            "response": "A\nno",
+            "correct": false,
+            "exact_match": false,
+            "valid_selection": true,
+            "elapsed_seconds": 0.37839982799960126,
+            "generated_tokens": 4,
+            "peak_vram_gib": 6.512148380279541,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0457",
+                    "query": "kullanici2@example.com adresine teşekkür e-postası gönder.",
+                    "expected_tool": "send_email",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.6359866587475776
+                },
+                {
+                    "id": "TS_0452",
+                    "query": "kullanici2@example.com adresine toplantı hatırlatması gönder.",
+                    "expected_tool": "send_email",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.6280352670445967
+                },
+                {
+                    "id": "TS_0459",
+                    "query": "kullanici4@example.com adresine teşekkür e-postası gönder.",
+                    "expected_tool": "send_email",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.48060200720625285
+                }
+            ]
+        },
+        {
+            "id": "TS_0463",
+            "query": "kullanici3@example.com adresine görüşme talebimi ilet.",
+            "expected_tool": "send_email",
+            "expected_label": "I",
+            "predicted_label": "A",
+            "predicted_tool": "convert_currency",
+            "response": "A",
+            "correct": false,
+            "exact_match": false,
+            "valid_selection": true,
+            "elapsed_seconds": 0.23070546300004935,
+            "generated_tokens": 2,
+            "peak_vram_gib": 6.512148380279541,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0458",
+                    "query": "kullanici3@example.com adresine teşekkür e-postası gönder.",
+                    "expected_tool": "send_email",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.6359866587475776
+                },
+                {
+                    "id": "TS_0453",
+                    "query": "kullanici3@example.com adresine toplantı hatırlatması gönder.",
+                    "expected_tool": "send_email",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.6280352670445967
+                },
+                {
+                    "id": "TS_0459",
+                    "query": "kullanici4@example.com adresine teşekkür e-postası gönder.",
+                    "expected_tool": "send_email",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.48060200720625285
+                }
+            ]
+        },
+        {
+            "id": "TS_0464",
+            "query": "kullanici4@example.com adresine görüşme talebimi ilet.",
+            "expected_tool": "send_email",
+            "expected_label": "J",
+            "predicted_label": "D",
+            "predicted_tool": "extract_information",
+            "response": "D",
+            "correct": false,
+            "exact_match": false,
+            "valid_selection": true,
+            "elapsed_seconds": 0.230186049000622,
+            "generated_tokens": 2,
+            "peak_vram_gib": 6.512148380279541,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0459",
+                    "query": "kullanici4@example.com adresine teşekkür e-postası gönder.",
+                    "expected_tool": "send_email",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.6359866587475776
+                },
+                {
+                    "id": "TS_0454",
+                    "query": "kullanici4@example.com adresine toplantı hatırlatması gönder.",
+                    "expected_tool": "send_email",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.6280352670445967
+                },
+                {
+                    "id": "TS_0458",
+                    "query": "kullanici3@example.com adresine teşekkür e-postası gönder.",
+                    "expected_tool": "send_email",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.48060200720625285
+                }
+            ]
+        },
+        {
+            "id": "TS_0465",
+            "query": "kullanici5@example.com adresine görüşme talebimi ilet.",
+            "expected_tool": "send_email",
+            "expected_label": "I",
+            "predicted_label": "A",
+            "predicted_tool": "extract_information",
+            "response": "A",
+            "correct": false,
+            "exact_match": false,
+            "valid_selection": true,
+            "elapsed_seconds": 0.2317574680000689,
+            "generated_tokens": 2,
+            "peak_vram_gib": 6.512148380279541,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0460",
+                    "query": "kullanici5@example.com adresine teşekkür e-postası gönder.",
+                    "expected_tool": "send_email",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.6359866587475776
+                },
+                {
+                    "id": "TS_0455",
+                    "query": "kullanici5@example.com adresine toplantı hatırlatması gönder.",
+                    "expected_tool": "send_email",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.6280352670445967
+                },
+                {
+                    "id": "TS_0458",
+                    "query": "kullanici3@example.com adresine teşekkür e-postası gönder.",
+                    "expected_tool": "send_email",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.48060200720625285
+                }
+            ]
+        },
+        {
+            "id": "TS_0466",
+            "query": "kullanici1@example.com adresine başvurumu e-posta ile gönder.",
+            "expected_tool": "send_email",
+            "expected_label": "C",
+            "predicted_label": "A",
+            "predicted_tool": "no_tool",
+            "response": "A",
+            "correct": false,
+            "exact_match": false,
+            "valid_selection": true,
+            "elapsed_seconds": 0.2312082210000881,
+            "generated_tokens": 2,
+            "peak_vram_gib": 6.512507915496826,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0456",
+                    "query": "kullanici1@example.com adresine teşekkür e-postası gönder.",
+                    "expected_tool": "send_email",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.7307681423042737
+                },
+                {
+                    "id": "TS_0451",
+                    "query": "kullanici1@example.com adresine toplantı hatırlatması gönder.",
+                    "expected_tool": "send_email",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.6036175067921963
+                },
+                {
+                    "id": "TS_0460",
+                    "query": "kullanici5@example.com adresine teşekkür e-postası gönder.",
+                    "expected_tool": "send_email",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.5979748715982253
+                }
+            ]
+        },
+        {
+            "id": "TS_0467",
+            "query": "kullanici2@example.com adresine başvurumu e-posta ile gönder.",
+            "expected_tool": "send_email",
+            "expected_label": "H",
+            "predicted_label": "H",
+            "predicted_tool": "send_email",
+            "response": "H",
+            "correct": true,
+            "exact_match": true,
+            "valid_selection": true,
+            "elapsed_seconds": 0.23056953600007546,
+            "generated_tokens": 2,
+            "peak_vram_gib": 6.512507915496826,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0457",
+                    "query": "kullanici2@example.com adresine teşekkür e-postası gönder.",
+                    "expected_tool": "send_email",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.7307681423042738
+                },
+                {
+                    "id": "TS_0452",
+                    "query": "kullanici2@example.com adresine toplantı hatırlatması gönder.",
+                    "expected_tool": "send_email",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.6036175067921967
+                },
+                {
+                    "id": "TS_0459",
+                    "query": "kullanici4@example.com adresine teşekkür e-postası gönder.",
+                    "expected_tool": "send_email",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.5979748715982253
+                }
+            ]
+        },
+        {
+            "id": "TS_0468",
+            "query": "kullanici3@example.com adresine başvurumu e-posta ile gönder.",
+            "expected_tool": "send_email",
+            "expected_label": "E",
+            "predicted_label": "A",
+            "predicted_tool": "calculate",
+            "response": "A",
+            "correct": false,
+            "exact_match": false,
+            "valid_selection": true,
+            "elapsed_seconds": 0.23067126299974916,
+            "generated_tokens": 2,
+            "peak_vram_gib": 6.512507915496826,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0458",
+                    "query": "kullanici3@example.com adresine teşekkür e-postası gönder.",
+                    "expected_tool": "send_email",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.7307681423042738
+                },
+                {
+                    "id": "TS_0453",
+                    "query": "kullanici3@example.com adresine toplantı hatırlatması gönder.",
+                    "expected_tool": "send_email",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.6036175067921967
+                },
+                {
+                    "id": "TS_0459",
+                    "query": "kullanici4@example.com adresine teşekkür e-postası gönder.",
+                    "expected_tool": "send_email",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.5979748715982253
+                }
+            ]
+        },
+        {
+            "id": "TS_0469",
+            "query": "kullanici4@example.com adresine başvurumu e-posta ile gönder.",
+            "expected_tool": "send_email",
+            "expected_label": "E",
+            "predicted_label": "E",
+            "predicted_tool": "send_email",
+            "response": "E",
+            "correct": true,
+            "exact_match": true,
+            "valid_selection": true,
+            "elapsed_seconds": 0.23000934199990297,
+            "generated_tokens": 2,
+            "peak_vram_gib": 6.512507915496826,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0459",
+                    "query": "kullanici4@example.com adresine teşekkür e-postası gönder.",
+                    "expected_tool": "send_email",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.7307681423042738
+                },
+                {
+                    "id": "TS_0454",
+                    "query": "kullanici4@example.com adresine toplantı hatırlatması gönder.",
+                    "expected_tool": "send_email",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.6036175067921967
+                },
+                {
+                    "id": "TS_0458",
+                    "query": "kullanici3@example.com adresine teşekkür e-postası gönder.",
+                    "expected_tool": "send_email",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.5979748715982253
+                }
+            ]
+        },
+        {
+            "id": "TS_0470",
+            "query": "kullanici5@example.com adresine başvurumu e-posta ile gönder.",
+            "expected_tool": "send_email",
+            "expected_label": "A",
+            "predicted_label": "A",
+            "predicted_tool": "send_email",
+            "response": "A",
+            "correct": true,
+            "exact_match": true,
+            "valid_selection": true,
+            "elapsed_seconds": 0.23264793399994232,
+            "generated_tokens": 2,
+            "peak_vram_gib": 6.512507915496826,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0460",
+                    "query": "kullanici5@example.com adresine teşekkür e-postası gönder.",
+                    "expected_tool": "send_email",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.7307681423042738
+                },
+                {
+                    "id": "TS_0455",
+                    "query": "kullanici5@example.com adresine toplantı hatırlatması gönder.",
+                    "expected_tool": "send_email",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.6036175067921967
+                },
+                {
+                    "id": "TS_0458",
+                    "query": "kullanici3@example.com adresine teşekkür e-postası gönder.",
+                    "expected_tool": "send_email",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.5979748715982253
+                }
+            ]
+        },
+        {
+            "id": "TS_0511",
+            "query": "fotosentez nasıl çalışır?",
+            "expected_tool": "no_tool",
+            "expected_label": "C",
+            "predicted_label": "F",
+            "predicted_tool": "calculate",
+            "response": "F",
+            "correct": false,
+            "exact_match": false,
+            "valid_selection": true,
+            "elapsed_seconds": 0.22860996399958822,
+            "generated_tokens": 2,
+            "peak_vram_gib": 6.510350704193115,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0005",
+                    "query": "Antalya'da hafta sonu hava nasıl olacak?",
+                    "expected_tool": "get_weather",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.25513465596024054
+                },
+                {
+                    "id": "TS_0001",
+                    "query": "Konya'da bugün hava nasıl?",
+                    "expected_tool": "get_weather",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.24000434715919233
+                },
+                {
+                    "id": "TS_0404",
+                    "query": "Şu metinden kişi adını çıkar: Mert, Bursa'da çalışan bir mimardır.",
+                    "expected_tool": "extract_information",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.12934496748474397
+                }
+            ]
+        },
+        {
+            "id": "TS_0512",
+            "query": "yer çekimi nasıl çalışır?",
+            "expected_tool": "no_tool",
+            "expected_label": "F",
+            "predicted_label": "B",
+            "predicted_tool": "calculate",
+            "response": "B",
+            "correct": false,
+            "exact_match": false,
+            "valid_selection": true,
+            "elapsed_seconds": 0.23184383399984654,
+            "generated_tokens": 2,
+            "peak_vram_gib": 6.5107102394104,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0005",
+                    "query": "Antalya'da hafta sonu hava nasıl olacak?",
+                    "expected_tool": "get_weather",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.22115097778809967
+                },
+                {
+                    "id": "TS_0001",
+                    "query": "Konya'da bugün hava nasıl?",
+                    "expected_tool": "get_weather",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.20803601081901363
+                },
+                {
+                    "id": "TS_0409",
+                    "query": "Bu metindeki şehir bilgisini belirle: Mert, Bursa'da çalışan bir mimardır.",
+                    "expected_tool": "extract_information",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.11394088685000402
+                }
+            ]
+        },
+        {
+            "id": "TS_0513",
+            "query": "asal sayı nasıl çalışır?",
+            "expected_tool": "no_tool",
+            "expected_label": "H",
+            "predicted_label": "C",
+            "predicted_tool": "calculate",
+            "response": "C",
+            "correct": false,
+            "exact_match": false,
+            "valid_selection": true,
+            "elapsed_seconds": 0.23115452399997594,
+            "generated_tokens": 2,
+            "peak_vram_gib": 6.510530948638916,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0005",
+                    "query": "Antalya'da hafta sonu hava nasıl olacak?",
+                    "expected_tool": "get_weather",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.21483718705220972
+                },
+                {
+                    "id": "TS_0001",
+                    "query": "Konya'da bugün hava nasıl?",
+                    "expected_tool": "get_weather",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.2020966482578444
+                },
+                {
+                    "id": "TS_0404",
+                    "query": "Şu metinden kişi adını çıkar: Mert, Bursa'da çalışan bir mimardır.",
+                    "expected_tool": "extract_information",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.10891546218680828
+                }
+            ]
+        },
+        {
+            "id": "TS_0514",
+            "query": "hücre bölünmesi nasıl çalışır?",
+            "expected_tool": "no_tool",
+            "expected_label": "G",
+            "predicted_label": "H",
+            "predicted_tool": "calculate",
+            "response": "H\nBu tür isteklerde, kullanıcının ne yapmak istediğini anlamak için önce genel amacı belirlemek gerekir. Eğer",
+            "correct": false,
+            "exact_match": false,
+            "valid_selection": true,
+            "elapsed_seconds": 1.5371336289999817,
+            "generated_tokens": 20,
+            "peak_vram_gib": 6.507389545440674,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0501",
+                    "query": "makine öğrenmesi nedir?",
+                    "expected_tool": "no_tool",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.274063157953403
+                },
+                {
+                    "id": "TS_0005",
+                    "query": "Antalya'da hafta sonu hava nasıl olacak?",
+                    "expected_tool": "get_weather",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.20143960808816364
+                },
+                {
+                    "id": "TS_0001",
+                    "query": "Konya'da bugün hava nasıl?",
+                    "expected_tool": "get_weather",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.18949358898046934
+                }
+            ]
+        },
+        {
+            "id": "TS_0515",
+            "query": "ekosistem nasıl çalışır?",
+            "expected_tool": "no_tool",
+            "expected_label": "J",
+            "predicted_label": "H",
+            "predicted_tool": "extract_information",
+            "response": "H",
+            "correct": false,
+            "exact_match": false,
+            "valid_selection": true,
+            "elapsed_seconds": 0.230296919000466,
+            "generated_tokens": 2,
+            "peak_vram_gib": 6.507186412811279,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0005",
+                    "query": "Antalya'da hafta sonu hava nasıl olacak?",
+                    "expected_tool": "get_weather",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.21268710666915527
+                },
+                {
+                    "id": "TS_0504",
+                    "query": "işletim sistemi nedir?",
+                    "expected_tool": "no_tool",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.21108732990169612
+                },
+                {
+                    "id": "TS_0001",
+                    "query": "Konya'da bugün hava nasıl?",
+                    "expected_tool": "get_weather",
+                    "difficulty": "easy",
+                    "split": "example_pool",
+                    "similarity": 0.2000740745830427
+                }
+            ]
+        },
+        {
+            "id": "TS_0516",
+            "query": "fotosentez hakkında temel bilgi ver.",
+            "expected_tool": "no_tool",
+            "expected_label": "J",
+            "predicted_label": "E",
+            "predicted_tool": "summarize",
+            "response": "E",
+            "correct": false,
+            "exact_match": false,
+            "valid_selection": true,
+            "elapsed_seconds": 0.22833489700042264,
+            "generated_tokens": 2,
+            "peak_vram_gib": 6.50873327255249,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0258",
+                    "query": "enerji hakkında yayımlanan son haberleri bul.",
+                    "expected_tool": "search_web",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.29242574792010545
+                },
+                {
+                    "id": "TS_0259",
+                    "query": "eğitim hakkında yayımlanan son haberleri bul.",
+                    "expected_tool": "search_web",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.29145755850735783
+                },
+                {
+                    "id": "TS_0257",
+                    "query": "robotik hakkında yayımlanan son haberleri bul.",
+                    "expected_tool": "search_web",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.2845229956588109
+                }
+            ]
+        },
+        {
+            "id": "TS_0517",
+            "query": "yer çekimi hakkında temel bilgi ver.",
+            "expected_tool": "no_tool",
+            "expected_label": "I",
+            "predicted_label": "A",
+            "predicted_tool": "convert_unit",
+            "response": "A\nget_basic_info",
+            "correct": false,
+            "exact_match": false,
+            "valid_selection": true,
+            "elapsed_seconds": 0.5146123730000909,
+            "generated_tokens": 6,
+            "peak_vram_gib": 6.508912563323975,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0258",
+                    "query": "enerji hakkında yayımlanan son haberleri bul.",
+                    "expected_tool": "search_web",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.31000455338777994
+                },
+                {
+                    "id": "TS_0259",
+                    "query": "eğitim hakkında yayımlanan son haberleri bul.",
+                    "expected_tool": "search_web",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.25988587635416455
+                },
+                {
+                    "id": "TS_0257",
+                    "query": "robotik hakkında yayımlanan son haberleri bul.",
+                    "expected_tool": "search_web",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.2537024891321717
+                }
+            ]
+        },
+        {
+            "id": "TS_0518",
+            "query": "asal sayı hakkında temel bilgi ver.",
+            "expected_tool": "no_tool",
+            "expected_label": "I",
+            "predicted_label": "D",
+            "predicted_tool": "extract_information",
+            "response": "D\nTamam, kullanıcı bana belirli araçlar arasından seçim yapmamı istiyor. Her aracın ne işe yaradığını biliyorum",
+            "correct": false,
+            "exact_match": false,
+            "valid_selection": true,
+            "elapsed_seconds": 1.530363550000402,
+            "generated_tokens": 20,
+            "peak_vram_gib": 6.508912563323975,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0258",
+                    "query": "enerji hakkında yayımlanan son haberleri bul.",
+                    "expected_tool": "search_web",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.26292833865056936
+                },
+                {
+                    "id": "TS_0259",
+                    "query": "eğitim hakkında yayımlanan son haberleri bul.",
+                    "expected_tool": "search_web",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.26205781190795724
+                },
+                {
+                    "id": "TS_0257",
+                    "query": "robotik hakkında yayımlanan son haberleri bul.",
+                    "expected_tool": "search_web",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.2558227484704704
+                }
+            ]
+        },
+        {
+            "id": "TS_0519",
+            "query": "hücre bölünmesi hakkında temel bilgi ver.",
+            "expected_tool": "no_tool",
+            "expected_label": "A",
+            "predicted_label": "D",
+            "predicted_tool": "summarize",
+            "response": "D",
+            "correct": false,
+            "exact_match": false,
+            "valid_selection": true,
+            "elapsed_seconds": 0.23160683599962795,
+            "generated_tokens": 2,
+            "peak_vram_gib": 6.508912563323975,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0258",
+                    "query": "enerji hakkında yayımlanan son haberleri bul.",
+                    "expected_tool": "search_web",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.29248248424886314
+                },
+                {
+                    "id": "TS_0259",
+                    "query": "eğitim hakkında yayımlanan son haberleri bul.",
+                    "expected_tool": "search_web",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.24519661374836862
+                },
+                {
+                    "id": "TS_0257",
+                    "query": "robotik hakkında yayımlanan son haberleri bul.",
+                    "expected_tool": "search_web",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.23936272377482726
+                }
+            ]
+        },
+        {
+            "id": "TS_0520",
+            "query": "ekosistem hakkında temel bilgi ver.",
+            "expected_tool": "no_tool",
+            "expected_label": "F",
+            "predicted_label": "H",
+            "predicted_tool": "extract_information",
+            "response": "H",
+            "correct": false,
+            "exact_match": false,
+            "valid_selection": true,
+            "elapsed_seconds": 0.23012584799926117,
+            "generated_tokens": 2,
+            "peak_vram_gib": 6.50873327255249,
+            "retrieved_examples": [
+                {
+                    "id": "TS_0259",
+                    "query": "eğitim hakkında yayımlanan son haberleri bul.",
+                    "expected_tool": "search_web",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.2989069588957428
+                },
+                {
+                    "id": "TS_0258",
+                    "query": "enerji hakkında yayımlanan son haberleri bul.",
+                    "expected_tool": "search_web",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.2413518060159257
+                },
+                {
+                    "id": "TS_0257",
+                    "query": "robotik hakkında yayımlanan son haberleri bul.",
+                    "expected_tool": "search_web",
+                    "difficulty": "medium",
+                    "split": "example_pool",
+                    "similarity": 0.23482931767717313
+                }
+            ]
+        }
+    ],
+    "retrieval_method": "char_tfidf_cosine",
+    "ngram_range": [
+        3,
+        5
+    ],
+    "k": 3,
+    "prompt_layout": "tools_examples_query_answer",
+    "prediction_distribution": {
+        "F": 11,
+        "G": 7,
+        "E": 7,
+        "A": 43,
+        "None": 14,
+        "D": 5,
+        "H": 13,
+        "I": 5,
+        "B": 3,
+        "J": 1,
+        "C": 1
+    },
+    "sample_prompt": "Kullanıcının isteğine en uygun aracı seç.\nSadece doğru seçeneğin harfini yaz.\n\nA) get_current_time: Belirli bir konumun güncel saat ve tarih bilgisini getirir.\nB) convert_currency: Para birimleri arasında dönüşüm yapar.\nC) summarize: Verilen metni özetler.\nD) no_tool: İstek herhangi bir araç kullanılmadan yanıtlanabilir.\nE) search_web: İnternette bilgi ve güncel kaynak araştırması yapar.\nF) get_weather: Belirli bir konumun hava durumunu veya hava tahminini getirir.\nG) send_email: Belirtilen alıcıya e-posta gönderir.\nH) convert_unit: Ölçü birimleri arasında dönüşüm yapar.\nI) extract_information: Verilen metinden istenen bilgileri çıkarır.\nJ) calculate: Matematiksel işlemleri ve sayısal hesaplamaları gerçekleştirir.\nK) translate: Bir metni başka bir dile çevirir.\n\nÖrnekler:\nKullanıcı isteği: Ankara'nın yarınki hava tahminini göster.\nDoğru araç: get_weather\n\nKullanıcı isteği: Roma için güncel yerel saati göster.\nDoğru araç: get_current_time\n\nKullanıcı isteği: Seul için güncel yerel saati göster.\nDoğru araç: get_current_time\n\nKullanıcı isteği: Adana'nın güncel hava durumunu getir.\n\nDoğru cevap:",
+    "example_answer_format": "tool_name",
+    "target_answer_format": "option_letter"
+}

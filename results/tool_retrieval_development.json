@@ -1,0 +1,5761 @@
+{
+    "timestamp": "2026-12-12T11:41:38.698806+00:00",
+    "method": "tool_retrieval",
+    "retrieval_method": "char_tfidf_cosine",
+    "ngram_range": [
+        3,
+        5
+    ],
+    "sublinear_tf": true,
+    "aggregation": "maximum_example_similarity",
+    "split": "development",
+    "dataset_sha256": "de5c70f42566c54dff8f4df0b8bbc85ef456c063e87ea3ad6c436f60ecb9fb34",
+    "seed": 42,
+    "example_pool_size": 110,
+    "total_questions": 110,
+    "total_tools": 11,
+    "recall_at_k": {
+        "1": 0.7272727272727273,
+        "2": 0.8818181818181818,
+        "3": 0.9454545454545454,
+        "5": 0.9636363636363636,
+        "7": 0.9818181818181818,
+        "11": 1.0
+    },
+    "mrr": 0.8351698806244261,
+    "class_recall_at_3": {
+        "get_weather": 1.0,
+        "calculate": 1.0,
+        "search_web": 1.0,
+        "translate": 1.0,
+        "summarize": 1.0,
+        "get_current_time": 1.0,
+        "convert_currency": 1.0,
+        "convert_unit": 0.9,
+        "extract_information": 1.0,
+        "send_email": 1.0,
+        "no_tool": 0.5
+    },
+    "results": [
+        {
+            "id": "TS_0011",
+            "query": "Adana'nın güncel hava durumunu getir.",
+            "expected_tool": "get_weather",
+            "rank": 1,
+            "ranked_tools": [
+                [
+                    "get_weather",
+                    0.2536578025381131
+                ],
+                [
+                    "get_current_time",
+                    0.19379068633006474
+                ],
+                [
+                    "search_web",
+                    0.13364961368441772
+                ],
+                [
+                    "calculate",
+                    0.038192840903855906
+                ],
+                [
+                    "extract_information",
+                    0.03308097151230285
+                ],
+                [
+                    "summarize",
+                    0.031532384598570995
+                ],
+                [
+                    "translate",
+                    0.02580742391979106
+                ],
+                [
+                    "convert_currency",
+                    0.014817964381428798
+                ],
+                [
+                    "no_tool",
+                    0.009087550613362813
+                ],
+                [
+                    "send_email",
+                    0.005878818772696245
+                ],
+                [
+                    "convert_unit",
+                    0.0
+                ]
+            ]
+        },
+        {
+            "id": "TS_0012",
+            "query": "Eskişehir'de yarın kaç derece olacak?",
+            "expected_tool": "get_weather",
+            "rank": 1,
+            "ranked_tools": [
+                [
+                    "get_weather",
+                    0.31342980582875996
+                ],
+                [
+                    "extract_information",
+                    0.16092217377694681
+                ],
+                [
+                    "translate",
+                    0.10283489550503111
+                ],
+                [
+                    "convert_currency",
+                    0.05584445003523488
+                ],
+                [
+                    "convert_unit",
+                    0.038821604448511605
+                ],
+                [
+                    "get_current_time",
+                    0.026240052968546715
+                ],
+                [
+                    "calculate",
+                    0.024814848029326476
+                ],
+                [
+                    "summarize",
+                    0.013601179121928857
+                ],
+                [
+                    "no_tool",
+                    0.010893933618137688
+                ],
+                [
+                    "search_web",
+                    0.010256432958272261
+                ],
+                [
+                    "send_email",
+                    0.004896500020139094
+                ]
+            ]
+        },
+        {
+            "id": "TS_0013",
+            "query": "Mersin'de yağış ihtimali nedir?",
+            "expected_tool": "get_weather",
+            "rank": 2,
+            "ranked_tools": [
+                [
+                    "no_tool",
+                    0.25945270475592813
+                ],
+                [
+                    "get_weather",
+                    0.1854814509009902
+                ],
+                [
+                    "extract_information",
+                    0.0935798050295669
+                ],
+                [
+                    "convert_unit",
+                    0.06985628728185174
+                ],
+                [
+                    "summarize",
+                    0.05091795448062961
+                ],
+                [
+                    "search_web",
+                    0.018796359339014322
+                ],
+                [
+                    "translate",
+                    0.0182552405160336
+                ],
+                [
+                    "get_current_time",
+                    0.008114432771559163
+                ],
+                [
+                    "calculate",
+                    0.007925980450103454
+                ],
+                [
+                    "send_email",
+                    0.004584338947156509
+                ],
+                [
+                    "convert_currency",
+                    0.0
+                ]
+            ]
+        },
+        {
+            "id": "TS_0014",
+            "query": "Van'da önümüzdeki üç gün hava nasıl?",
+            "expected_tool": "get_weather",
+            "rank": 1,
+            "ranked_tools": [
+                [
+                    "get_weather",
+                    0.6505177300350383
+                ],
+                [
+                    "search_web",
+                    0.06538492461144829
+                ],
+                [
+                    "extract_information",
+                    0.050551236722836325
+                ],
+                [
+                    "calculate",
+                    0.04198706919903295
+                ],
+                [
+                    "translate",
+                    0.027280722349288862
+                ],
+                [
+                    "get_current_time",
+                    0.021869882633257013
+                ],
+                [
+                    "no_tool",
+                    0.020493924921596157
+                ],
+                [
+                    "summarize",
+                    0.01954894375652657
+                ],
+                [
+                    "convert_unit",
+                    0.014851995184946308
+                ],
+                [
+                    "convert_currency",
+                    0.011765759805131216
+                ],
+                [
+                    "send_email",
+                    0.01168445893420681
+                ]
+            ]
+        },
+        {
+            "id": "TS_0015",
+            "query": "Muğla'daki nem oranını öğren.",
+            "expected_tool": "get_weather",
+            "rank": 1,
+            "ranked_tools": [
+                [
+                    "get_weather",
+                    0.3588721044175694
+                ],
+                [
+                    "no_tool",
+                    0.2557685220484862
+                ],
+                [
+                    "summarize",
+                    0.08839729543213252
+                ],
+                [
+                    "extract_information",
+                    0.06939710383816672
+                ],
+                [
+                    "calculate",
+                    0.02635995429046921
+                ],
+                [
+                    "convert_currency",
+                    0.02091333915382032
+                ],
+                [
+                    "translate",
+                    0.014943823431150789
+                ],
+                [
+                    "search_web",
+                    0.01009239230532404
+                ],
+                [
+                    "get_current_time",
+                    0.0
+                ],
+                [
+                    "convert_unit",
+                    0.0
+                ],
+                [
+                    "send_email",
+                    0.0
+                ]
+            ]
+        },
+        {
+            "id": "TS_0016",
+            "query": "Kars'ta hissedilen sıcaklık kaç derece?",
+            "expected_tool": "get_weather",
+            "rank": 1,
+            "ranked_tools": [
+                [
+                    "get_weather",
+                    0.8116384041873395
+                ],
+                [
+                    "convert_currency",
+                    0.04366605008064009
+                ],
+                [
+                    "convert_unit",
+                    0.04280275850680863
+                ],
+                [
+                    "get_current_time",
+                    0.020776933934752016
+                ],
+                [
+                    "summarize",
+                    0.019535384039551688
+                ],
+                [
+                    "extract_information",
+                    0.016543194250492485
+                ],
+                [
+                    "calculate",
+                    0.011812311897832358
+                ],
+                [
+                    "translate",
+                    0.011150316375713686
+                ],
+                [
+                    "no_tool",
+                    0.010225043845614594
+                ],
+                [
+                    "search_web",
+                    0.007040050785624904
+                ],
+                [
+                    "send_email",
+                    0.005006760083547302
+                ]
+            ]
+        },
+        {
+            "id": "TS_0017",
+            "query": "Aksaray'da bu akşam hava soğuyacak mı?",
+            "expected_tool": "get_weather",
+            "rank": 1,
+            "ranked_tools": [
+                [
+                    "get_weather",
+                    0.33442294467980327
+                ],
+                [
+                    "search_web",
+                    0.08976219471083047
+                ],
+                [
+                    "translate",
+                    0.038803650287318164
+                ],
+                [
+                    "extract_information",
+                    0.03346067295180624
+                ],
+                [
+                    "convert_unit",
+                    0.029200889206778748
+                ],
+                [
+                    "convert_currency",
+                    0.019175721894012322
+                ],
+                [
+                    "get_current_time",
+                    0.018029452067583957
+                ],
+                [
+                    "summarize",
+                    0.01652808550561096
+                ],
+                [
+                    "send_email",
+                    0.00674956953021815
+                ],
+                [
+                    "calculate",
+                    0.0
+                ],
+                [
+                    "no_tool",
+                    0.0
+                ]
+            ]
+        },
+        {
+            "id": "TS_0018",
+            "query": "Denizli'de çamaşırları dışarı asmak için hava uygun mu?",
+            "expected_tool": "get_weather",
+            "rank": 1,
+            "ranked_tools": [
+                [
+                    "get_weather",
+                    0.2826755168079777
+                ],
+                [
+                    "get_current_time",
+                    0.09573085310827475
+                ],
+                [
+                    "extract_information",
+                    0.0762585210570595
+                ],
+                [
+                    "translate",
+                    0.07254660396840074
+                ],
+                [
+                    "summarize",
+                    0.05002785827990089
+                ],
+                [
+                    "send_email",
+                    0.030710421114769664
+                ],
+                [
+                    "search_web",
+                    0.024729505843338533
+                ],
+                [
+                    "no_tool",
+                    0.021784781033246457
+                ],
+                [
+                    "convert_currency",
+                    0.010787794156234369
+                ],
+                [
+                    "calculate",
+                    0.010341476856343559
+                ],
+                [
+                    "convert_unit",
+                    0.0
+                ]
+            ]
+        },
+        {
+            "id": "TS_0019",
+            "query": "Bolu'da sabah yola çıkarken sisle karşılaşır mıyım?",
+            "expected_tool": "get_weather",
+            "rank": 3,
+            "ranked_tools": [
+                [
+                    "extract_information",
+                    0.13839512470850368
+                ],
+                [
+                    "translate",
+                    0.1306574559707232
+                ],
+                [
+                    "get_weather",
+                    0.08835306390350159
+                ],
+                [
+                    "no_tool",
+                    0.07225438662616879
+                ],
+                [
+                    "get_current_time",
+                    0.04535940561669159
+                ],
+                [
+                    "convert_unit",
+                    0.035485092951454515
+                ],
+                [
+                    "search_web",
+                    0.02865594580289315
+                ],
+                [
+                    "calculate",
+                    0.0264867584015499
+                ],
+                [
+                    "convert_currency",
+                    0.023551548803269293
+                ],
+                [
+                    "summarize",
+                    0.0142667443476046
+                ],
+                [
+                    "send_email",
+                    0.0
+                ]
+            ]
+        },
+        {
+            "id": "TS_0020",
+            "query": "Sinop'ta fırtına riski bulunuyor mu?",
+            "expected_tool": "get_weather",
+            "rank": 1,
+            "ranked_tools": [
+                [
+                    "get_weather",
+                    0.25534822331703577
+                ],
+                [
+                    "search_web",
+                    0.09157495517179345
+                ],
+                [
+                    "extract_information",
+                    0.04193530835836205
+                ],
+                [
+                    "get_current_time",
+                    0.03109175934487981
+                ],
+                [
+                    "translate",
+                    0.03064430399113808
+                ],
+                [
+                    "convert_currency",
+                    0.02700738243975162
+                ],
+                [
+                    "send_email",
+                    0.005982550808091028
+                ],
+                [
+                    "summarize",
+                    0.00519506596901867
+                ],
+                [
+                    "calculate",
+                    0.0
+                ],
+                [
+                    "convert_unit",
+                    0.0
+                ],
+                [
+                    "no_tool",
+                    0.0
+                ]
+            ]
+        },
+        {
+            "id": "TS_0061",
+            "query": "131 ile 5 sayısının toplamını bul.",
+            "expected_tool": "calculate",
+            "rank": 1,
+            "ranked_tools": [
+                [
+                    "calculate",
+                    0.5330184034422693
+                ],
+                [
+                    "translate",
+                    0.1395356052601321
+                ],
+                [
+                    "no_tool",
+                    0.09924984526413286
+                ],
+                [
+                    "send_email",
+                    0.07582540198229455
+                ],
+                [
+                    "search_web",
+                    0.0663273332640284
+                ],
+                [
+                    "convert_currency",
+                    0.029445968324328158
+                ],
+                [
+                    "get_weather",
+                    0.024328587603502157
+                ],
+                [
+                    "extract_information",
+                    0.019330504302816763
+                ],
+                [
+                    "summarize",
+                    0.015540863686290088
+                ],
+                [
+                    "get_current_time",
+                    0.005636562417613849
+                ],
+                [
+                    "convert_unit",
+                    0.0
+                ]
+            ]
+        },
+        {
+            "id": "TS_0062",
+            "query": "278 ile 11 sayısının toplamını bul.",
+            "expected_tool": "calculate",
+            "rank": 1,
+            "ranked_tools": [
+                [
+                    "calculate",
+                    0.36400528406384763
+                ],
+                [
+                    "translate",
+                    0.15348779996812562
+                ],
+                [
+                    "no_tool",
+                    0.10917385830210877
+                ],
+                [
+                    "send_email",
+                    0.0834071999778426
+                ],
+                [
+                    "search_web",
+                    0.0729594173578085
+                ],
+                [
+                    "get_weather",
+                    0.02676120822804983
+                ],
+                [
+                    "extract_information",
+                    0.02126336552009394
+                ],
+                [
+                    "summarize",
+                    0.017094797936098784
+                ],
+                [
+                    "get_current_time",
+                    0.0062001634869444785
+                ],
+                [
+                    "convert_currency",
+                    0.0
+                ],
+                [
+                    "convert_unit",
+                    0.0
+                ]
+            ]
+        },
+        {
+            "id": "TS_0063",
+            "query": "33 ile 10 sayısının toplamını bul.",
+            "expected_tool": "calculate",
+            "rank": 1,
+            "ranked_tools": [
+                [
+                    "calculate",
+                    0.35924232880240775
+                ],
+                [
+                    "translate",
+                    0.1514794348250066
+                ],
+                [
+                    "no_tool",
+                    0.10774533452628224
+                ],
+                [
+                    "send_email",
+                    0.0823158291121748
+                ],
+                [
+                    "search_web",
+                    0.07200475418122948
+                ],
+                [
+                    "get_weather",
+                    0.02641104177961466
+                ],
+                [
+                    "convert_unit",
+                    0.02408909199950263
+                ],
+                [
+                    "extract_information",
+                    0.020985137529694543
+                ],
+                [
+                    "summarize",
+                    0.016871115035499165
+                ],
+                [
+                    "get_current_time",
+                    0.006119035265474079
+                ],
+                [
+                    "convert_currency",
+                    0.0
+                ]
+            ]
+        },
+        {
+            "id": "TS_0064",
+            "query": "121 ile 13 sayısının toplamını bul.",
+            "expected_tool": "calculate",
+            "rank": 1,
+            "ranked_tools": [
+                [
+                    "calculate",
+                    0.5746674100413695
+                ],
+                [
+                    "translate",
+                    0.13648159541252144
+                ],
+                [
+                    "no_tool",
+                    0.09707756812923662
+                ],
+                [
+                    "send_email",
+                    0.07416581463954253
+                ],
+                [
+                    "search_web",
+                    0.06487562974666122
+                ],
+                [
+                    "get_weather",
+                    0.023796108843109513
+                ],
+                [
+                    "convert_unit",
+                    0.022646523699604376
+                ],
+                [
+                    "extract_information",
+                    0.018907418378689922
+                ],
+                [
+                    "summarize",
+                    0.015200721464884864
+                ],
+                [
+                    "get_current_time",
+                    0.005513195216117338
+                ],
+                [
+                    "convert_currency",
+                    0.0
+                ]
+            ]
+        },
+        {
+            "id": "TS_0065",
+            "query": "352 ile 13 sayısının toplamını bul.",
+            "expected_tool": "calculate",
+            "rank": 1,
+            "ranked_tools": [
+                [
+                    "calculate",
+                    0.6304658646582905
+                ],
+                [
+                    "translate",
+                    0.1336892231196475
+                ],
+                [
+                    "no_tool",
+                    0.09509139035424562
+                ],
+                [
+                    "send_email",
+                    0.07264840443304603
+                ],
+                [
+                    "search_web",
+                    0.06354829392207789
+                ],
+                [
+                    "get_weather",
+                    0.023309247630717674
+                ],
+                [
+                    "extract_information",
+                    0.0185205782992576
+                ],
+                [
+                    "summarize",
+                    0.014889719286738105
+                ],
+                [
+                    "get_current_time",
+                    0.005400396904226568
+                ],
+                [
+                    "convert_currency",
+                    0.0
+                ],
+                [
+                    "convert_unit",
+                    0.0
+                ]
+            ]
+        },
+        {
+            "id": "TS_0066",
+            "query": "299 sayısını 8 sayısına böl.",
+            "expected_tool": "calculate",
+            "rank": 1,
+            "ranked_tools": [
+                [
+                    "calculate",
+                    0.4342935396955729
+                ],
+                [
+                    "convert_currency",
+                    0.041445943993230164
+                ],
+                [
+                    "no_tool",
+                    0.027735160782697107
+                ],
+                [
+                    "translate",
+                    0.020273473484024647
+                ],
+                [
+                    "get_weather",
+                    0.01830320333604722
+                ],
+                [
+                    "summarize",
+                    0.01819914137460632
+                ],
+                [
+                    "extract_information",
+                    0.014834265113167225
+                ],
+                [
+                    "search_web",
+                    0.013721863187005476
+                ],
+                [
+                    "get_current_time",
+                    0.01355505211797371
+                ],
+                [
+                    "convert_unit",
+                    0.0
+                ],
+                [
+                    "send_email",
+                    0.0
+                ]
+            ]
+        },
+        {
+            "id": "TS_0067",
+            "query": "132 sayısını 9 sayısına böl.",
+            "expected_tool": "calculate",
+            "rank": 1,
+            "ranked_tools": [
+                [
+                    "calculate",
+                    0.4578494422502086
+                ],
+                [
+                    "no_tool",
+                    0.027735160782697107
+                ],
+                [
+                    "convert_currency",
+                    0.023561928358794473
+                ],
+                [
+                    "translate",
+                    0.020273473484024647
+                ],
+                [
+                    "get_weather",
+                    0.01830320333604722
+                ],
+                [
+                    "summarize",
+                    0.01819914137460632
+                ],
+                [
+                    "extract_information",
+                    0.014834265113167225
+                ],
+                [
+                    "search_web",
+                    0.013721863187005476
+                ],
+                [
+                    "get_current_time",
+                    0.01355505211797371
+                ],
+                [
+                    "convert_unit",
+                    0.0
+                ],
+                [
+                    "send_email",
+                    0.0
+                ]
+            ]
+        },
+        {
+            "id": "TS_0068",
+            "query": "321 sayısını 6 sayısına böl.",
+            "expected_tool": "calculate",
+            "rank": 1,
+            "ranked_tools": [
+                [
+                    "calculate",
+                    0.4142401322930593
+                ],
+                [
+                    "convert_unit",
+                    0.03136703425276234
+                ],
+                [
+                    "no_tool",
+                    0.02645449591501449
+                ],
+                [
+                    "convert_currency",
+                    0.022473961568178723
+                ],
+                [
+                    "translate",
+                    0.019337350364338854
+                ],
+                [
+                    "get_weather",
+                    0.017458057001321425
+                ],
+                [
+                    "summarize",
+                    0.01735880007775731
+                ],
+                [
+                    "extract_information",
+                    0.014149296227745255
+                ],
+                [
+                    "search_web",
+                    0.01308825921259807
+                ],
+                [
+                    "get_current_time",
+                    0.01292915060750092
+                ],
+                [
+                    "send_email",
+                    0.0
+                ]
+            ]
+        },
+        {
+            "id": "TS_0069",
+            "query": "434 sayısını 15 sayısına böl.",
+            "expected_tool": "calculate",
+            "rank": 1,
+            "ranked_tools": [
+                [
+                    "calculate",
+                    0.4842810970086427
+                ],
+                [
+                    "no_tool",
+                    0.02505279839508339
+                ],
+                [
+                    "convert_currency",
+                    0.021283173571524292
+                ],
+                [
+                    "translate",
+                    0.018312756430105215
+                ],
+                [
+                    "get_weather",
+                    0.01653303785598669
+                ],
+                [
+                    "summarize",
+                    0.016439040083231677
+                ],
+                [
+                    "extract_information",
+                    0.013399592529178671
+                ],
+                [
+                    "search_web",
+                    0.012394774803087863
+                ],
+                [
+                    "get_current_time",
+                    0.012244096603842361
+                ],
+                [
+                    "convert_unit",
+                    0.0
+                ],
+                [
+                    "send_email",
+                    0.0
+                ]
+            ]
+        },
+        {
+            "id": "TS_0070",
+            "query": "23 sayısını 14 sayısına böl.",
+            "expected_tool": "calculate",
+            "rank": 1,
+            "ranked_tools": [
+                [
+                    "calculate",
+                    0.46362380237786743
+                ],
+                [
+                    "convert_currency",
+                    0.03115814813176041
+                ],
+                [
+                    "no_tool",
+                    0.025193345315452864
+                ],
+                [
+                    "translate",
+                    0.018415491520977642
+                ],
+                [
+                    "get_weather",
+                    0.016625788674412903
+                ],
+                [
+                    "summarize",
+                    0.01653126357144615
+                ],
+                [
+                    "extract_information",
+                    0.013474764629096718
+                ],
+                [
+                    "search_web",
+                    0.012464309846629705
+                ],
+                [
+                    "get_current_time",
+                    0.012312786338347792
+                ],
+                [
+                    "convert_unit",
+                    0.0
+                ],
+                [
+                    "send_email",
+                    0.0
+                ]
+            ]
+        },
+        {
+            "id": "TS_0111",
+            "query": "132 sterlinin Türk lirası karşılığını bul.",
+            "expected_tool": "convert_currency",
+            "rank": 2,
+            "ranked_tools": [
+                [
+                    "translate",
+                    0.274255021106172
+                ],
+                [
+                    "convert_currency",
+                    0.2192777289443315
+                ],
+                [
+                    "get_current_time",
+                    0.11362315742059098
+                ],
+                [
+                    "search_web",
+                    0.07134416359170602
+                ],
+                [
+                    "no_tool",
+                    0.06574622299265102
+                ],
+                [
+                    "get_weather",
+                    0.054540373728846986
+                ],
+                [
+                    "calculate",
+                    0.0421862523733266
+                ],
+                [
+                    "summarize",
+                    0.03605878397335466
+                ],
+                [
+                    "extract_information",
+                    0.022953621673126832
+                ],
+                [
+                    "send_email",
+                    0.019155169217807463
+                ],
+                [
+                    "convert_unit",
+                    0.003409674440111344
+                ]
+            ]
+        },
+        {
+            "id": "TS_0112",
+            "query": "186 sterlinin Türk lirası karşılığını bul.",
+            "expected_tool": "convert_currency",
+            "rank": 2,
+            "ranked_tools": [
+                [
+                    "translate",
+                    0.2750738241164931
+                ],
+                [
+                    "convert_currency",
+                    0.21993239431319836
+                ],
+                [
+                    "get_current_time",
+                    0.11396238542437723
+                ],
+                [
+                    "search_web",
+                    0.07155716540178092
+                ],
+                [
+                    "no_tool",
+                    0.06594251185214577
+                ],
+                [
+                    "get_weather",
+                    0.05470320692698902
+                ],
+                [
+                    "summarize",
+                    0.036166439398392355
+                ],
+                [
+                    "extract_information",
+                    0.023022150936321095
+                ],
+                [
+                    "calculate",
+                    0.02294645360971332
+                ],
+                [
+                    "send_email",
+                    0.01921235799836468
+                ],
+                [
+                    "convert_unit",
+                    0.0034198542052238227
+                ]
+            ]
+        },
+        {
+            "id": "TS_0113",
+            "query": "413 sterlinin Türk lirası karşılığını bul.",
+            "expected_tool": "convert_currency",
+            "rank": 2,
+            "ranked_tools": [
+                [
+                    "translate",
+                    0.2688943807403257
+                ],
+                [
+                    "convert_currency",
+                    0.21499168509955896
+                ],
+                [
+                    "get_current_time",
+                    0.1114022577568145
+                ],
+                [
+                    "calculate",
+                    0.08246295316876585
+                ],
+                [
+                    "search_web",
+                    0.06994965711494336
+                ],
+                [
+                    "no_tool",
+                    0.06446113491858475
+                ],
+                [
+                    "get_weather",
+                    0.05347431729786549
+                ],
+                [
+                    "summarize",
+                    0.03535397218128153
+                ],
+                [
+                    "extract_information",
+                    0.022504965854950612
+                ],
+                [
+                    "send_email",
+                    0.018780758667694537
+                ],
+                [
+                    "convert_unit",
+                    0.003343028300455148
+                ]
+            ]
+        },
+        {
+            "id": "TS_0114",
+            "query": "48 sterlinin Türk lirası karşılığını bul.",
+            "expected_tool": "convert_currency",
+            "rank": 2,
+            "ranked_tools": [
+                [
+                    "translate",
+                    0.27747959202478967
+                ],
+                [
+                    "convert_currency",
+                    0.22185590084070214
+                ],
+                [
+                    "get_current_time",
+                    0.1149590889474677
+                ],
+                [
+                    "search_web",
+                    0.07218299714962242
+                ],
+                [
+                    "no_tool",
+                    0.06651923840661128
+                ],
+                [
+                    "get_weather",
+                    0.05518163565472618
+                ],
+                [
+                    "summarize",
+                    0.03648274742785121
+                ],
+                [
+                    "extract_information",
+                    0.023223500345267777
+                ],
+                [
+                    "send_email",
+                    0.019380387342718408
+                ],
+                [
+                    "calculate",
+                    0.01876967882634392
+                ],
+                [
+                    "convert_unit",
+                    0.0034497639050086195
+                ]
+            ]
+        },
+        {
+            "id": "TS_0115",
+            "query": "440 sterlinin Türk lirası karşılığını bul.",
+            "expected_tool": "convert_currency",
+            "rank": 2,
+            "ranked_tools": [
+                [
+                    "translate",
+                    0.27747959202478967
+                ],
+                [
+                    "convert_currency",
+                    0.22185590084070214
+                ],
+                [
+                    "get_current_time",
+                    0.1149590889474677
+                ],
+                [
+                    "search_web",
+                    0.07218299714962242
+                ],
+                [
+                    "no_tool",
+                    0.06651923840661128
+                ],
+                [
+                    "get_weather",
+                    0.05518163565472618
+                ],
+                [
+                    "summarize",
+                    0.03648274742785121
+                ],
+                [
+                    "extract_information",
+                    0.023223500345267777
+                ],
+                [
+                    "send_email",
+                    0.019380387342718408
+                ],
+                [
+                    "calculate",
+                    0.01876967882634392
+                ],
+                [
+                    "convert_unit",
+                    0.0034497639050086195
+                ]
+            ]
+        },
+        {
+            "id": "TS_0116",
+            "query": "432 TL kaç dolar eder?",
+            "expected_tool": "convert_currency",
+            "rank": 1,
+            "ranked_tools": [
+                [
+                    "convert_currency",
+                    0.3961192881863477
+                ],
+                [
+                    "convert_unit",
+                    0.23469734256069152
+                ],
+                [
+                    "get_weather",
+                    0.14439590441349293
+                ],
+                [
+                    "calculate",
+                    0.03701854151162255
+                ],
+                [
+                    "send_email",
+                    0.024190917034678464
+                ],
+                [
+                    "get_current_time",
+                    0.020463979615289216
+                ],
+                [
+                    "translate",
+                    0.012351511490739606
+                ],
+                [
+                    "extract_information",
+                    0.01006057601980889
+                ],
+                [
+                    "summarize",
+                    0.008488779893404541
+                ],
+                [
+                    "no_tool",
+                    0.004927761388043309
+                ],
+                [
+                    "search_web",
+                    0.0
+                ]
+            ]
+        },
+        {
+            "id": "TS_0117",
+            "query": "225 TL kaç euro eder?",
+            "expected_tool": "convert_currency",
+            "rank": 2,
+            "ranked_tools": [
+                [
+                    "convert_unit",
+                    0.30270125748669424
+                ],
+                [
+                    "convert_currency",
+                    0.13178675026564857
+                ],
+                [
+                    "get_weather",
+                    0.07272327588130578
+                ],
+                [
+                    "get_current_time",
+                    0.02639344909126215
+                ],
+                [
+                    "calculate",
+                    0.025780478734306965
+                ],
+                [
+                    "translate",
+                    0.015930380886785684
+                ],
+                [
+                    "send_email",
+                    0.010927299666490744
+                ],
+                [
+                    "no_tool",
+                    0.006355587807174926
+                ],
+                [
+                    "summarize",
+                    0.0029345117960796305
+                ],
+                [
+                    "search_web",
+                    0.0
+                ],
+                [
+                    "extract_information",
+                    0.0
+                ]
+            ]
+        },
+        {
+            "id": "TS_0118",
+            "query": "53 TL kaç sterlin eder?",
+            "expected_tool": "convert_currency",
+            "rank": 1,
+            "ranked_tools": [
+                [
+                    "convert_currency",
+                    0.3408541120179181
+                ],
+                [
+                    "get_current_time",
+                    0.22708066000883975
+                ],
+                [
+                    "convert_unit",
+                    0.2161526861238522
+                ],
+                [
+                    "get_weather",
+                    0.0519301821075559
+                ],
+                [
+                    "calculate",
+                    0.018409304851415263
+                ],
+                [
+                    "translate",
+                    0.017476178811873837
+                ],
+                [
+                    "no_tool",
+                    0.01441316759714212
+                ],
+                [
+                    "search_web",
+                    0.013183412198176446
+                ],
+                [
+                    "summarize",
+                    0.009472831192966814
+                ],
+                [
+                    "send_email",
+                    0.00780295792162698
+                ],
+                [
+                    "extract_information",
+                    0.0
+                ]
+            ]
+        },
+        {
+            "id": "TS_0119",
+            "query": "487 TL kaç Japon yeni eder?",
+            "expected_tool": "convert_currency",
+            "rank": 1,
+            "ranked_tools": [
+                [
+                    "convert_currency",
+                    0.4189843307363208
+                ],
+                [
+                    "convert_unit",
+                    0.18231887335386926
+                ],
+                [
+                    "translate",
+                    0.11938711844118252
+                ],
+                [
+                    "get_weather",
+                    0.043801686968099544
+                ],
+                [
+                    "summarize",
+                    0.03946267290460647
+                ],
+                [
+                    "calculate",
+                    0.027328825722144928
+                ],
+                [
+                    "get_current_time",
+                    0.015896940574992947
+                ],
+                [
+                    "search_web",
+                    0.011119847280333902
+                ],
+                [
+                    "extract_information",
+                    0.0097113813575416
+                ],
+                [
+                    "send_email",
+                    0.0065815813932727915
+                ],
+                [
+                    "no_tool",
+                    0.00382801055445452
+                ]
+            ]
+        },
+        {
+            "id": "TS_0120",
+            "query": "468 TL kaç İsviçre frangı eder?",
+            "expected_tool": "convert_currency",
+            "rank": 1,
+            "ranked_tools": [
+                [
+                    "convert_currency",
+                    0.5482003084207624
+                ],
+                [
+                    "convert_unit",
+                    0.14104051776923646
+                ],
+                [
+                    "get_weather",
+                    0.03388465766325814
+                ],
+                [
+                    "summarize",
+                    0.017623339508367114
+                ],
+                [
+                    "get_current_time",
+                    0.012297754414552529
+                ],
+                [
+                    "calculate",
+                    0.01201214722137477
+                ],
+                [
+                    "translate",
+                    0.0102611861519906
+                ],
+                [
+                    "send_email",
+                    0.005091462174877832
+                ],
+                [
+                    "extract_information",
+                    0.004805682295187607
+                ],
+                [
+                    "no_tool",
+                    0.0029613203542479503
+                ],
+                [
+                    "search_web",
+                    0.0
+                ]
+            ]
+        },
+        {
+            "id": "TS_0161",
+            "query": "331 litreyi mililitreye çevir.",
+            "expected_tool": "convert_unit",
+            "rank": 4,
+            "ranked_tools": [
+                [
+                    "translate",
+                    0.22736931858550946
+                ],
+                [
+                    "convert_currency",
+                    0.11475328511190365
+                ],
+                [
+                    "summarize",
+                    0.10604333856018586
+                ],
+                [
+                    "convert_unit",
+                    0.05259162718840337
+                ],
+                [
+                    "get_weather",
+                    0.022027738075350495
+                ],
+                [
+                    "extract_information",
+                    0.013368528826018009
+                ],
+                [
+                    "calculate",
+                    0.0
+                ],
+                [
+                    "search_web",
+                    0.0
+                ],
+                [
+                    "get_current_time",
+                    0.0
+                ],
+                [
+                    "send_email",
+                    0.0
+                ],
+                [
+                    "no_tool",
+                    0.0
+                ]
+            ]
+        },
+        {
+            "id": "TS_0162",
+            "query": "98 litreyi mililitreye çevir.",
+            "expected_tool": "convert_unit",
+            "rank": 3,
+            "ranked_tools": [
+                [
+                    "translate",
+                    0.2412385370743651
+                ],
+                [
+                    "summarize",
+                    0.11251183765640757
+                ],
+                [
+                    "convert_unit",
+                    0.05579964475514509
+                ],
+                [
+                    "get_weather",
+                    0.02337140007021822
+                ],
+                [
+                    "extract_information",
+                    0.014183990860720279
+                ],
+                [
+                    "calculate",
+                    0.0
+                ],
+                [
+                    "search_web",
+                    0.0
+                ],
+                [
+                    "get_current_time",
+                    0.0
+                ],
+                [
+                    "convert_currency",
+                    0.0
+                ],
+                [
+                    "send_email",
+                    0.0
+                ],
+                [
+                    "no_tool",
+                    0.0
+                ]
+            ]
+        },
+        {
+            "id": "TS_0163",
+            "query": "410 litreyi mililitreye çevir.",
+            "expected_tool": "convert_unit",
+            "rank": 3,
+            "ranked_tools": [
+                [
+                    "translate",
+                    0.22736931858550946
+                ],
+                [
+                    "summarize",
+                    0.10604333856018586
+                ],
+                [
+                    "convert_unit",
+                    0.08647510168146359
+                ],
+                [
+                    "get_weather",
+                    0.022027738075350495
+                ],
+                [
+                    "extract_information",
+                    0.013368528826018009
+                ],
+                [
+                    "calculate",
+                    0.0
+                ],
+                [
+                    "search_web",
+                    0.0
+                ],
+                [
+                    "get_current_time",
+                    0.0
+                ],
+                [
+                    "convert_currency",
+                    0.0
+                ],
+                [
+                    "send_email",
+                    0.0
+                ],
+                [
+                    "no_tool",
+                    0.0
+                ]
+            ]
+        },
+        {
+            "id": "TS_0164",
+            "query": "296 litreyi mililitreye çevir.",
+            "expected_tool": "convert_unit",
+            "rank": 3,
+            "ranked_tools": [
+                [
+                    "translate",
+                    0.2412385370743651
+                ],
+                [
+                    "summarize",
+                    0.11251183765640757
+                ],
+                [
+                    "convert_unit",
+                    0.05579964475514509
+                ],
+                [
+                    "get_weather",
+                    0.02337140007021822
+                ],
+                [
+                    "extract_information",
+                    0.014183990860720279
+                ],
+                [
+                    "calculate",
+                    0.0
+                ],
+                [
+                    "search_web",
+                    0.0
+                ],
+                [
+                    "get_current_time",
+                    0.0
+                ],
+                [
+                    "convert_currency",
+                    0.0
+                ],
+                [
+                    "send_email",
+                    0.0
+                ],
+                [
+                    "no_tool",
+                    0.0
+                ]
+            ]
+        },
+        {
+            "id": "TS_0165",
+            "query": "492 litreyi mililitreye çevir.",
+            "expected_tool": "convert_unit",
+            "rank": 3,
+            "ranked_tools": [
+                [
+                    "translate",
+                    0.2412385370743651
+                ],
+                [
+                    "summarize",
+                    0.11251183765640757
+                ],
+                [
+                    "convert_unit",
+                    0.05579964475514509
+                ],
+                [
+                    "get_weather",
+                    0.02337140007021822
+                ],
+                [
+                    "extract_information",
+                    0.014183990860720279
+                ],
+                [
+                    "calculate",
+                    0.0
+                ],
+                [
+                    "search_web",
+                    0.0
+                ],
+                [
+                    "get_current_time",
+                    0.0
+                ],
+                [
+                    "convert_currency",
+                    0.0
+                ],
+                [
+                    "send_email",
+                    0.0
+                ],
+                [
+                    "no_tool",
+                    0.0
+                ]
+            ]
+        },
+        {
+            "id": "TS_0166",
+            "query": "490 santimetre kaç milimetredir?",
+            "expected_tool": "convert_unit",
+            "rank": 1,
+            "ranked_tools": [
+                [
+                    "convert_unit",
+                    0.711014967029191
+                ],
+                [
+                    "no_tool",
+                    0.08571691211421169
+                ],
+                [
+                    "convert_currency",
+                    0.05947720349985615
+                ],
+                [
+                    "get_weather",
+                    0.03762264769746452
+                ],
+                [
+                    "summarize",
+                    0.035480992123177985
+                ],
+                [
+                    "get_current_time",
+                    0.023617949406781864
+                ],
+                [
+                    "calculate",
+                    0.02306943818991263
+                ],
+                [
+                    "extract_information",
+                    0.020149755966007328
+                ],
+                [
+                    "translate",
+                    0.017876576224293388
+                ],
+                [
+                    "search_web",
+                    0.009557452261195474
+                ],
+                [
+                    "send_email",
+                    0.008889296887100485
+                ]
+            ]
+        },
+        {
+            "id": "TS_0167",
+            "query": "326 santimetre kaç milimetredir?",
+            "expected_tool": "convert_unit",
+            "rank": 1,
+            "ranked_tools": [
+                [
+                    "convert_unit",
+                    0.6929988780533259
+                ],
+                [
+                    "no_tool",
+                    0.08354496976841484
+                ],
+                [
+                    "calculate",
+                    0.05890518437533926
+                ],
+                [
+                    "convert_currency",
+                    0.057970137347977166
+                ],
+                [
+                    "get_weather",
+                    0.03666934432150715
+                ],
+                [
+                    "summarize",
+                    0.03458195519612987
+                ],
+                [
+                    "get_current_time",
+                    0.0230195047921517
+                ],
+                [
+                    "extract_information",
+                    0.019639190347617675
+                ],
+                [
+                    "translate",
+                    0.01742360968663191
+                ],
+                [
+                    "search_web",
+                    0.009315280270021044
+                ],
+                [
+                    "send_email",
+                    0.008664054984922204
+                ]
+            ]
+        },
+        {
+            "id": "TS_0168",
+            "query": "270 santimetre kaç milimetredir?",
+            "expected_tool": "convert_unit",
+            "rank": 1,
+            "ranked_tools": [
+                [
+                    "convert_unit",
+                    0.7086491635264784
+                ],
+                [
+                    "no_tool",
+                    0.0842365382513417
+                ],
+                [
+                    "convert_currency",
+                    0.05845000250385588
+                ],
+                [
+                    "get_weather",
+                    0.036972885790163404
+                ],
+                [
+                    "summarize",
+                    0.034868217676778626
+                ],
+                [
+                    "get_current_time",
+                    0.023210055630232852
+                ],
+                [
+                    "calculate",
+                    0.022671017475900702
+                ],
+                [
+                    "extract_information",
+                    0.019801759621534014
+                ],
+                [
+                    "translate",
+                    0.017567838828751358
+                ],
+                [
+                    "search_web",
+                    0.009392390289478044
+                ],
+                [
+                    "send_email",
+                    0.008735774292242881
+                ]
+            ]
+        },
+        {
+            "id": "TS_0169",
+            "query": "77 santimetre kaç milimetredir?",
+            "expected_tool": "convert_unit",
+            "rank": 1,
+            "ranked_tools": [
+                [
+                    "convert_unit",
+                    0.711014967029191
+                ],
+                [
+                    "no_tool",
+                    0.08571691211421169
+                ],
+                [
+                    "convert_currency",
+                    0.05947720349985615
+                ],
+                [
+                    "get_weather",
+                    0.03762264769746452
+                ],
+                [
+                    "summarize",
+                    0.035480992123177985
+                ],
+                [
+                    "get_current_time",
+                    0.023617949406781864
+                ],
+                [
+                    "calculate",
+                    0.02306943818991263
+                ],
+                [
+                    "extract_information",
+                    0.020149755966007328
+                ],
+                [
+                    "translate",
+                    0.017876576224293388
+                ],
+                [
+                    "search_web",
+                    0.009557452261195474
+                ],
+                [
+                    "send_email",
+                    0.008889296887100485
+                ]
+            ]
+        },
+        {
+            "id": "TS_0170",
+            "query": "469 santimetre kaç milimetredir?",
+            "expected_tool": "convert_unit",
+            "rank": 1,
+            "ranked_tools": [
+                [
+                    "convert_unit",
+                    0.711014967029191
+                ],
+                [
+                    "no_tool",
+                    0.08571691211421169
+                ],
+                [
+                    "convert_currency",
+                    0.05947720349985615
+                ],
+                [
+                    "get_weather",
+                    0.03762264769746452
+                ],
+                [
+                    "summarize",
+                    0.035480992123177985
+                ],
+                [
+                    "get_current_time",
+                    0.023617949406781864
+                ],
+                [
+                    "calculate",
+                    0.02306943818991263
+                ],
+                [
+                    "extract_information",
+                    0.020149755966007328
+                ],
+                [
+                    "translate",
+                    0.017876576224293388
+                ],
+                [
+                    "search_web",
+                    0.009557452261195474
+                ],
+                [
+                    "send_email",
+                    0.008889296887100485
+                ]
+            ]
+        },
+        {
+            "id": "TS_0211",
+            "query": "Tokyo şehrinde şu anda günün hangi saatindeyiz?",
+            "expected_tool": "get_current_time",
+            "rank": 1,
+            "ranked_tools": [
+                [
+                    "get_current_time",
+                    0.7408182219655968
+                ],
+                [
+                    "get_weather",
+                    0.09151918653603221
+                ],
+                [
+                    "extract_information",
+                    0.05843464179058886
+                ],
+                [
+                    "search_web",
+                    0.049159174258892935
+                ],
+                [
+                    "summarize",
+                    0.034149639860157205
+                ],
+                [
+                    "translate",
+                    0.021659344665415088
+                ],
+                [
+                    "convert_currency",
+                    0.013526214610940002
+                ],
+                [
+                    "calculate",
+                    0.011153931836758172
+                ],
+                [
+                    "send_email",
+                    0.010351964823245496
+                ],
+                [
+                    "convert_unit",
+                    0.0
+                ],
+                [
+                    "no_tool",
+                    0.0
+                ]
+            ]
+        },
+        {
+            "id": "TS_0212",
+            "query": "Londra şehrinde şu anda günün hangi saatindeyiz?",
+            "expected_tool": "get_current_time",
+            "rank": 1,
+            "ranked_tools": [
+                [
+                    "get_current_time",
+                    0.7517301021642911
+                ],
+                [
+                    "get_weather",
+                    0.0896043950649282
+                ],
+                [
+                    "extract_information",
+                    0.05721205494347363
+                ],
+                [
+                    "search_web",
+                    0.048130651485033
+                ],
+                [
+                    "summarize",
+                    0.037719272183432434
+                ],
+                [
+                    "translate",
+                    0.02120618145445593
+                ],
+                [
+                    "convert_currency",
+                    0.020178216033325994
+                ],
+                [
+                    "calculate",
+                    0.01092056597809321
+                ],
+                [
+                    "send_email",
+                    0.010135377955475262
+                ],
+                [
+                    "convert_unit",
+                    0.0
+                ],
+                [
+                    "no_tool",
+                    0.0
+                ]
+            ]
+        },
+        {
+            "id": "TS_0213",
+            "query": "New York şehrinde şu anda günün hangi saatindeyiz?",
+            "expected_tool": "get_current_time",
+            "rank": 1,
+            "ranked_tools": [
+                [
+                    "get_current_time",
+                    0.7782093017098997
+                ],
+                [
+                    "get_weather",
+                    0.0847658216161087
+                ],
+                [
+                    "extract_information",
+                    0.054122644766648
+                ],
+                [
+                    "search_web",
+                    0.045531630620251604
+                ],
+                [
+                    "summarize",
+                    0.03162967668534461
+                ],
+                [
+                    "translate",
+                    0.023216919160982834
+                ],
+                [
+                    "convert_currency",
+                    0.01252809097468025
+                ],
+                [
+                    "calculate",
+                    0.010330863201243986
+                ],
+                [
+                    "send_email",
+                    0.0095880747720368
+                ],
+                [
+                    "convert_unit",
+                    0.0
+                ],
+                [
+                    "no_tool",
+                    0.0
+                ]
+            ]
+        },
+        {
+            "id": "TS_0214",
+            "query": "Berlin şehrinde şu anda günün hangi saatindeyiz?",
+            "expected_tool": "get_current_time",
+            "rank": 1,
+            "ranked_tools": [
+                [
+                    "get_current_time",
+                    0.7402114147659417
+                ],
+                [
+                    "convert_currency",
+                    0.10575909994503233
+                ],
+                [
+                    "get_weather",
+                    0.09162441193746942
+                ],
+                [
+                    "search_web",
+                    0.07692455272141986
+                ],
+                [
+                    "extract_information",
+                    0.05850182779685688
+                ],
+                [
+                    "summarize",
+                    0.03418890386259463
+                ],
+                [
+                    "translate",
+                    0.021684247784897998
+                ],
+                [
+                    "calculate",
+                    0.011166756218175332
+                ],
+                [
+                    "send_email",
+                    0.010363867132426983
+                ],
+                [
+                    "convert_unit",
+                    0.0
+                ],
+                [
+                    "no_tool",
+                    0.0
+                ]
+            ]
+        },
+        {
+            "id": "TS_0215",
+            "query": "Dubai şehrinde şu anda günün hangi saatindeyiz?",
+            "expected_tool": "get_current_time",
+            "rank": 1,
+            "ranked_tools": [
+                [
+                    "get_current_time",
+                    0.7338890227889204
+                ],
+                [
+                    "get_weather",
+                    0.09271316016324724
+                ],
+                [
+                    "extract_information",
+                    0.08049704962054936
+                ],
+                [
+                    "search_web",
+                    0.0498005125380272
+                ],
+                [
+                    "summarize",
+                    0.03459516140503967
+                ],
+                [
+                    "translate",
+                    0.021941915864877017
+                ],
+                [
+                    "convert_currency",
+                    0.013702679723150703
+                ],
+                [
+                    "calculate",
+                    0.011299447776714659
+                ],
+                [
+                    "send_email",
+                    0.010487018176062906
+                ],
+                [
+                    "convert_unit",
+                    0.0
+                ],
+                [
+                    "no_tool",
+                    0.0
+                ]
+            ]
+        },
+        {
+            "id": "TS_0216",
+            "query": "Paris için bugünün yerel tarihini öğren.",
+            "expected_tool": "get_current_time",
+            "rank": 1,
+            "ranked_tools": [
+                [
+                    "get_current_time",
+                    0.5044883374869361
+                ],
+                [
+                    "get_weather",
+                    0.1441677386497901
+                ],
+                [
+                    "translate",
+                    0.11746813483778612
+                ],
+                [
+                    "no_tool",
+                    0.09651893509399131
+                ],
+                [
+                    "summarize",
+                    0.09399274425138149
+                ],
+                [
+                    "extract_information",
+                    0.04847866246675961
+                ],
+                [
+                    "convert_currency",
+                    0.03730357732719935
+                ],
+                [
+                    "search_web",
+                    0.02301680764930725
+                ],
+                [
+                    "calculate",
+                    0.00912940420460775
+                ],
+                [
+                    "convert_unit",
+                    0.0
+                ],
+                [
+                    "send_email",
+                    0.0
+                ]
+            ]
+        },
+        {
+            "id": "TS_0217",
+            "query": "Seul için bugünün yerel tarihini öğren.",
+            "expected_tool": "get_current_time",
+            "rank": 1,
+            "ranked_tools": [
+                [
+                    "get_current_time",
+                    0.4711744227763511
+                ],
+                [
+                    "get_weather",
+                    0.14939169484719628
+                ],
+                [
+                    "translate",
+                    0.12172462381882133
+                ],
+                [
+                    "no_tool",
+                    0.10001632427324536
+                ],
+                [
+                    "summarize",
+                    0.09739859623631124
+                ],
+                [
+                    "extract_information",
+                    0.05023529964236506
+                ],
+                [
+                    "convert_currency",
+                    0.029100993348381416
+                ],
+                [
+                    "search_web",
+                    0.023850827771216675
+                ],
+                [
+                    "calculate",
+                    0.009460210584176055
+                ],
+                [
+                    "convert_unit",
+                    0.0
+                ],
+                [
+                    "send_email",
+                    0.0
+                ]
+            ]
+        },
+        {
+            "id": "TS_0218",
+            "query": "Toronto için bugünün yerel tarihini öğren.",
+            "expected_tool": "get_current_time",
+            "rank": 1,
+            "ranked_tools": [
+                [
+                    "get_current_time",
+                    0.5455067249872811
+                ],
+                [
+                    "get_weather",
+                    0.1373953424584047
+                ],
+                [
+                    "translate",
+                    0.11194997414222939
+                ],
+                [
+                    "no_tool",
+                    0.09198488000962189
+                ],
+                [
+                    "summarize",
+                    0.0895773590261736
+                ],
+                [
+                    "extract_information",
+                    0.04620133806583464
+                ],
+                [
+                    "convert_currency",
+                    0.026764144760994132
+                ],
+                [
+                    "search_web",
+                    0.021935574483538608
+                ],
+                [
+                    "calculate",
+                    0.008700543054089915
+                ],
+                [
+                    "convert_unit",
+                    0.0
+                ],
+                [
+                    "send_email",
+                    0.0
+                ]
+            ]
+        },
+        {
+            "id": "TS_0219",
+            "query": "Roma için bugünün yerel tarihini öğren.",
+            "expected_tool": "get_current_time",
+            "rank": 1,
+            "ranked_tools": [
+                [
+                    "get_current_time",
+                    0.4663292784871531
+                ],
+                [
+                    "get_weather",
+                    0.15015256331145865
+                ],
+                [
+                    "translate",
+                    0.12234458082300873
+                ],
+                [
+                    "no_tool",
+                    0.10052571850114264
+                ],
+                [
+                    "summarize",
+                    0.09789465808510031
+                ],
+                [
+                    "extract_information",
+                    0.050491153592812185
+                ],
+                [
+                    "convert_currency",
+                    0.02924920793380493
+                ],
+                [
+                    "search_web",
+                    0.023972302681292735
+                ],
+                [
+                    "calculate",
+                    0.009508392485493549
+                ],
+                [
+                    "convert_unit",
+                    0.0
+                ],
+                [
+                    "send_email",
+                    0.0
+                ]
+            ]
+        },
+        {
+            "id": "TS_0220",
+            "query": "Sidney için bugünün yerel tarihini öğren.",
+            "expected_tool": "get_current_time",
+            "rank": 1,
+            "ranked_tools": [
+                [
+                    "get_current_time",
+                    0.5254156017608926
+                ],
+                [
+                    "get_weather",
+                    0.14070198065897904
+                ],
+                [
+                    "translate",
+                    0.11464422894321782
+                ],
+                [
+                    "no_tool",
+                    0.09419864295582327
+                ],
+                [
+                    "summarize",
+                    0.09173318113748122
+                ],
+                [
+                    "extract_information",
+                    0.04731324700417721
+                ],
+                [
+                    "convert_currency",
+                    0.027408266620504742
+                ],
+                [
+                    "search_web",
+                    0.022463489092876775
+                ],
+                [
+                    "calculate",
+                    0.008909935508838557
+                ],
+                [
+                    "convert_unit",
+                    0.0
+                ],
+                [
+                    "send_email",
+                    0.0
+                ]
+            ]
+        },
+        {
+            "id": "TS_0261",
+            "query": "yapay zekâ konusunda güncel akademik yayınları araştır.",
+            "expected_tool": "search_web",
+            "rank": 1,
+            "ranked_tools": [
+                [
+                    "search_web",
+                    0.4773157931214056
+                ],
+                [
+                    "summarize",
+                    0.14806683743137125
+                ],
+                [
+                    "translate",
+                    0.12580007597601217
+                ],
+                [
+                    "get_current_time",
+                    0.1199312751285525
+                ],
+                [
+                    "get_weather",
+                    0.06796765730331122
+                ],
+                [
+                    "extract_information",
+                    0.02710137374323505
+                ],
+                [
+                    "no_tool",
+                    0.0247723313647379
+                ],
+                [
+                    "convert_currency",
+                    0.011984936053124586
+                ],
+                [
+                    "calculate",
+                    0.011876429489755575
+                ],
+                [
+                    "send_email",
+                    0.0041410947033672305
+                ],
+                [
+                    "convert_unit",
+                    0.0
+                ]
+            ]
+        },
+        {
+            "id": "TS_0262",
+            "query": "robotik konusunda güncel akademik yayınları araştır.",
+            "expected_tool": "search_web",
+            "rank": 1,
+            "ranked_tools": [
+                [
+                    "search_web",
+                    0.43867315721648636
+                ],
+                [
+                    "translate",
+                    0.12843651020324576
+                ],
+                [
+                    "get_current_time",
+                    0.122444714935417
+                ],
+                [
+                    "get_weather",
+                    0.06644646990900663
+                ],
+                [
+                    "summarize",
+                    0.04319428970727077
+                ],
+                [
+                    "extract_information",
+                    0.027509795839954273
+                ],
+                [
+                    "no_tool",
+                    0.02529149339060839
+                ],
+                [
+                    "convert_currency",
+                    0.012236108362652355
+                ],
+                [
+                    "calculate",
+                    0.012125327790978295
+                ],
+                [
+                    "send_email",
+                    0.004227881008776578
+                ],
+                [
+                    "convert_unit",
+                    0.0
+                ]
+            ]
+        },
+        {
+            "id": "TS_0263",
+            "query": "enerji konusunda güncel akademik yayınları araştır.",
+            "expected_tool": "search_web",
+            "rank": 1,
+            "ranked_tools": [
+                [
+                    "search_web",
+                    0.39595412904295746
+                ],
+                [
+                    "translate",
+                    0.13456799974602862
+                ],
+                [
+                    "get_current_time",
+                    0.12829015941228322
+                ],
+                [
+                    "summarize",
+                    0.09335002526298025
+                ],
+                [
+                    "get_weather",
+                    0.0650828232665183
+                ],
+                [
+                    "no_tool",
+                    0.03543027972109361
+                ],
+                [
+                    "extract_information",
+                    0.028823098616943824
+                ],
+                [
+                    "calculate",
+                    0.022450655761808803
+                ],
+                [
+                    "convert_currency",
+                    0.012820253558992831
+                ],
+                [
+                    "send_email",
+                    0.004429717761833954
+                ],
+                [
+                    "convert_unit",
+                    0.0
+                ]
+            ]
+        },
+        {
+            "id": "TS_0264",
+            "query": "eğitim konusunda güncel akademik yayınları araştır.",
+            "expected_tool": "search_web",
+            "rank": 1,
+            "ranked_tools": [
+                [
+                    "search_web",
+                    0.3923561659475864
+                ],
+                [
+                    "translate",
+                    0.13672113468230512
+                ],
+                [
+                    "get_current_time",
+                    0.13034284671336818
+                ],
+                [
+                    "summarize",
+                    0.06834770479160121
+                ],
+                [
+                    "get_weather",
+                    0.06612417114113282
+                ],
+                [
+                    "no_tool",
+                    0.05764402541521037
+                ],
+                [
+                    "extract_information",
+                    0.029284278248958955
+                ],
+                [
+                    "convert_unit",
+                    0.01389567105215987
+                ],
+                [
+                    "convert_currency",
+                    0.013025382087929041
+                ],
+                [
+                    "calculate",
+                    0.012907455764362134
+                ],
+                [
+                    "send_email",
+                    0.004500594791208323
+                ]
+            ]
+        },
+        {
+            "id": "TS_0265",
+            "query": "siber güvenlik konusunda güncel akademik yayınları araştır.",
+            "expected_tool": "search_web",
+            "rank": 1,
+            "ranked_tools": [
+                [
+                    "search_web",
+                    0.5524243843279074
+                ],
+                [
+                    "translate",
+                    0.11118282110927555
+                ],
+                [
+                    "get_current_time",
+                    0.10988479901551186
+                ],
+                [
+                    "get_weather",
+                    0.05752029516797978
+                ],
+                [
+                    "summarize",
+                    0.037391727460252516
+                ],
+                [
+                    "extract_information",
+                    0.02381423089732184
+                ],
+                [
+                    "no_tool",
+                    0.021893927052242298
+                ],
+                [
+                    "convert_currency",
+                    0.01059235450266934
+                ],
+                [
+                    "calculate",
+                    0.010496455786149175
+                ],
+                [
+                    "send_email",
+                    0.0036599230010706907
+                ],
+                [
+                    "convert_unit",
+                    0.0
+                ]
+            ]
+        },
+        {
+            "id": "TS_0266",
+            "query": "yapay zekâ ile ilgili güvenilir internet kaynaklarını bul.",
+            "expected_tool": "search_web",
+            "rank": 1,
+            "ranked_tools": [
+                [
+                    "search_web",
+                    0.26422540125453886
+                ],
+                [
+                    "summarize",
+                    0.15361647252660285
+                ],
+                [
+                    "calculate",
+                    0.09289493628860404
+                ],
+                [
+                    "translate",
+                    0.04530608052849173
+                ],
+                [
+                    "get_weather",
+                    0.03607946534580209
+                ],
+                [
+                    "extract_information",
+                    0.03314180335198262
+                ],
+                [
+                    "no_tool",
+                    0.027850758442765192
+                ],
+                [
+                    "get_current_time",
+                    0.024308705335350678
+                ],
+                [
+                    "convert_currency",
+                    0.01316201145845635
+                ],
+                [
+                    "convert_unit",
+                    0.0027739169473993395
+                ],
+                [
+                    "send_email",
+                    0.0
+                ]
+            ]
+        },
+        {
+            "id": "TS_0267",
+            "query": "robotik ile ilgili güvenilir internet kaynaklarını bul.",
+            "expected_tool": "search_web",
+            "rank": 1,
+            "ranked_tools": [
+                [
+                    "search_web",
+                    0.22747494538531302
+                ],
+                [
+                    "summarize",
+                    0.1447307491214977
+                ],
+                [
+                    "calculate",
+                    0.09485395510438581
+                ],
+                [
+                    "translate",
+                    0.04626151973509063
+                ],
+                [
+                    "get_weather",
+                    0.036840328685609804
+                ],
+                [
+                    "extract_information",
+                    0.03384071568186209
+                ],
+                [
+                    "no_tool",
+                    0.028438090346989374
+                ],
+                [
+                    "get_current_time",
+                    0.024821340501936053
+                ],
+                [
+                    "convert_currency",
+                    0.01343957909702541
+                ],
+                [
+                    "convert_unit",
+                    0.00283241481295025
+                ],
+                [
+                    "send_email",
+                    0.0
+                ]
+            ]
+        },
+        {
+            "id": "TS_0268",
+            "query": "enerji ile ilgili güvenilir internet kaynaklarını bul.",
+            "expected_tool": "search_web",
+            "rank": 2,
+            "ranked_tools": [
+                [
+                    "summarize",
+                    0.18204052286135897
+                ],
+                [
+                    "search_web",
+                    0.17848133328521687
+                ],
+                [
+                    "calculate",
+                    0.09846300211162885
+                ],
+                [
+                    "translate",
+                    0.05458470834426736
+                ],
+                [
+                    "get_weather",
+                    0.0382420464931839
+                ],
+                [
+                    "extract_information",
+                    0.03512830283118213
+                ],
+                [
+                    "no_tool",
+                    0.029520115917199503
+                ],
+                [
+                    "get_current_time",
+                    0.02576575430688166
+                ],
+                [
+                    "convert_currency",
+                    0.013950934397553974
+                ],
+                [
+                    "convert_unit",
+                    0.002940183837369943
+                ],
+                [
+                    "send_email",
+                    0.0
+                ]
+            ]
+        },
+        {
+            "id": "TS_0269",
+            "query": "eğitim ile ilgili güvenilir internet kaynaklarını bul.",
+            "expected_tool": "search_web",
+            "rank": 1,
+            "ranked_tools": [
+                [
+                    "search_web",
+                    0.1691151981290816
+                ],
+                [
+                    "summarize",
+                    0.15183027429747267
+                ],
+                [
+                    "calculate",
+                    0.09950685745162002
+                ],
+                [
+                    "no_tool",
+                    0.05097822895316761
+                ],
+                [
+                    "translate",
+                    0.04853080132198012
+                ],
+                [
+                    "get_weather",
+                    0.03864746948037704
+                ],
+                [
+                    "extract_information",
+                    0.035500715470536605
+                ],
+                [
+                    "get_current_time",
+                    0.0260389099048762
+                ],
+                [
+                    "convert_currency",
+                    0.01409883520350587
+                ],
+                [
+                    "convert_unit",
+                    0.002971354191039587
+                ],
+                [
+                    "send_email",
+                    0.0
+                ]
+            ]
+        },
+        {
+            "id": "TS_0270",
+            "query": "siber güvenlik ile ilgili güvenilir internet kaynaklarını bul.",
+            "expected_tool": "search_web",
+            "rank": 1,
+            "ranked_tools": [
+                [
+                    "search_web",
+                    0.4161203064834258
+                ],
+                [
+                    "summarize",
+                    0.12441265156407746
+                ],
+                [
+                    "calculate",
+                    0.08153783586078135
+                ],
+                [
+                    "translate",
+                    0.03976707348343039
+                ],
+                [
+                    "get_weather",
+                    0.03166848098341021
+                ],
+                [
+                    "get_current_time",
+                    0.02917011626404417
+                ],
+                [
+                    "extract_information",
+                    0.02908997012979017
+                ],
+                [
+                    "no_tool",
+                    0.024445795015664833
+                ],
+                [
+                    "convert_currency",
+                    0.011552857160729797
+                ],
+                [
+                    "convert_unit",
+                    0.0024347848632545297
+                ],
+                [
+                    "send_email",
+                    0.0
+                ]
+            ]
+        },
+        {
+            "id": "TS_0311",
+            "query": "'Dosyaları dün teslim ettim.' ifadesini Fransızcaya aktar.",
+            "expected_tool": "translate",
+            "rank": 1,
+            "ranked_tools": [
+                [
+                    "translate",
+                    0.295150951280848
+                ],
+                [
+                    "convert_currency",
+                    0.09282265173368387
+                ],
+                [
+                    "summarize",
+                    0.05855351386508976
+                ],
+                [
+                    "get_weather",
+                    0.04262220263075911
+                ],
+                [
+                    "search_web",
+                    0.03139721267491343
+                ],
+                [
+                    "extract_information",
+                    0.03038517259578887
+                ],
+                [
+                    "no_tool",
+                    0.02469284558400476
+                ],
+                [
+                    "send_email",
+                    0.020199191699213963
+                ],
+                [
+                    "convert_unit",
+                    0.014559842103964582
+                ],
+                [
+                    "calculate",
+                    0.0
+                ],
+                [
+                    "get_current_time",
+                    0.0
+                ]
+            ]
+        },
+        {
+            "id": "TS_0312",
+            "query": "'Tren istasyona geç ulaştı.' ifadesini Fransızcaya aktar.",
+            "expected_tool": "translate",
+            "rank": 1,
+            "ranked_tools": [
+                [
+                    "translate",
+                    0.24770627489910996
+                ],
+                [
+                    "convert_currency",
+                    0.09523309477578654
+                ],
+                [
+                    "search_web",
+                    0.05048027765803104
+                ],
+                [
+                    "send_email",
+                    0.043897527714516604
+                ],
+                [
+                    "get_weather",
+                    0.04372902720268762
+                ],
+                [
+                    "summarize",
+                    0.03809823246339337
+                ],
+                [
+                    "extract_information",
+                    0.0319703132263374
+                ],
+                [
+                    "convert_unit",
+                    0.026390401955961297
+                ],
+                [
+                    "no_tool",
+                    0.01997874168922293
+                ],
+                [
+                    "calculate",
+                    0.0
+                ],
+                [
+                    "get_current_time",
+                    0.0
+                ]
+            ]
+        },
+        {
+            "id": "TS_0313",
+            "query": "'Bu kitap oldukça sürükleyici.' ifadesini Fransızcaya aktar.",
+            "expected_tool": "translate",
+            "rank": 1,
+            "ranked_tools": [
+                [
+                    "translate",
+                    0.4218204830034379
+                ],
+                [
+                    "convert_currency",
+                    0.07586291394748519
+                ],
+                [
+                    "summarize",
+                    0.04447643094050505
+                ],
+                [
+                    "get_weather",
+                    0.03483464897885684
+                ],
+                [
+                    "extract_information",
+                    0.029406936495078372
+                ],
+                [
+                    "send_email",
+                    0.016217142089225502
+                ],
+                [
+                    "search_web",
+                    0.01091324318327399
+                ],
+                [
+                    "convert_unit",
+                    0.006977590317696173
+                ],
+                [
+                    "no_tool",
+                    0.005094043855017786
+                ],
+                [
+                    "calculate",
+                    0.0
+                ],
+                [
+                    "get_current_time",
+                    0.0
+                ]
+            ]
+        },
+        {
+            "id": "TS_0314",
+            "query": "'Pencereyi kapatabilir misiniz?' ifadesini Fransızcaya aktar.",
+            "expected_tool": "translate",
+            "rank": 1,
+            "ranked_tools": [
+                [
+                    "translate",
+                    0.20337292853511127
+                ],
+                [
+                    "summarize",
+                    0.13762737015636628
+                ],
+                [
+                    "extract_information",
+                    0.1065859617240166
+                ],
+                [
+                    "convert_currency",
+                    0.08105296289941938
+                ],
+                [
+                    "get_weather",
+                    0.05617264474887662
+                ],
+                [
+                    "search_web",
+                    0.030364724927809138
+                ],
+                [
+                    "no_tool",
+                    0.025330975865674576
+                ],
+                [
+                    "calculate",
+                    0.02217220709562648
+                ],
+                [
+                    "get_current_time",
+                    0.016519936977735877
+                ],
+                [
+                    "send_email",
+                    0.013679818688633407
+                ],
+                [
+                    "convert_unit",
+                    0.0031294747339140525
+                ]
+            ]
+        },
+        {
+            "id": "TS_0315",
+            "query": "'Yeni bir dil öğreniyorum.' ifadesini Fransızcaya aktar.",
+            "expected_tool": "translate",
+            "rank": 1,
+            "ranked_tools": [
+                [
+                    "translate",
+                    0.3007896866593958
+                ],
+                [
+                    "summarize",
+                    0.09958839289511918
+                ],
+                [
+                    "extract_information",
+                    0.09741221331582861
+                ],
+                [
+                    "get_weather",
+                    0.09553254691739649
+                ],
+                [
+                    "no_tool",
+                    0.09250104071937623
+                ],
+                [
+                    "convert_currency",
+                    0.08360808111213411
+                ],
+                [
+                    "search_web",
+                    0.012833066400795304
+                ],
+                [
+                    "send_email",
+                    0.010314045133781674
+                ],
+                [
+                    "get_current_time",
+                    0.008210900619018467
+                ],
+                [
+                    "calculate",
+                    0.0
+                ],
+                [
+                    "convert_unit",
+                    0.0
+                ]
+            ]
+        },
+        {
+            "id": "TS_0316",
+            "query": "'Dosyaları dün teslim ettim.' cümlesini İspanyolcaya tercüme et.",
+            "expected_tool": "translate",
+            "rank": 1,
+            "ranked_tools": [
+                [
+                    "translate",
+                    0.2617412555105414
+                ],
+                [
+                    "summarize",
+                    0.11731431187213467
+                ],
+                [
+                    "get_weather",
+                    0.05185150372477482
+                ],
+                [
+                    "extract_information",
+                    0.03614216748333172
+                ],
+                [
+                    "search_web",
+                    0.03237097461022367
+                ],
+                [
+                    "convert_currency",
+                    0.027286780057775743
+                ],
+                [
+                    "send_email",
+                    0.026023240125856252
+                ],
+                [
+                    "no_tool",
+                    0.02545867640322934
+                ],
+                [
+                    "convert_unit",
+                    0.01501140511918396
+                ],
+                [
+                    "get_current_time",
+                    0.0113862370629188
+                ],
+                [
+                    "calculate",
+                    0.0
+                ]
+            ]
+        },
+        {
+            "id": "TS_0317",
+            "query": "'Tren istasyona geç ulaştı.' cümlesini İspanyolcaya tercüme et.",
+            "expected_tool": "translate",
+            "rank": 1,
+            "ranked_tools": [
+                [
+                    "translate",
+                    0.21545751211699454
+                ],
+                [
+                    "summarize",
+                    0.09351066662391046
+                ],
+                [
+                    "get_weather",
+                    0.06196341833507407
+                ],
+                [
+                    "send_email",
+                    0.05331451962626061
+                ],
+                [
+                    "search_web",
+                    0.052401973827818256
+                ],
+                [
+                    "convert_currency",
+                    0.038011649754172226
+                ],
+                [
+                    "extract_information",
+                    0.03733441505403755
+                ],
+                [
+                    "convert_unit",
+                    0.027395038552880797
+                ],
+                [
+                    "no_tool",
+                    0.020739297557030044
+                ],
+                [
+                    "get_current_time",
+                    0.011761843021914102
+                ],
+                [
+                    "calculate",
+                    0.0
+                ]
+            ]
+        },
+        {
+            "id": "TS_0318",
+            "query": "'Bu kitap oldukça sürükleyici.' cümlesini İspanyolcaya tercüme et.",
+            "expected_tool": "translate",
+            "rank": 1,
+            "ranked_tools": [
+                [
+                    "translate",
+                    0.39718977218119367
+                ],
+                [
+                    "summarize",
+                    0.09063490233030534
+                ],
+                [
+                    "get_weather",
+                    0.03500771166817368
+                ],
+                [
+                    "extract_information",
+                    0.033922300508204356
+                ],
+                [
+                    "send_email",
+                    0.022685555137490807
+                ],
+                [
+                    "convert_currency",
+                    0.02214207052761273
+                ],
+                [
+                    "search_web",
+                    0.011171433469786739
+                ],
+                [
+                    "get_current_time",
+                    0.009239450882715
+                ],
+                [
+                    "convert_unit",
+                    0.0071426692051579374
+                ],
+                [
+                    "no_tool",
+                    0.005214560975396019
+                ],
+                [
+                    "calculate",
+                    0.0
+                ]
+            ]
+        },
+        {
+            "id": "TS_0319",
+            "query": "'Pencereyi kapatabilir misiniz?' cümlesini İspanyolcaya tercüme et.",
+            "expected_tool": "translate",
+            "rank": 2,
+            "ranked_tools": [
+                [
+                    "summarize",
+                    0.17021235469292348
+                ],
+                [
+                    "translate",
+                    0.16997680211895155
+                ],
+                [
+                    "extract_information",
+                    0.10947910407377867
+                ],
+                [
+                    "get_weather",
+                    0.08191047011923282
+                ],
+                [
+                    "search_web",
+                    0.031188937330705026
+                ],
+                [
+                    "get_current_time",
+                    0.026873514448795235
+                ],
+                [
+                    "no_tool",
+                    0.026018553458937218
+                ],
+                [
+                    "convert_currency",
+                    0.023737433470425815
+                ],
+                [
+                    "calculate",
+                    0.02277404386942366
+                ],
+                [
+                    "send_email",
+                    0.02057429394974491
+                ],
+                [
+                    "convert_unit",
+                    0.0032144204034820646
+                ]
+            ]
+        },
+        {
+            "id": "TS_0320",
+            "query": "'Yeni bir dil öğreniyorum.' cümlesini İspanyolcaya tercüme et.",
+            "expected_tool": "translate",
+            "rank": 1,
+            "ranked_tools": [
+                [
+                    "translate",
+                    0.2771075879017
+                ],
+                [
+                    "summarize",
+                    0.13878793839940246
+                ],
+                [
+                    "extract_information",
+                    0.10387703387345983
+                ],
+                [
+                    "get_weather",
+                    0.09768321738914498
+                ],
+                [
+                    "no_tool",
+                    0.09458346459794385
+                ],
+                [
+                    "convert_currency",
+                    0.06325666645629499
+                ],
+                [
+                    "send_email",
+                    0.016480099511823977
+                ],
+                [
+                    "search_web",
+                    0.01312197000339728
+                ],
+                [
+                    "get_current_time",
+                    0.009010344171214026
+                ],
+                [
+                    "calculate",
+                    0.0
+                ],
+                [
+                    "convert_unit",
+                    0.0
+                ]
+            ]
+        },
+        {
+            "id": "TS_0361",
+            "query": "Şu paragrafın ana fikrini yaz: Elektrikli araçlar bataryalarla çalışır. Şarj altyapısının yaygınlaşması kullanımı kolaylaştırır.",
+            "expected_tool": "summarize",
+            "rank": 1,
+            "ranked_tools": [
+                [
+                    "summarize",
+                    0.18460268955845438
+                ],
+                [
+                    "search_web",
+                    0.11897473234186311
+                ],
+                [
+                    "calculate",
+                    0.11340180068627134
+                ],
+                [
+                    "extract_information",
+                    0.10897418062549268
+                ],
+                [
+                    "get_weather",
+                    0.08076273278417989
+                ],
+                [
+                    "translate",
+                    0.07579555138128398
+                ],
+                [
+                    "send_email",
+                    0.07456288017318327
+                ],
+                [
+                    "convert_currency",
+                    0.07399079137723848
+                ],
+                [
+                    "no_tool",
+                    0.034858552975356165
+                ],
+                [
+                    "get_current_time",
+                    0.01783504657210014
+                ],
+                [
+                    "convert_unit",
+                    0.01369352301811567
+                ]
+            ]
+        },
+        {
+            "id": "TS_0362",
+            "query": "Şu paragrafın ana fikrini yaz: Arılar bitkilerin tozlaşmasına katkı sağlar. Yaşam alanlarının korunması önemlidir.",
+            "expected_tool": "summarize",
+            "rank": 1,
+            "ranked_tools": [
+                [
+                    "summarize",
+                    0.17251158604283817
+                ],
+                [
+                    "translate",
+                    0.13366345066620888
+                ],
+                [
+                    "convert_currency",
+                    0.07307953720818698
+                ],
+                [
+                    "extract_information",
+                    0.07210541736691047
+                ],
+                [
+                    "search_web",
+                    0.06832536586586938
+                ],
+                [
+                    "get_weather",
+                    0.06429152206150655
+                ],
+                [
+                    "calculate",
+                    0.061071497171882864
+                ],
+                [
+                    "send_email",
+                    0.059239905218209585
+                ],
+                [
+                    "convert_unit",
+                    0.0389154435031091
+                ],
+                [
+                    "get_current_time",
+                    0.03425308899808715
+                ],
+                [
+                    "no_tool",
+                    0.032090376815868175
+                ]
+            ]
+        },
+        {
+            "id": "TS_0363",
+            "query": "Şu paragrafın ana fikrini yaz: Uzaktan çalışma ulaşım ihtiyacını azaltabilir. Ancak ekip iletişimi dikkatle yönetilmelidir.",
+            "expected_tool": "summarize",
+            "rank": 1,
+            "ranked_tools": [
+                [
+                    "summarize",
+                    0.21899303950583693
+                ],
+                [
+                    "no_tool",
+                    0.12135754229562853
+                ],
+                [
+                    "extract_information",
+                    0.08725773687695788
+                ],
+                [
+                    "calculate",
+                    0.05831024049708886
+                ],
+                [
+                    "translate",
+                    0.056583138262230104
+                ],
+                [
+                    "convert_currency",
+                    0.04987972534739682
+                ],
+                [
+                    "search_web",
+                    0.04598029820942397
+                ],
+                [
+                    "get_current_time",
+                    0.026719248746814573
+                ],
+                [
+                    "get_weather",
+                    0.02094951109047823
+                ],
+                [
+                    "convert_unit",
+                    0.01379537276383338
+                ],
+                [
+                    "send_email",
+                    0.0
+                ]
+            ]
+        },
+        {
+            "id": "TS_0364",
+            "query": "Şu paragrafın ana fikrini yaz: Şehirlerde yeşil alanlar sıcaklık artışını sınırlayabilir. Parklar sosyal yaşamı destekler.",
+            "expected_tool": "summarize",
+            "rank": 2,
+            "ranked_tools": [
+                [
+                    "get_weather",
+                    0.24630965932627097
+                ],
+                [
+                    "summarize",
+                    0.15961936496523532
+                ],
+                [
+                    "extract_information",
+                    0.1153506019601501
+                ],
+                [
+                    "convert_currency",
+                    0.08160352684354355
+                ],
+                [
+                    "search_web",
+                    0.053573789433744745
+                ],
+                [
+                    "translate",
+                    0.051994815662116126
+                ],
+                [
+                    "get_current_time",
+                    0.037368377717348265
+                ],
+                [
+                    "no_tool",
+                    0.031556830798123686
+                ],
+                [
+                    "calculate",
+                    0.02547838443247465
+                ],
+                [
+                    "send_email",
+                    0.024770212927044087
+                ],
+                [
+                    "convert_unit",
+                    0.012328393991456528
+                ]
+            ]
+        },
+        {
+            "id": "TS_0365",
+            "query": "Şu paragrafın ana fikrini yaz: Veri güvenliği düzenli yedekleme gerektirir. Erişim yetkileri kontrol edilmelidir.",
+            "expected_tool": "summarize",
+            "rank": 2,
+            "ranked_tools": [
+                [
+                    "search_web",
+                    0.19307555206646318
+                ],
+                [
+                    "summarize",
+                    0.1759610874949591
+                ],
+                [
+                    "no_tool",
+                    0.08719654865291618
+                ],
+                [
+                    "get_weather",
+                    0.06078660417381749
+                ],
+                [
+                    "convert_currency",
+                    0.052837139540313036
+                ],
+                [
+                    "translate",
+                    0.05125086712994637
+                ],
+                [
+                    "extract_information",
+                    0.039461269533826816
+                ],
+                [
+                    "convert_unit",
+                    0.035655318694240476
+                ],
+                [
+                    "get_current_time",
+                    0.03522310336687826
+                ],
+                [
+                    "calculate",
+                    0.011685886191189753
+                ],
+                [
+                    "send_email",
+                    0.0
+                ]
+            ]
+        },
+        {
+            "id": "TS_0366",
+            "query": "Bu metindeki temel noktaları kısaca aktar: Elektrikli araçlar bataryalarla çalışır. Şarj altyapısının yaygınlaşması kullanımı kolaylaştırır.",
+            "expected_tool": "summarize",
+            "rank": 2,
+            "ranked_tools": [
+                [
+                    "extract_information",
+                    0.19547395675224982
+                ],
+                [
+                    "summarize",
+                    0.1868018725347975
+                ],
+                [
+                    "search_web",
+                    0.12274608264153873
+                ],
+                [
+                    "calculate",
+                    0.10353577945430714
+                ],
+                [
+                    "translate",
+                    0.08424740802214575
+                ],
+                [
+                    "send_email",
+                    0.07292107991618209
+                ],
+                [
+                    "get_weather",
+                    0.069372367947385
+                ],
+                [
+                    "convert_currency",
+                    0.04591472635674939
+                ],
+                [
+                    "no_tool",
+                    0.04573851816323897
+                ],
+                [
+                    "convert_unit",
+                    0.013446436185559213
+                ],
+                [
+                    "get_current_time",
+                    0.011458847539245037
+                ]
+            ]
+        },
+        {
+            "id": "TS_0367",
+            "query": "Bu metindeki temel noktaları kısaca aktar: Arılar bitkilerin tozlaşmasına katkı sağlar. Yaşam alanlarının korunması önemlidir.",
+            "expected_tool": "summarize",
+            "rank": 2,
+            "ranked_tools": [
+                [
+                    "extract_information",
+                    0.16839467692633273
+                ],
+                [
+                    "summarize",
+                    0.16551558629852953
+                ],
+                [
+                    "translate",
+                    0.1187662336447509
+                ],
+                [
+                    "search_web",
+                    0.07628123115164567
+                ],
+                [
+                    "send_email",
+                    0.05873773171990568
+                ],
+                [
+                    "calculate",
+                    0.05406967939872764
+                ],
+                [
+                    "get_weather",
+                    0.04936810864588577
+                ],
+                [
+                    "convert_currency",
+                    0.0432655094681764
+                ],
+                [
+                    "no_tool",
+                    0.031268541456112346
+                ],
+                [
+                    "get_current_time",
+                    0.028689105989354004
+                ],
+                [
+                    "convert_unit",
+                    0.027791457663097333
+                ]
+            ]
+        },
+        {
+            "id": "TS_0368",
+            "query": "Bu metindeki temel noktaları kısaca aktar: Uzaktan çalışma ulaşım ihtiyacını azaltabilir. Ancak ekip iletişimi dikkatle yönetilmelidir.",
+            "expected_tool": "summarize",
+            "rank": 1,
+            "ranked_tools": [
+                [
+                    "summarize",
+                    0.22730235507784605
+                ],
+                [
+                    "extract_information",
+                    0.17528702677340302
+                ],
+                [
+                    "no_tool",
+                    0.109406111519686
+                ],
+                [
+                    "translate",
+                    0.06514343121572101
+                ],
+                [
+                    "calculate",
+                    0.05522027349870582
+                ],
+                [
+                    "search_web",
+                    0.05084800466342028
+                ],
+                [
+                    "get_weather",
+                    0.024269185707119213
+                ],
+                [
+                    "get_current_time",
+                    0.021855327308248775
+                ],
+                [
+                    "convert_unit",
+                    0.017899131786935363
+                ],
+                [
+                    "convert_currency",
+                    0.011015551367879106
+                ],
+                [
+                    "send_email",
+                    0.0069295401358676085
+                ]
+            ]
+        },
+        {
+            "id": "TS_0369",
+            "query": "Bu metindeki temel noktaları kısaca aktar: Şehirlerde yeşil alanlar sıcaklık artışını sınırlayabilir. Parklar sosyal yaşamı destekler.",
+            "expected_tool": "summarize",
+            "rank": 3,
+            "ranked_tools": [
+                [
+                    "get_weather",
+                    0.23962704477686153
+                ],
+                [
+                    "extract_information",
+                    0.1986442315092284
+                ],
+                [
+                    "summarize",
+                    0.1582629990985935
+                ],
+                [
+                    "search_web",
+                    0.06056220713086587
+                ],
+                [
+                    "translate",
+                    0.050149670026466135
+                ],
+                [
+                    "convert_currency",
+                    0.048800428112532795
+                ],
+                [
+                    "no_tool",
+                    0.047610938709233726
+                ],
+                [
+                    "get_current_time",
+                    0.03327664449905424
+                ],
+                [
+                    "send_email",
+                    0.02630098040695769
+                ],
+                [
+                    "calculate",
+                    0.02478713171031339
+                ],
+                [
+                    "convert_unit",
+                    0.01244885262095204
+                ]
+            ]
+        },
+        {
+            "id": "TS_0370",
+            "query": "Bu metindeki temel noktaları kısaca aktar: Veri güvenliği düzenli yedekleme gerektirir. Erişim yetkileri kontrol edilmelidir.",
+            "expected_tool": "summarize",
+            "rank": 2,
+            "ranked_tools": [
+                [
+                    "search_web",
+                    0.1924898195783507
+                ],
+                [
+                    "summarize",
+                    0.18424744342114055
+                ],
+                [
+                    "extract_information",
+                    0.12730158364509206
+                ],
+                [
+                    "no_tool",
+                    0.0926696416186475
+                ],
+                [
+                    "get_weather",
+                    0.06287411936068261
+                ],
+                [
+                    "translate",
+                    0.06187165814877861
+                ],
+                [
+                    "get_current_time",
+                    0.04154016079120564
+                ],
+                [
+                    "convert_unit",
+                    0.02906035756034188
+                ],
+                [
+                    "convert_currency",
+                    0.012352129629545874
+                ],
+                [
+                    "send_email",
+                    0.0065720592119903705
+                ],
+                [
+                    "calculate",
+                    0.006257952986782545
+                ]
+            ]
+        },
+        {
+            "id": "TS_0411",
+            "query": "Şu metinden meslek bilgisini çıkar: Selin, Eskişehir'de çalışan bir eczacıdır.",
+            "expected_tool": "extract_information",
+            "rank": 1,
+            "ranked_tools": [
+                [
+                    "extract_information",
+                    0.417906973920704
+                ],
+                [
+                    "get_weather",
+                    0.08746279568205949
+                ],
+                [
+                    "summarize",
+                    0.07230788222582685
+                ],
+                [
+                    "translate",
+                    0.06954432260156143
+                ],
+                [
+                    "get_current_time",
+                    0.050388489165230144
+                ],
+                [
+                    "search_web",
+                    0.025128027251268788
+                ],
+                [
+                    "convert_currency",
+                    0.02345465982704812
+                ],
+                [
+                    "no_tool",
+                    0.019569925606878952
+                ],
+                [
+                    "convert_unit",
+                    0.019240916570643564
+                ],
+                [
+                    "send_email",
+                    0.013747894349170016
+                ],
+                [
+                    "calculate",
+                    0.008799874501745476
+                ]
+            ]
+        },
+        {
+            "id": "TS_0412",
+            "query": "Şu metinden meslek bilgisini çıkar: Kerem, Samsun'da yaşayan bir pilot.",
+            "expected_tool": "extract_information",
+            "rank": 1,
+            "ranked_tools": [
+                [
+                    "extract_information",
+                    0.40510013195296174
+                ],
+                [
+                    "get_weather",
+                    0.24365722529543668
+                ],
+                [
+                    "translate",
+                    0.06569935592351686
+                ],
+                [
+                    "summarize",
+                    0.06453109615539637
+                ],
+                [
+                    "search_web",
+                    0.03493470600432462
+                ],
+                [
+                    "get_current_time",
+                    0.02776943586346753
+                ],
+                [
+                    "convert_unit",
+                    0.026482169610252695
+                ],
+                [
+                    "convert_currency",
+                    0.022863168666975887
+                ],
+                [
+                    "no_tool",
+                    0.019021204090236943
+                ],
+                [
+                    "send_email",
+                    0.005667062124194004
+                ],
+                [
+                    "calculate",
+                    0.00488229778415839
+                ]
+            ]
+        },
+        {
+            "id": "TS_0413",
+            "query": "Şu metinden meslek bilgisini çıkar: Ece, Muğla'da çalışan bir tasarımcıdır.",
+            "expected_tool": "extract_information",
+            "rank": 1,
+            "ranked_tools": [
+                [
+                    "extract_information",
+                    0.47309307642705833
+                ],
+                [
+                    "summarize",
+                    0.11557664595127168
+                ],
+                [
+                    "translate",
+                    0.0653652526438768
+                ],
+                [
+                    "get_weather",
+                    0.04424144289748405
+                ],
+                [
+                    "get_current_time",
+                    0.023785846455768117
+                ],
+                [
+                    "no_tool",
+                    0.019315750353310693
+                ],
+                [
+                    "convert_unit",
+                    0.01899101450425502
+                ],
+                [
+                    "convert_currency",
+                    0.014530975247161347
+                ],
+                [
+                    "search_web",
+                    0.014227540756529457
+                ],
+                [
+                    "send_email",
+                    0.012463830755590679
+                ],
+                [
+                    "calculate",
+                    0.008685581255170036
+                ]
+            ]
+        },
+        {
+            "id": "TS_0414",
+            "query": "Şu metinden meslek bilgisini çıkar: Burak, Adana'da yaşayan bir veteriner.",
+            "expected_tool": "extract_information",
+            "rank": 1,
+            "ranked_tools": [
+                [
+                    "extract_information",
+                    0.4693606917328619
+                ],
+                [
+                    "summarize",
+                    0.08809402417628126
+                ],
+                [
+                    "translate",
+                    0.07040289303523443
+                ],
+                [
+                    "search_web",
+                    0.06837545716226381
+                ],
+                [
+                    "get_weather",
+                    0.04738062417801241
+                ],
+                [
+                    "get_current_time",
+                    0.03271368573210008
+                ],
+                [
+                    "no_tool",
+                    0.026241089031114464
+                ],
+                [
+                    "convert_currency",
+                    0.025039522240255768
+                ],
+                [
+                    "convert_unit",
+                    0.020454634667413006
+                ],
+                [
+                    "send_email",
+                    0.019359633941595074
+                ],
+                [
+                    "calculate",
+                    0.0
+                ]
+            ]
+        },
+        {
+            "id": "TS_0415",
+            "query": "Şu metinden meslek bilgisini çıkar: Aslı, Trabzon'da çalışan bir hemşiredir.",
+            "expected_tool": "extract_information",
+            "rank": 1,
+            "ranked_tools": [
+                [
+                    "extract_information",
+                    0.41407180151508555
+                ],
+                [
+                    "get_weather",
+                    0.19951390676352515
+                ],
+                [
+                    "summarize",
+                    0.07056995554894281
+                ],
+                [
+                    "convert_unit",
+                    0.06747824653985712
+                ],
+                [
+                    "translate",
+                    0.0670452701285249
+                ],
+                [
+                    "no_tool",
+                    0.03359172381610348
+                ],
+                [
+                    "get_current_time",
+                    0.022197020973598134
+                ],
+                [
+                    "convert_currency",
+                    0.013560348290647358
+                ],
+                [
+                    "search_web",
+                    0.009070372734632763
+                ],
+                [
+                    "calculate",
+                    0.008105409645497276
+                ],
+                [
+                    "send_email",
+                    0.005370412353626889
+                ]
+            ]
+        },
+        {
+            "id": "TS_0416",
+            "query": "Bu metindeki kişi ve şehir bilgilerini listele: Selin, Eskişehir'de çalışan bir eczacıdır.",
+            "expected_tool": "extract_information",
+            "rank": 1,
+            "ranked_tools": [
+                [
+                    "extract_information",
+                    0.47429160049463415
+                ],
+                [
+                    "search_web",
+                    0.11065181293896348
+                ],
+                [
+                    "summarize",
+                    0.09298010348927901
+                ],
+                [
+                    "get_weather",
+                    0.08774955002263209
+                ],
+                [
+                    "get_current_time",
+                    0.07481273788125531
+                ],
+                [
+                    "translate",
+                    0.06537536399789733
+                ],
+                [
+                    "no_tool",
+                    0.03621896176392501
+                ],
+                [
+                    "convert_currency",
+                    0.026273025536715424
+                ],
+                [
+                    "convert_unit",
+                    0.02083597685281232
+                ],
+                [
+                    "calculate",
+                    0.015451646398320848
+                ],
+                [
+                    "send_email",
+                    0.010033014774024799
+                ]
+            ]
+        },
+        {
+            "id": "TS_0417",
+            "query": "Bu metindeki kişi ve şehir bilgilerini listele: Kerem, Samsun'da yaşayan bir pilot.",
+            "expected_tool": "extract_information",
+            "rank": 1,
+            "ranked_tools": [
+                [
+                    "extract_information",
+                    0.45246609555274536
+                ],
+                [
+                    "get_weather",
+                    0.2326456187556243
+                ],
+                [
+                    "search_web",
+                    0.09669196470594985
+                ],
+                [
+                    "summarize",
+                    0.09091640562955182
+                ],
+                [
+                    "translate",
+                    0.0624258531847709
+                ],
+                [
+                    "get_current_time",
+                    0.05716958602985852
+                ],
+                [
+                    "no_tool",
+                    0.0362913016235856
+                ],
+                [
+                    "convert_unit",
+                    0.02830670627008628
+                ],
+                [
+                    "convert_currency",
+                    0.021829912963974088
+                ],
+                [
+                    "calculate",
+                    0.01197756720077249
+                ],
+                [
+                    "send_email",
+                    0.0027054752281839454
+                ]
+            ]
+        },
+        {
+            "id": "TS_0418",
+            "query": "Bu metindeki kişi ve şehir bilgilerini listele: Ece, Muğla'da çalışan bir tasarımcıdır.",
+            "expected_tool": "extract_information",
+            "rank": 1,
+            "ranked_tools": [
+                [
+                    "extract_information",
+                    0.5183416583981011
+                ],
+                [
+                    "summarize",
+                    0.11603456732911584
+                ],
+                [
+                    "search_web",
+                    0.10245020934483648
+                ],
+                [
+                    "translate",
+                    0.06336578027337951
+                ],
+                [
+                    "get_current_time",
+                    0.053818009845038324
+                ],
+                [
+                    "get_weather",
+                    0.04222421543308642
+                ],
+                [
+                    "no_tool",
+                    0.03683772871647466
+                ],
+                [
+                    "convert_unit",
+                    0.021191939952600863
+                ],
+                [
+                    "convert_currency",
+                    0.016286681108463805
+                ],
+                [
+                    "calculate",
+                    0.015715623268118553
+                ],
+                [
+                    "send_email",
+                    0.009149320694172826
+                ]
+            ]
+        },
+        {
+            "id": "TS_0419",
+            "query": "Bu metindeki kişi ve şehir bilgilerini listele: Burak, Adana'da yaşayan bir veteriner.",
+            "expected_tool": "extract_information",
+            "rank": 1,
+            "ranked_tools": [
+                [
+                    "extract_information",
+                    0.5050646581885214
+                ],
+                [
+                    "search_web",
+                    0.12303597574853273
+                ],
+                [
+                    "summarize",
+                    0.10945122447128754
+                ],
+                [
+                    "translate",
+                    0.06693236100313336
+                ],
+                [
+                    "get_current_time",
+                    0.06145005883486571
+                ],
+                [
+                    "get_weather",
+                    0.04434767741146841
+                ],
+                [
+                    "no_tool",
+                    0.03891116224481195
+                ],
+                [
+                    "convert_currency",
+                    0.028324530222823545
+                ],
+                [
+                    "convert_unit",
+                    0.02238474093027304
+                ],
+                [
+                    "send_email",
+                    0.01521959474063933
+                ],
+                [
+                    "calculate",
+                    0.00784404942884816
+                ]
+            ]
+        },
+        {
+            "id": "TS_0420",
+            "query": "Bu metindeki kişi ve şehir bilgilerini listele: Aslı, Trabzon'da çalışan bir hemşiredir.",
+            "expected_tool": "extract_information",
+            "rank": 1,
+            "ranked_tools": [
+                [
+                    "extract_information",
+                    0.4591692248983601
+                ],
+                [
+                    "get_weather",
+                    0.18777964947441825
+                ],
+                [
+                    "summarize",
+                    0.09557992755724852
+                ],
+                [
+                    "search_web",
+                    0.09204595728626797
+                ],
+                [
+                    "convert_unit",
+                    0.0675969969176521
+                ],
+                [
+                    "translate",
+                    0.06522547217982887
+                ],
+                [
+                    "no_tool",
+                    0.05190514270435101
+                ],
+                [
+                    "get_current_time",
+                    0.05047213398828708
+                ],
+                [
+                    "convert_currency",
+                    0.015274135061809135
+                ],
+                [
+                    "calculate",
+                    0.014738579995466884
+                ],
+                [
+                    "send_email",
+                    0.002575478304218921
+                ]
+            ]
+        },
+        {
+            "id": "TS_0461",
+            "query": "kullanici1@example.com adresine görüşme talebimi ilet.",
+            "expected_tool": "send_email",
+            "rank": 1,
+            "ranked_tools": [
+                [
+                    "send_email",
+                    0.6359866587475774
+                ],
+                [
+                    "summarize",
+                    0.059388639120361325
+                ],
+                [
+                    "calculate",
+                    0.03678719037368888
+                ],
+                [
+                    "no_tool",
+                    0.032572029597292704
+                ],
+                [
+                    "convert_currency",
+                    0.02300645184605999
+                ],
+                [
+                    "translate",
+                    0.02012303561853316
+                ],
+                [
+                    "get_weather",
+                    0.014488464116099218
+                ],
+                [
+                    "extract_information",
+                    0.013621831337684208
+                ],
+                [
+                    "search_web",
+                    0.00959604171113788
+                ],
+                [
+                    "get_current_time",
+                    0.006037445192856036
+                ],
+                [
+                    "convert_unit",
+                    0.0
+                ]
+            ]
+        },
+        {
+            "id": "TS_0462",
+            "query": "kullanici2@example.com adresine görüşme talebimi ilet.",
+            "expected_tool": "send_email",
+            "rank": 1,
+            "ranked_tools": [
+                [
+                    "send_email",
+                    0.6359866587475776
+                ],
+                [
+                    "summarize",
+                    0.059388639120361325
+                ],
+                [
+                    "calculate",
+                    0.03678719037368888
+                ],
+                [
+                    "no_tool",
+                    0.032572029597292704
+                ],
+                [
+                    "convert_currency",
+                    0.02300645184605999
+                ],
+                [
+                    "translate",
+                    0.02012303561853316
+                ],
+                [
+                    "get_weather",
+                    0.014488464116099218
+                ],
+                [
+                    "extract_information",
+                    0.013621831337684208
+                ],
+                [
+                    "search_web",
+                    0.00959604171113788
+                ],
+                [
+                    "get_current_time",
+                    0.006037445192856036
+                ],
+                [
+                    "convert_unit",
+                    0.0
+                ]
+            ]
+        },
+        {
+            "id": "TS_0463",
+            "query": "kullanici3@example.com adresine görüşme talebimi ilet.",
+            "expected_tool": "send_email",
+            "rank": 1,
+            "ranked_tools": [
+                [
+                    "send_email",
+                    0.6359866587475776
+                ],
+                [
+                    "summarize",
+                    0.059388639120361325
+                ],
+                [
+                    "calculate",
+                    0.03678719037368888
+                ],
+                [
+                    "no_tool",
+                    0.032572029597292704
+                ],
+                [
+                    "convert_currency",
+                    0.02300645184605999
+                ],
+                [
+                    "translate",
+                    0.02012303561853316
+                ],
+                [
+                    "get_weather",
+                    0.014488464116099218
+                ],
+                [
+                    "extract_information",
+                    0.013621831337684208
+                ],
+                [
+                    "search_web",
+                    0.00959604171113788
+                ],
+                [
+                    "get_current_time",
+                    0.006037445192856036
+                ],
+                [
+                    "convert_unit",
+                    0.0
+                ]
+            ]
+        },
+        {
+            "id": "TS_0464",
+            "query": "kullanici4@example.com adresine görüşme talebimi ilet.",
+            "expected_tool": "send_email",
+            "rank": 1,
+            "ranked_tools": [
+                [
+                    "send_email",
+                    0.6359866587475776
+                ],
+                [
+                    "summarize",
+                    0.059388639120361325
+                ],
+                [
+                    "calculate",
+                    0.03678719037368888
+                ],
+                [
+                    "no_tool",
+                    0.032572029597292704
+                ],
+                [
+                    "convert_currency",
+                    0.02300645184605999
+                ],
+                [
+                    "translate",
+                    0.02012303561853316
+                ],
+                [
+                    "get_weather",
+                    0.014488464116099218
+                ],
+                [
+                    "extract_information",
+                    0.013621831337684208
+                ],
+                [
+                    "search_web",
+                    0.00959604171113788
+                ],
+                [
+                    "get_current_time",
+                    0.006037445192856036
+                ],
+                [
+                    "convert_unit",
+                    0.0
+                ]
+            ]
+        },
+        {
+            "id": "TS_0465",
+            "query": "kullanici5@example.com adresine görüşme talebimi ilet.",
+            "expected_tool": "send_email",
+            "rank": 1,
+            "ranked_tools": [
+                [
+                    "send_email",
+                    0.6359866587475776
+                ],
+                [
+                    "summarize",
+                    0.059388639120361325
+                ],
+                [
+                    "calculate",
+                    0.03678719037368888
+                ],
+                [
+                    "no_tool",
+                    0.032572029597292704
+                ],
+                [
+                    "convert_currency",
+                    0.02300645184605999
+                ],
+                [
+                    "translate",
+                    0.02012303561853316
+                ],
+                [
+                    "get_weather",
+                    0.014488464116099218
+                ],
+                [
+                    "extract_information",
+                    0.013621831337684208
+                ],
+                [
+                    "search_web",
+                    0.00959604171113788
+                ],
+                [
+                    "get_current_time",
+                    0.006037445192856036
+                ],
+                [
+                    "convert_unit",
+                    0.0
+                ]
+            ]
+        },
+        {
+            "id": "TS_0466",
+            "query": "kullanici1@example.com adresine başvurumu e-posta ile gönder.",
+            "expected_tool": "send_email",
+            "rank": 1,
+            "ranked_tools": [
+                [
+                    "send_email",
+                    0.7307681423042737
+                ],
+                [
+                    "calculate",
+                    0.06666473376114607
+                ],
+                [
+                    "translate",
+                    0.06216840791267035
+                ],
+                [
+                    "get_weather",
+                    0.03669565353631734
+                ],
+                [
+                    "summarize",
+                    0.02980359753082992
+                ],
+                [
+                    "get_current_time",
+                    0.02528289305348077
+                ],
+                [
+                    "no_tool",
+                    0.022726675567644766
+                ],
+                [
+                    "convert_currency",
+                    0.013528650566114589
+                ],
+                [
+                    "extract_information",
+                    0.006293159387940805
+                ],
+                [
+                    "convert_unit",
+                    0.005840078761098663
+                ],
+                [
+                    "search_web",
+                    0.0035381427533009257
+                ]
+            ]
+        },
+        {
+            "id": "TS_0467",
+            "query": "kullanici2@example.com adresine başvurumu e-posta ile gönder.",
+            "expected_tool": "send_email",
+            "rank": 1,
+            "ranked_tools": [
+                [
+                    "send_email",
+                    0.7307681423042738
+                ],
+                [
+                    "calculate",
+                    0.06666473376114607
+                ],
+                [
+                    "translate",
+                    0.06216840791267035
+                ],
+                [
+                    "get_weather",
+                    0.03669565353631734
+                ],
+                [
+                    "summarize",
+                    0.02980359753082992
+                ],
+                [
+                    "get_current_time",
+                    0.02528289305348077
+                ],
+                [
+                    "no_tool",
+                    0.022726675567644766
+                ],
+                [
+                    "convert_currency",
+                    0.013528650566114589
+                ],
+                [
+                    "extract_information",
+                    0.006293159387940805
+                ],
+                [
+                    "convert_unit",
+                    0.005840078761098663
+                ],
+                [
+                    "search_web",
+                    0.0035381427533009257
+                ]
+            ]
+        },
+        {
+            "id": "TS_0468",
+            "query": "kullanici3@example.com adresine başvurumu e-posta ile gönder.",
+            "expected_tool": "send_email",
+            "rank": 1,
+            "ranked_tools": [
+                [
+                    "send_email",
+                    0.7307681423042738
+                ],
+                [
+                    "calculate",
+                    0.06666473376114607
+                ],
+                [
+                    "translate",
+                    0.06216840791267035
+                ],
+                [
+                    "get_weather",
+                    0.03669565353631734
+                ],
+                [
+                    "summarize",
+                    0.02980359753082992
+                ],
+                [
+                    "get_current_time",
+                    0.02528289305348077
+                ],
+                [
+                    "no_tool",
+                    0.022726675567644766
+                ],
+                [
+                    "convert_currency",
+                    0.013528650566114589
+                ],
+                [
+                    "extract_information",
+                    0.006293159387940805
+                ],
+                [
+                    "convert_unit",
+                    0.005840078761098663
+                ],
+                [
+                    "search_web",
+                    0.0035381427533009257
+                ]
+            ]
+        },
+        {
+            "id": "TS_0469",
+            "query": "kullanici4@example.com adresine başvurumu e-posta ile gönder.",
+            "expected_tool": "send_email",
+            "rank": 1,
+            "ranked_tools": [
+                [
+                    "send_email",
+                    0.7307681423042738
+                ],
+                [
+                    "calculate",
+                    0.06666473376114607
+                ],
+                [
+                    "translate",
+                    0.06216840791267035
+                ],
+                [
+                    "get_weather",
+                    0.03669565353631734
+                ],
+                [
+                    "summarize",
+                    0.02980359753082992
+                ],
+                [
+                    "get_current_time",
+                    0.02528289305348077
+                ],
+                [
+                    "no_tool",
+                    0.022726675567644766
+                ],
+                [
+                    "convert_currency",
+                    0.013528650566114589
+                ],
+                [
+                    "extract_information",
+                    0.006293159387940805
+                ],
+                [
+                    "convert_unit",
+                    0.005840078761098663
+                ],
+                [
+                    "search_web",
+                    0.0035381427533009257
+                ]
+            ]
+        },
+        {
+            "id": "TS_0470",
+            "query": "kullanici5@example.com adresine başvurumu e-posta ile gönder.",
+            "expected_tool": "send_email",
+            "rank": 1,
+            "ranked_tools": [
+                [
+                    "send_email",
+                    0.7307681423042738
+                ],
+                [
+                    "calculate",
+                    0.06666473376114607
+                ],
+                [
+                    "translate",
+                    0.06216840791267035
+                ],
+                [
+                    "get_weather",
+                    0.03669565353631734
+                ],
+                [
+                    "summarize",
+                    0.02980359753082992
+                ],
+                [
+                    "get_current_time",
+                    0.02528289305348077
+                ],
+                [
+                    "no_tool",
+                    0.022726675567644766
+                ],
+                [
+                    "convert_currency",
+                    0.013528650566114589
+                ],
+                [
+                    "extract_information",
+                    0.006293159387940805
+                ],
+                [
+                    "convert_unit",
+                    0.005840078761098663
+                ],
+                [
+                    "search_web",
+                    0.0035381427533009257
+                ]
+            ]
+        },
+        {
+            "id": "TS_0511",
+            "query": "fotosentez nasıl çalışır?",
+            "expected_tool": "no_tool",
+            "rank": 11,
+            "ranked_tools": [
+                [
+                    "get_weather",
+                    0.25513465596024054
+                ],
+                [
+                    "extract_information",
+                    0.12934496748474397
+                ],
+                [
+                    "calculate",
+                    0.02050828661143405
+                ],
+                [
+                    "send_email",
+                    0.009418625608275973
+                ],
+                [
+                    "summarize",
+                    0.005779187695716945
+                ],
+                [
+                    "search_web",
+                    0.0
+                ],
+                [
+                    "translate",
+                    0.0
+                ],
+                [
+                    "get_current_time",
+                    0.0
+                ],
+                [
+                    "convert_currency",
+                    0.0
+                ],
+                [
+                    "convert_unit",
+                    0.0
+                ],
+                [
+                    "no_tool",
+                    0.0
+                ]
+            ]
+        },
+        {
+            "id": "TS_0512",
+            "query": "yer çekimi nasıl çalışır?",
+            "expected_tool": "no_tool",
+            "rank": 3,
+            "ranked_tools": [
+                [
+                    "get_weather",
+                    0.22115097778809967
+                ],
+                [
+                    "extract_information",
+                    0.11394088685000402
+                ],
+                [
+                    "no_tool",
+                    0.08049913708199627
+                ],
+                [
+                    "summarize",
+                    0.033352267852056694
+                ],
+                [
+                    "search_web",
+                    0.019517937657959034
+                ],
+                [
+                    "calculate",
+                    0.01777660357354205
+                ],
+                [
+                    "get_current_time",
+                    0.01666639719771291
+                ],
+                [
+                    "convert_currency",
+                    0.010677788974731074
+                ],
+                [
+                    "translate",
+                    0.009129846222675252
+                ],
+                [
+                    "send_email",
+                    0.008164074201722191
+                ],
+                [
+                    "convert_unit",
+                    0.0
+                ]
+            ]
+        },
+        {
+            "id": "TS_0513",
+            "query": "asal sayı nasıl çalışır?",
+            "expected_tool": "no_tool",
+            "rank": 4,
+            "ranked_tools": [
+                [
+                    "get_weather",
+                    0.21483718705220972
+                ],
+                [
+                    "extract_information",
+                    0.10891546218680828
+                ],
+                [
+                    "calculate",
+                    0.09105678134573729
+                ],
+                [
+                    "no_tool",
+                    0.03585280826907226
+                ],
+                [
+                    "get_current_time",
+                    0.033901845836364526
+                ],
+                [
+                    "summarize",
+                    0.016357831496121064
+                ],
+                [
+                    "search_web",
+                    0.009914312083124769
+                ],
+                [
+                    "send_email",
+                    0.007930992455588825
+                ],
+                [
+                    "translate",
+                    0.0
+                ],
+                [
+                    "convert_currency",
+                    0.0
+                ],
+                [
+                    "convert_unit",
+                    0.0
+                ]
+            ]
+        },
+        {
+            "id": "TS_0514",
+            "query": "hücre bölünmesi nasıl çalışır?",
+            "expected_tool": "no_tool",
+            "rank": 1,
+            "ranked_tools": [
+                [
+                    "no_tool",
+                    0.274063157953403
+                ],
+                [
+                    "get_weather",
+                    0.20143960808816364
+                ],
+                [
+                    "extract_information",
+                    0.10212332566205143
+                ],
+                [
+                    "calculate",
+                    0.028437110555609033
+                ],
+                [
+                    "translate",
+                    0.019123114602725907
+                ],
+                [
+                    "convert_unit",
+                    0.016545865855915755
+                ],
+                [
+                    "send_email",
+                    0.012556981327179133
+                ],
+                [
+                    "convert_currency",
+                    0.010277121942753807
+                ],
+                [
+                    "summarize",
+                    0.006369637510598617
+                ],
+                [
+                    "search_web",
+                    0.0
+                ],
+                [
+                    "get_current_time",
+                    0.0
+                ]
+            ]
+        },
+        {
+            "id": "TS_0515",
+            "query": "ekosistem nasıl çalışır?",
+            "expected_tool": "no_tool",
+            "rank": 2,
+            "ranked_tools": [
+                [
+                    "get_weather",
+                    0.21268710666915527
+                ],
+                [
+                    "no_tool",
+                    0.21108732990169612
+                ],
+                [
+                    "extract_information",
+                    0.11571756700862179
+                ],
+                [
+                    "calculate",
+                    0.017096258937113664
+                ],
+                [
+                    "summarize",
+                    0.010061118522315473
+                ],
+                [
+                    "get_current_time",
+                    0.009845244851828592
+                ],
+                [
+                    "translate",
+                    0.009105780892052308
+                ],
+                [
+                    "convert_currency",
+                    0.008299809649132192
+                ],
+                [
+                    "send_email",
+                    0.007851619459084405
+                ],
+                [
+                    "search_web",
+                    0.0
+                ],
+                [
+                    "convert_unit",
+                    0.0
+                ]
+            ]
+        },
+        {
+            "id": "TS_0516",
+            "query": "fotosentez hakkında temel bilgi ver.",
+            "expected_tool": "no_tool",
+            "rank": 6,
+            "ranked_tools": [
+                [
+                    "search_web",
+                    0.29242574792010545
+                ],
+                [
+                    "translate",
+                    0.11649056371650261
+                ],
+                [
+                    "extract_information",
+                    0.0851478957868877
+                ],
+                [
+                    "summarize",
+                    0.036824798349966346
+                ],
+                [
+                    "get_weather",
+                    0.034615862281399117
+                ],
+                [
+                    "no_tool",
+                    0.026456790320391683
+                ],
+                [
+                    "get_current_time",
+                    0.02530977416543924
+                ],
+                [
+                    "send_email",
+                    0.01550304963022451
+                ],
+                [
+                    "convert_currency",
+                    0.0059041163574834014
+                ],
+                [
+                    "calculate",
+                    0.0
+                ],
+                [
+                    "convert_unit",
+                    0.0
+                ]
+            ]
+        },
+        {
+            "id": "TS_0517",
+            "query": "yer çekimi hakkında temel bilgi ver.",
+            "expected_tool": "no_tool",
+            "rank": 6,
+            "ranked_tools": [
+                [
+                    "search_web",
+                    0.31000455338777994
+                ],
+                [
+                    "translate",
+                    0.11063464389718561
+                ],
+                [
+                    "extract_information",
+                    0.0819496646417286
+                ],
+                [
+                    "summarize",
+                    0.06095075215991175
+                ],
+                [
+                    "get_weather",
+                    0.05686746472117951
+                ],
+                [
+                    "no_tool",
+                    0.042244256742882215
+                ],
+                [
+                    "get_current_time",
+                    0.03709528983123631
+                ],
+                [
+                    "convert_currency",
+                    0.014571787842246223
+                ],
+                [
+                    "send_email",
+                    0.013823706133911401
+                ],
+                [
+                    "calculate",
+                    0.0
+                ],
+                [
+                    "convert_unit",
+                    0.0
+                ]
+            ]
+        },
+        {
+            "id": "TS_0518",
+            "query": "asal sayı hakkında temel bilgi ver.",
+            "expected_tool": "no_tool",
+            "rank": 9,
+            "ranked_tools": [
+                [
+                    "search_web",
+                    0.26292833865056936
+                ],
+                [
+                    "translate",
+                    0.10202761056330774
+                ],
+                [
+                    "extract_information",
+                    0.0745763096551913
+                ],
+                [
+                    "calculate",
+                    0.06701457661038611
+                ],
+                [
+                    "get_current_time",
+                    0.05204609529713001
+                ],
+                [
+                    "get_weather",
+                    0.04298247290948268
+                ],
+                [
+                    "send_email",
+                    0.03467219509768807
+                ],
+                [
+                    "summarize",
+                    0.03318236736935035
+                ],
+                [
+                    "no_tool",
+                    0.02317203225261424
+                ],
+                [
+                    "convert_currency",
+                    0.005171087384449107
+                ],
+                [
+                    "convert_unit",
+                    0.0
+                ]
+            ]
+        },
+        {
+            "id": "TS_0519",
+            "query": "hücre bölünmesi hakkında temel bilgi ver.",
+            "expected_tool": "no_tool",
+            "rank": 2,
+            "ranked_tools": [
+                [
+                    "search_web",
+                    0.29248248424886314
+                ],
+                [
+                    "no_tool",
+                    0.17079689911111612
+                ],
+                [
+                    "translate",
+                    0.10919721455698161
+                ],
+                [
+                    "extract_information",
+                    0.07163298773813333
+                ],
+                [
+                    "get_weather",
+                    0.0536532033894984
+                ],
+                [
+                    "summarize",
+                    0.03097986514269903
+                ],
+                [
+                    "get_current_time",
+                    0.021292537245847322
+                ],
+                [
+                    "send_email",
+                    0.01766546699506988
+                ],
+                [
+                    "convert_unit",
+                    0.014938403744024326
+                ],
+                [
+                    "convert_currency",
+                    0.01334219251863034
+                ],
+                [
+                    "calculate",
+                    0.011055330321365889
+                ]
+            ]
+        },
+        {
+            "id": "TS_0520",
+            "query": "ekosistem hakkında temel bilgi ver.",
+            "expected_tool": "no_tool",
+            "rank": 2,
+            "ranked_tools": [
+                [
+                    "search_web",
+                    0.2989069588957428
+                ],
+                [
+                    "no_tool",
+                    0.19221832039985204
+                ],
+                [
+                    "translate",
+                    0.10378368566609861
+                ],
+                [
+                    "extract_information",
+                    0.07699658180066149
+                ],
+                [
+                    "get_weather",
+                    0.03531862825050655
+                ],
+                [
+                    "summarize",
+                    0.030393122531620936
+                ],
+                [
+                    "get_current_time",
+                    0.02914851962994436
+                ],
+                [
+                    "send_email",
+                    0.012795347378341983
+                ],
+                [
+                    "convert_currency",
+                    0.0115441799546179
+                ],
+                [
+                    "calculate",
+                    0.0
+                ],
+                [
+                    "convert_unit",
+                    0.0
+                ]
+            ]
+        }
+    ]
+}

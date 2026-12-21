@@ -1,0 +1,817 @@
+{
+    "timestamp": "2026-12-12T15:18:04.644085+00:00",
+    "model": "BILGEM-AI/Bilge-9B-base",
+    "precision": "NF4",
+    "gpu": "NVIDIA L4",
+    "torch_version": "2.14.1+cu130",
+    "transformers_version": "5.24.1",
+    "bitsandbytes_version": "0.50.2",
+    "dataset_sha256": "913863fd3d70acfa964329f0c3a3deee8fff415c78399937e657a5152fd156de",
+    "split": "development",
+    "method": "tool_specific_prompt_optimization",
+    "tool": "extract_information",
+    "tool_selection": "oracle",
+    "few_shot_k": 3,
+    "seed": 42,
+    "repetition_penalty": 1.0,
+    "do_sample": false,
+    "max_new_tokens": 256,
+    "json_stopping": true,
+    "sample_count": 10,
+    "optimized_rules": "text: Kullanıcı isteğinde verilen kaynak metni eksiksiz ve değiştirmeden kopyala.\ntext alanına kullanıcının talimatını dahil etme.\nKaynak metin tırnak içinde verilmişse yalnızca tırnakların içindeki metni kullan.\nKaynak metnin noktalama işaretlerini koru.\nfields: Kullanıcının çıkarılmasını istediği alan adlarını bir JSON dizisi olarak yaz.\nBilgileri kendin çıkarma; yalnızca aracın parametrelerini oluştur.",
+    "original_rules": {
+        "date": {
+            "format": "ISO 8601 or relative keyword",
+            "relative_values": [
+                "today",
+                "tomorrow",
+                "yesterday"
+            ]
+        },
+        "currency": {
+            "format": "ISO 4217",
+            "examples": [
+                "TRY",
+                "USD",
+                "EUR",
+                "GBP",
+                "JPY"
+            ]
+        },
+        "language": {
+            "format": "ISO 639-1",
+            "examples": [
+                "tr",
+                "en",
+                "de",
+                "fr",
+                "es"
+            ]
+        },
+        "unit": {
+            "format": "canonical unit symbol",
+            "examples": [
+                "km",
+                "m",
+                "cm",
+                "mm",
+                "kg",
+                "g",
+                "mg",
+                "L",
+                "mL",
+                "h",
+                "min",
+                "s",
+                "°C",
+                "°F"
+            ]
+        },
+        "number": {
+            "format": "JSON number"
+        },
+        "location": {
+            "format": "location name from user request"
+        },
+        "text": {
+            "format": "preserve source content"
+        },
+        "expression": {
+            "format": "arithmetic expression",
+            "operators": [
+                "+",
+                "-",
+                "*",
+                "/",
+                "**"
+            ]
+        },
+        "fields": {
+            "format": "array of requested field names"
+        },
+        "email": {
+            "format": "explicit recipient, subject and body"
+        },
+        "no_tool": {
+            "arguments": {}
+        }
+    },
+    "prompt_lengths": {
+        "original_mean": 590.5,
+        "optimized_mean": 399.5,
+        "reduction_percent": 32.3454699407282
+    },
+    "configurations": [
+        {
+            "method": "original_prompt",
+            "metrics": {
+                "json_valid": 1.0,
+                "schema_valid": 1.0,
+                "arguments_correct": 0.7,
+                "call_correct": 0.7
+            },
+            "mean_latency_seconds": 3.025751753499935,
+            "mean_generated_tokens": 38.2,
+            "peak_vram_gib": 6.596953868865967,
+            "results": [
+                {
+                    "id": "TC_0286",
+                    "query": "Şu kayıttaki ad ve meslek bilgilerini belirle: 'Deniz meslek olarak mühendis unvanıyla çalışıyor.'",
+                    "expected_tool": "extract_information",
+                    "expected_call": {
+                        "tool": "extract_information",
+                        "arguments": {
+                            "text": "Deniz meslek olarak mühendis unvanıyla çalışıyor.",
+                            "fields": [
+                                "ad",
+                                "meslek"
+                            ]
+                        }
+                    },
+                    "response": " {\"tool\": \"extract_information\", \"arguments\": {\"text\": \"Deniz meslek olarak mühendis unvanıyla çalışıyor.\", \"fields\": [\"ad\", \"meslek\"]}}\n\n",
+                    "json_valid": true,
+                    "schema_valid": true,
+                    "arguments_correct": true,
+                    "call_correct": true,
+                    "parsed_output": {
+                        "tool": "extract_information",
+                        "arguments": {
+                            "text": "Deniz meslek olarak mühendis unvanıyla çalışıyor.",
+                            "fields": [
+                                "ad",
+                                "meslek"
+                            ]
+                        }
+                    },
+                    "elapsed_seconds": 2.708491059998778,
+                    "generated_tokens": 34,
+                    "reached_token_limit": false,
+                    "peak_vram_gib": 6.596912860870361
+                },
+                {
+                    "id": "TC_0287",
+                    "query": "Şu kayıttaki ad ve meslek bilgilerini belirle: 'Ece meslek olarak öğretmen unvanıyla çalışıyor.'",
+                    "expected_tool": "extract_information",
+                    "expected_call": {
+                        "tool": "extract_information",
+                        "arguments": {
+                            "text": "Ece meslek olarak öğretmen unvanıyla çalışıyor.",
+                            "fields": [
+                                "ad",
+                                "meslek"
+                            ]
+                        }
+                    },
+                    "response": " {\"tool\": \"extract_information\", \"arguments\": {\"text\": \"Şu kayıttaki ad ve meslek bilgilerini belirle: 'Ece meslek olarak öğretmen unvanıyla çalışıyor.'\", \"fields\": [\"ad\", \"meslek\"]}}\n\n",
+                    "json_valid": true,
+                    "schema_valid": true,
+                    "arguments_correct": false,
+                    "call_correct": false,
+                    "parsed_output": {
+                        "tool": "extract_information",
+                        "arguments": {
+                            "text": "Şu kayıttaki ad ve meslek bilgilerini belirle: 'Ece meslek olarak öğretmen unvanıyla çalışıyor.'",
+                            "fields": [
+                                "ad",
+                                "meslek"
+                            ]
+                        }
+                    },
+                    "elapsed_seconds": 3.576988065000478,
+                    "generated_tokens": 46,
+                    "reached_token_limit": false,
+                    "peak_vram_gib": 6.596912860870361
+                },
+                {
+                    "id": "TC_0288",
+                    "query": "Şu kayıttaki ad ve meslek bilgilerini belirle: 'Burak meslek olarak doktor unvanıyla çalışıyor.'",
+                    "expected_tool": "extract_information",
+                    "expected_call": {
+                        "tool": "extract_information",
+                        "arguments": {
+                            "text": "Burak meslek olarak doktor unvanıyla çalışıyor.",
+                            "fields": [
+                                "ad",
+                                "meslek"
+                            ]
+                        }
+                    },
+                    "response": " {\"tool\": \"extract_information\", \"arguments\": {\"text\": \"Şu kayıttaki ad ve meslek bilgilerini belirle: \\\"Burak meslek olarak doktor unvanıyla çalışıyor.\\\"\", \"fields\": [\"ad\", \"meslek\"]}}\n\n",
+                    "json_valid": true,
+                    "schema_valid": true,
+                    "arguments_correct": false,
+                    "call_correct": false,
+                    "parsed_output": {
+                        "tool": "extract_information",
+                        "arguments": {
+                            "text": "Şu kayıttaki ad ve meslek bilgilerini belirle: \"Burak meslek olarak doktor unvanıyla çalışıyor.\"",
+                            "fields": [
+                                "ad",
+                                "meslek"
+                            ]
+                        }
+                    },
+                    "elapsed_seconds": 3.639340503999847,
+                    "generated_tokens": 47,
+                    "reached_token_limit": false,
+                    "peak_vram_gib": 6.596912860870361
+                },
+                {
+                    "id": "TC_0289",
+                    "query": "Şu kayıttaki ad ve meslek bilgilerini belirle: 'Selin meslek olarak mimar unvanıyla çalışıyor.'",
+                    "expected_tool": "extract_information",
+                    "expected_call": {
+                        "tool": "extract_information",
+                        "arguments": {
+                            "text": "Selin meslek olarak mimar unvanıyla çalışıyor.",
+                            "fields": [
+                                "ad",
+                                "meslek"
+                            ]
+                        }
+                    },
+                    "response": " {\"tool\": \"extract_information\", \"arguments\": {\"text\": \"Selin meslek olarak mimar unvanıyla çalışıyor.\", \"fields\": [\"ad\", \"meslek\"]}}\n\n",
+                    "json_valid": true,
+                    "schema_valid": true,
+                    "arguments_correct": true,
+                    "call_correct": true,
+                    "parsed_output": {
+                        "tool": "extract_information",
+                        "arguments": {
+                            "text": "Selin meslek olarak mimar unvanıyla çalışıyor.",
+                            "fields": [
+                                "ad",
+                                "meslek"
+                            ]
+                        }
+                    },
+                    "elapsed_seconds": 2.7866618309999467,
+                    "generated_tokens": 35,
+                    "reached_token_limit": false,
+                    "peak_vram_gib": 6.596953868865967
+                },
+                {
+                    "id": "TC_0290",
+                    "query": "Şu kayıttaki ad ve meslek bilgilerini belirle: 'Kerem meslek olarak avukat unvanıyla çalışıyor.'",
+                    "expected_tool": "extract_information",
+                    "expected_call": {
+                        "tool": "extract_information",
+                        "arguments": {
+                            "text": "Kerem meslek olarak avukat unvanıyla çalışıyor.",
+                            "fields": [
+                                "ad",
+                                "meslek"
+                            ]
+                        }
+                    },
+                    "response": " {\"tool\": \"extract_information\", \"arguments\": {\"text\": \"Şu kayıttaki ad ve meslek bilgilerini belirle: 'Kerem meslek olarak avukat unvanıyla çalışıyor.'\", \"fields\": [\"ad\", \"meslek\"]}}\n\n",
+                    "json_valid": true,
+                    "schema_valid": true,
+                    "arguments_correct": false,
+                    "call_correct": false,
+                    "parsed_output": {
+                        "tool": "extract_information",
+                        "arguments": {
+                            "text": "Şu kayıttaki ad ve meslek bilgilerini belirle: 'Kerem meslek olarak avukat unvanıyla çalışıyor.'",
+                            "fields": [
+                                "ad",
+                                "meslek"
+                            ]
+                        }
+                    },
+                    "elapsed_seconds": 3.5931612830027007,
+                    "generated_tokens": 46,
+                    "reached_token_limit": false,
+                    "peak_vram_gib": 6.596912860870361
+                },
+                {
+                    "id": "TC_0291",
+                    "query": "'Monitör ürününün satış fiyatı 4500 TL.' açıklamasından urun ve fiyat alanlarını elde et.",
+                    "expected_tool": "extract_information",
+                    "expected_call": {
+                        "tool": "extract_information",
+                        "arguments": {
+                            "text": "Monitör ürününün satış fiyatı 4500 TL.",
+                            "fields": [
+                                "urun",
+                                "fiyat"
+                            ]
+                        }
+                    },
+                    "response": " {\"tool\": \"extract_information\", \"arguments\": {\"text\": \"Monitör ürününün satış fiyatı 4500 TL.\", \"fields\": [\"urun\", \"fiyat\"]}}\n\n",
+                    "json_valid": true,
+                    "schema_valid": true,
+                    "arguments_correct": true,
+                    "call_correct": true,
+                    "parsed_output": {
+                        "tool": "extract_information",
+                        "arguments": {
+                            "text": "Monitör ürününün satış fiyatı 4500 TL.",
+                            "fields": [
+                                "urun",
+                                "fiyat"
+                            ]
+                        }
+                    },
+                    "elapsed_seconds": 2.785635584001284,
+                    "generated_tokens": 35,
+                    "reached_token_limit": false,
+                    "peak_vram_gib": 6.596953868865967
+                },
+                {
+                    "id": "TC_0292",
+                    "query": "'Klavye ürününün satış fiyatı 1200 TL.' açıklamasından urun ve fiyat alanlarını elde et.",
+                    "expected_tool": "extract_information",
+                    "expected_call": {
+                        "tool": "extract_information",
+                        "arguments": {
+                            "text": "Klavye ürününün satış fiyatı 1200 TL.",
+                            "fields": [
+                                "urun",
+                                "fiyat"
+                            ]
+                        }
+                    },
+                    "response": " {\"tool\": \"extract_information\", \"arguments\": {\"text\": \"Klavye ürününün satış fiyatı 1200 TL.\", \"fields\": [\"urun\", \"fiyat\"]}}\n\n",
+                    "json_valid": true,
+                    "schema_valid": true,
+                    "arguments_correct": true,
+                    "call_correct": true,
+                    "parsed_output": {
+                        "tool": "extract_information",
+                        "arguments": {
+                            "text": "Klavye ürününün satış fiyatı 1200 TL.",
+                            "fields": [
+                                "urun",
+                                "fiyat"
+                            ]
+                        }
+                    },
+                    "elapsed_seconds": 2.7975895229974412,
+                    "generated_tokens": 35,
+                    "reached_token_limit": false,
+                    "peak_vram_gib": 6.596953868865967
+                },
+                {
+                    "id": "TC_0293",
+                    "query": "'Kulaklık ürününün satış fiyatı 1800 TL.' açıklamasından urun ve fiyat alanlarını elde et.",
+                    "expected_tool": "extract_information",
+                    "expected_call": {
+                        "tool": "extract_information",
+                        "arguments": {
+                            "text": "Kulaklık ürününün satış fiyatı 1800 TL.",
+                            "fields": [
+                                "urun",
+                                "fiyat"
+                            ]
+                        }
+                    },
+                    "response": " {\"tool\": \"extract_information\", \"arguments\": {\"text\": \"Kulaklık ürününün satış fiyatı 1800 TL.\", \"fields\": [\"urun\", \"fiyat\"]}}\n\n",
+                    "json_valid": true,
+                    "schema_valid": true,
+                    "arguments_correct": true,
+                    "call_correct": true,
+                    "parsed_output": {
+                        "tool": "extract_information",
+                        "arguments": {
+                            "text": "Kulaklık ürününün satış fiyatı 1800 TL.",
+                            "fields": [
+                                "urun",
+                                "fiyat"
+                            ]
+                        }
+                    },
+                    "elapsed_seconds": 2.8119998649999616,
+                    "generated_tokens": 35,
+                    "reached_token_limit": false,
+                    "peak_vram_gib": 6.596953868865967
+                },
+                {
+                    "id": "TC_0294",
+                    "query": "'Tablet ürününün satış fiyatı 9500 TL.' açıklamasından urun ve fiyat alanlarını elde et.",
+                    "expected_tool": "extract_information",
+                    "expected_call": {
+                        "tool": "extract_information",
+                        "arguments": {
+                            "text": "Tablet ürününün satış fiyatı 9500 TL.",
+                            "fields": [
+                                "urun",
+                                "fiyat"
+                            ]
+                        }
+                    },
+                    "response": " {\"tool\": \"extract_information\", \"arguments\": {\"text\": \"Tablet ürününün satış fiyatı 9500 TL.\", \"fields\": [\"urun\", \"fiyat\"]}}\n\n",
+                    "json_valid": true,
+                    "schema_valid": true,
+                    "arguments_correct": true,
+                    "call_correct": true,
+                    "parsed_output": {
+                        "tool": "extract_information",
+                        "arguments": {
+                            "text": "Tablet ürününün satış fiyatı 9500 TL.",
+                            "fields": [
+                                "urun",
+                                "fiyat"
+                            ]
+                        }
+                    },
+                    "elapsed_seconds": 2.75866476200099,
+                    "generated_tokens": 34,
+                    "reached_token_limit": false,
+                    "peak_vram_gib": 6.596912860870361
+                },
+                {
+                    "id": "TC_0295",
+                    "query": "'Yazıcı ürününün satış fiyatı 6200 TL.' açıklamasından urun ve fiyat alanlarını elde et.",
+                    "expected_tool": "extract_information",
+                    "expected_call": {
+                        "tool": "extract_information",
+                        "arguments": {
+                            "text": "Yazıcı ürününün satış fiyatı 6200 TL.",
+                            "fields": [
+                                "urun",
+                                "fiyat"
+                            ]
+                        }
+                    },
+                    "response": " {\"tool\": \"extract_information\", \"arguments\": {\"text\": \"Yazıcı ürününün satış fiyatı 6200 TL.\", \"fields\": [\"urun\", \"fiyat\"]}}\n\n",
+                    "json_valid": true,
+                    "schema_valid": true,
+                    "arguments_correct": true,
+                    "call_correct": true,
+                    "parsed_output": {
+                        "tool": "extract_information",
+                        "arguments": {
+                            "text": "Yazıcı ürününün satış fiyatı 6200 TL.",
+                            "fields": [
+                                "urun",
+                                "fiyat"
+                            ]
+                        }
+                    },
+                    "elapsed_seconds": 2.7989850579979247,
+                    "generated_tokens": 35,
+                    "reached_token_limit": false,
+                    "peak_vram_gib": 6.596953868865967
+                }
+            ]
+        },
+        {
+            "method": "tool_specific_prompt",
+            "metrics": {
+                "json_valid": 0.8,
+                "schema_valid": 0.8,
+                "arguments_correct": 0.4,
+                "call_correct": 0.4
+            },
+            "mean_latency_seconds": 3.1217800492002423,
+            "mean_generated_tokens": 39.6,
+            "peak_vram_gib": 6.552920818328857,
+            "results": [
+                {
+                    "id": "TC_0286",
+                    "query": "Şu kayıttaki ad ve meslek bilgilerini belirle: 'Deniz meslek olarak mühendis unvanıyla çalışıyor.'",
+                    "expected_tool": "extract_information",
+                    "expected_call": {
+                        "tool": "extract_information",
+                        "arguments": {
+                            "text": "Deniz meslek olarak mühendis unvanıyla çalışıyor.",
+                            "fields": [
+                                "ad",
+                                "meslek"
+                            ]
+                        }
+                    },
+                    "response": " {\"tool\": \"extract_information\", \"arguments\": {\"text\": \"Deniz meslek olarak mühendis unvanıyla çalışıyor.\", \"fields\": [\"ad\", \"meslek\"]}}\n",
+                    "json_valid": true,
+                    "schema_valid": true,
+                    "arguments_correct": true,
+                    "call_correct": true,
+                    "parsed_output": {
+                        "tool": "extract_information",
+                        "arguments": {
+                            "text": "Deniz meslek olarak mühendis unvanıyla çalışıyor.",
+                            "fields": [
+                                "ad",
+                                "meslek"
+                            ]
+                        }
+                    },
+                    "elapsed_seconds": 2.7359415179998905,
+                    "generated_tokens": 34,
+                    "reached_token_limit": false,
+                    "peak_vram_gib": 6.552699565887451
+                },
+                {
+                    "id": "TC_0287",
+                    "query": "Şu kayıttaki ad ve meslek bilgilerini belirle: 'Ece meslek olarak öğretmen unvanıyla çalışıyor.'",
+                    "expected_tool": "extract_information",
+                    "expected_call": {
+                        "tool": "extract_information",
+                        "arguments": {
+                            "text": "Ece meslek olarak öğretmen unvanıyla çalışıyor.",
+                            "fields": [
+                                "ad",
+                                "meslek"
+                            ]
+                        }
+                    },
+                    "response": " {\"tool\": \"extract_information\", \"arguments\": {\"text\": \"Şu kayıttaki ad ve meslek bilgilerini belirle: 'Ece meslek olarak öğretmen unvanıyla çalışıyor.'\", \"fields\": [\"ad\", \"meslek\"]}}\n",
+                    "json_valid": true,
+                    "schema_valid": true,
+                    "arguments_correct": false,
+                    "call_correct": false,
+                    "parsed_output": {
+                        "tool": "extract_information",
+                        "arguments": {
+                            "text": "Şu kayıttaki ad ve meslek bilgilerini belirle: 'Ece meslek olarak öğretmen unvanıyla çalışıyor.'",
+                            "fields": [
+                                "ad",
+                                "meslek"
+                            ]
+                        }
+                    },
+                    "elapsed_seconds": 3.6412664410017896,
+                    "generated_tokens": 46,
+                    "reached_token_limit": false,
+                    "peak_vram_gib": 6.552699565887451
+                },
+                {
+                    "id": "TC_0288",
+                    "query": "Şu kayıttaki ad ve meslek bilgilerini belirle: 'Burak meslek olarak doktor unvanıyla çalışıyor.'",
+                    "expected_tool": "extract_information",
+                    "expected_call": {
+                        "tool": "extract_information",
+                        "arguments": {
+                            "text": "Burak meslek olarak doktor unvanıyla çalışıyor.",
+                            "fields": [
+                                "ad",
+                                "meslek"
+                            ]
+                        }
+                    },
+                    "response": " {\"tool\": \"extract_information\", \"arguments\": {\"text\": \"Şu kayıttaki ad ve meslek bilgilerini belirle: \\\"Burak meslek olarak doktor unvanıyla çalışıyor.\\\"\", \"fields\": [\"ad\", \"meslek\"]}}\n",
+                    "json_valid": true,
+                    "schema_valid": true,
+                    "arguments_correct": false,
+                    "call_correct": false,
+                    "parsed_output": {
+                        "tool": "extract_information",
+                        "arguments": {
+                            "text": "Şu kayıttaki ad ve meslek bilgilerini belirle: \"Burak meslek olarak doktor unvanıyla çalışıyor.\"",
+                            "fields": [
+                                "ad",
+                                "meslek"
+                            ]
+                        }
+                    },
+                    "elapsed_seconds": 3.6399996420004754,
+                    "generated_tokens": 47,
+                    "reached_token_limit": false,
+                    "peak_vram_gib": 6.552699565887451
+                },
+                {
+                    "id": "TC_0289",
+                    "query": "Şu kayıttaki ad ve meslek bilgilerini belirle: 'Selin meslek olarak mimar unvanıyla çalışıyor.'",
+                    "expected_tool": "extract_information",
+                    "expected_call": {
+                        "tool": "extract_information",
+                        "arguments": {
+                            "text": "Selin meslek olarak mimar unvanıyla çalışıyor.",
+                            "fields": [
+                                "ad",
+                                "meslek"
+                            ]
+                        }
+                    },
+                    "response": " {\"tool\": \"extract_information\", \"arguments\": {\"text\": \"Şu kayıttaki ad ve meslek bilgilerini belirle: 'Selin meslek olarak mimar unvanıyla çalışıyor.'\", \"fields\": [\"ad\", \"meslek\"]}}\n",
+                    "json_valid": true,
+                    "schema_valid": true,
+                    "arguments_correct": false,
+                    "call_correct": false,
+                    "parsed_output": {
+                        "tool": "extract_information",
+                        "arguments": {
+                            "text": "Şu kayıttaki ad ve meslek bilgilerini belirle: 'Selin meslek olarak mimar unvanıyla çalışıyor.'",
+                            "fields": [
+                                "ad",
+                                "meslek"
+                            ]
+                        }
+                    },
+                    "elapsed_seconds": 3.6491215599999123,
+                    "generated_tokens": 47,
+                    "reached_token_limit": false,
+                    "peak_vram_gib": 6.552920818328857
+                },
+                {
+                    "id": "TC_0290",
+                    "query": "Şu kayıttaki ad ve meslek bilgilerini belirle: 'Kerem meslek olarak avukat unvanıyla çalışıyor.'",
+                    "expected_tool": "extract_information",
+                    "expected_call": {
+                        "tool": "extract_information",
+                        "arguments": {
+                            "text": "Kerem meslek olarak avukat unvanıyla çalışıyor.",
+                            "fields": [
+                                "ad",
+                                "meslek"
+                            ]
+                        }
+                    },
+                    "response": " {\"tool\": \"extract_information\", \"arguments\": {\"text\": \"Şu kayıttaki ad ve meslek bilgilerini belirle: 'Kerem meslek olarak avukat unvanıyla çalışıyor.'\", \"fields\": [\"ad\", \"meslek\"]}}\n\n",
+                    "json_valid": true,
+                    "schema_valid": true,
+                    "arguments_correct": false,
+                    "call_correct": false,
+                    "parsed_output": {
+                        "tool": "extract_information",
+                        "arguments": {
+                            "text": "Şu kayıttaki ad ve meslek bilgilerini belirle: 'Kerem meslek olarak avukat unvanıyla çalışıyor.'",
+                            "fields": [
+                                "ad",
+                                "meslek"
+                            ]
+                        }
+                    },
+                    "elapsed_seconds": 3.56089537400112,
+                    "generated_tokens": 46,
+                    "reached_token_limit": false,
+                    "peak_vram_gib": 6.552699565887451
+                },
+                {
+                    "id": "TC_0291",
+                    "query": "'Monitör ürününün satış fiyatı 4500 TL.' açıklamasından urun ve fiyat alanlarını elde et.",
+                    "expected_tool": "extract_information",
+                    "expected_call": {
+                        "tool": "extract_information",
+                        "arguments": {
+                            "text": "Monitör ürününün satış fiyatı 4500 TL.",
+                            "fields": [
+                                "urun",
+                                "fiyat"
+                            ]
+                        }
+                    },
+                    "response": " {\"tool\": \"extract_information\", \"arguments\": {\"text\": \"Monitör ürününün satış fiyatı 4500 TL.\", \"fields\": [\"urun\", \"fiyat\"]}}\n",
+                    "json_valid": true,
+                    "schema_valid": true,
+                    "arguments_correct": true,
+                    "call_correct": true,
+                    "parsed_output": {
+                        "tool": "extract_information",
+                        "arguments": {
+                            "text": "Monitör ürününün satış fiyatı 4500 TL.",
+                            "fields": [
+                                "urun",
+                                "fiyat"
+                            ]
+                        }
+                    },
+                    "elapsed_seconds": 2.7813793040004384,
+                    "generated_tokens": 35,
+                    "reached_token_limit": false,
+                    "peak_vram_gib": 6.552920818328857
+                },
+                {
+                    "id": "TC_0292",
+                    "query": "'Klavye ürününün satış fiyatı 1200 TL.' açıklamasından urun ve fiyat alanlarını elde et.",
+                    "expected_tool": "extract_information",
+                    "expected_call": {
+                        "tool": "extract_information",
+                        "arguments": {
+                            "text": "Klavye ürününün satış fiyatı 1200 TL.",
+                            "fields": [
+                                "urun",
+                                "fiyat"
+                            ]
+                        }
+                    },
+                    "response": " {\"tool\": \"extract_information\", \"arguments\": {\"text\": \"Klavye ürününün satış fiyatı 1200 TL.\", \"fields\": [\"urun\", \"fiyat\"]}}\n",
+                    "json_valid": true,
+                    "schema_valid": true,
+                    "arguments_correct": true,
+                    "call_correct": true,
+                    "parsed_output": {
+                        "tool": "extract_information",
+                        "arguments": {
+                            "text": "Klavye ürününün satış fiyatı 1200 TL.",
+                            "fields": [
+                                "urun",
+                                "fiyat"
+                            ]
+                        }
+                    },
+                    "elapsed_seconds": 2.8382260580001457,
+                    "generated_tokens": 35,
+                    "reached_token_limit": false,
+                    "peak_vram_gib": 6.552920818328857
+                },
+                {
+                    "id": "TC_0293",
+                    "query": "'Kulaklık ürününün satış fiyatı 1800 TL.' açıklamasından urun ve fiyat alanlarını elde et.",
+                    "expected_tool": "extract_information",
+                    "expected_call": {
+                        "tool": "extract_information",
+                        "arguments": {
+                            "text": "Kulaklık ürününün satış fiyatı 1800 TL.",
+                            "fields": [
+                                "urun",
+                                "fiyat"
+                            ]
+                        }
+                    },
+                    "response": " {\"tool\": \"extract_information\", \"arguments\": {\"text\": \"Kulaklık ürününün satış fiyatı 1800 TL.\", \"fields\": [\"urun\", \"fiyat\"]}",
+                    "json_valid": false,
+                    "schema_valid": false,
+                    "arguments_correct": false,
+                    "call_correct": false,
+                    "parsed_output": null,
+                    "elapsed_seconds": 2.84596097100075,
+                    "generated_tokens": 36,
+                    "reached_token_limit": false,
+                    "peak_vram_gib": 6.552920818328857
+                },
+                {
+                    "id": "TC_0294",
+                    "query": "'Tablet ürününün satış fiyatı 9500 TL.' açıklamasından urun ve fiyat alanlarını elde et.",
+                    "expected_tool": "extract_information",
+                    "expected_call": {
+                        "tool": "extract_information",
+                        "arguments": {
+                            "text": "Tablet ürününün satış fiyatı 9500 TL.",
+                            "fields": [
+                                "urun",
+                                "fiyat"
+                            ]
+                        }
+                    },
+                    "response": " {\"tool\": \"extract_information\", \"arguments\": {\"text\": \"Tablet ürününün satış fiyatı 9500 TL.\", \"fields\": [\"urun\", \"fiyat\"]}",
+                    "json_valid": false,
+                    "schema_valid": false,
+                    "arguments_correct": false,
+                    "call_correct": false,
+                    "parsed_output": null,
+                    "elapsed_seconds": 2.7675685889989836,
+                    "generated_tokens": 35,
+                    "reached_token_limit": false,
+                    "peak_vram_gib": 6.552699565887451
+                },
+                {
+                    "id": "TC_0295",
+                    "query": "'Yazıcı ürününün satış fiyatı 6200 TL.' açıklamasından urun ve fiyat alanlarını elde et.",
+                    "expected_tool": "extract_information",
+                    "expected_call": {
+                        "tool": "extract_information",
+                        "arguments": {
+                            "text": "Yazıcı ürününün satış fiyatı 6200 TL.",
+                            "fields": [
+                                "urun",
+                                "fiyat"
+                            ]
+                        }
+                    },
+                    "response": " {\"tool\": \"extract_information\", \"arguments\": {\"text\": \"Yazıcı ürününün satış fiyatı 6200 TL.\", \"fields\": [\"urun\", \"fiyat\"]}}\n",
+                    "json_valid": true,
+                    "schema_valid": true,
+                    "arguments_correct": true,
+                    "call_correct": true,
+                    "parsed_output": {
+                        "tool": "extract_information",
+                        "arguments": {
+                            "text": "Yazıcı ürününün satış fiyatı 6200 TL.",
+                            "fields": [
+                                "urun",
+                                "fiyat"
+                            ]
+                        }
+                    },
+                    "elapsed_seconds": 2.7574410349989193,
+                    "generated_tokens": 35,
+                    "reached_token_limit": false,
+                    "peak_vram_gib": 6.552920818328857
+                }
+            ]
+        }
+    ],
+    "paired_analysis": {
+        "fixed_ids": [],
+        "introduced_ids": [
+            "TC_0289",
+            "TC_0293",
+            "TC_0294"
+        ],
+        "fixed_errors": 0,
+        "introduced_errors": 3,
+        "net_improvement": -3
+    },
+    "decision": "not_selected_for_current_architecture",
+    "limitations": [
+        "Only 10 development samples",
+        "Single tool category",
+        "Oracle tool selection",
+        "Synthetic template-based dataset",
+        "Prompt designed after development error analysis",
+        "Prompt length and instruction content changed together",
+        "No held-out test evaluation"
+    ]
+}

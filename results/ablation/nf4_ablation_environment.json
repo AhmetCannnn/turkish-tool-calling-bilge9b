@@ -1,0 +1,205 @@
+{
+  "created_at": "2026-12-14T16:07:03.734953+00:00",
+  "precision": "NF4",
+  "gpu": "NVIDIA L4",
+  "versions": {
+    "torch_version": "2.14.1+cu130",
+    "transformers_version": "5.24.1",
+    "accelerate_version": "1.16.0",
+    "bitsandbytes_version": "0.50.2",
+    "lm_format_enforcer_version": "0.11.3"
+  },
+  "model_load_seconds": 384.800748624,
+  "model_allocated_vram_gib": 6.3469038009643555,
+  "free_vram_gib": 15.1085205078125,
+  "total_vram_gib": 22.0343017578125,
+  "hybrid_sha256": "a4aa8c1f32f03b6ee0b1766c1c750d27f344222cff74c3d8f24a453b8c54a3b2",
+  "baseline_sha256": "b2f57cf03b2e6f82a20519a3f9b97d37b6859e8bb70dd7fbd4b52a7e4f908331",
+  "selection_dataset_sha256": "de5c70f42566c54dff8f4df0b8bbc85ef456c063e87ea3ad6c436f60ecb9fb34",
+  "calling_dataset_sha256": "913863fd3d70acfa964329f0c3a3deee8fff415c78399937e657a5152fd156de",
+  "protocol_sha256": "4eea5cb0882e95963a124aac408258857fd14084b4d66a4bba35802293967381",
+  "quantization_config": {
+    "quant_method": "bitsandbytes",
+    "_load_in_8bit": false,
+    "_load_in_4bit": true,
+    "llm_int8_threshold": 6.0,
+    "llm_int8_skip_modules": null,
+    "llm_int8_enable_fp32_cpu_offload": false,
+    "llm_int8_has_fp16_weight": false,
+    "bnb_4bit_quant_type": "nf4",
+    "bnb_4bit_use_double_quant": false,
+    "bnb_4bit_compute_dtype": "bfloat16",
+    "bnb_4bit_quant_storage": "uint8",
+    "load_in_4bit": true,
+    "load_in_8bit": false
+  },
+  "generation_config": {
+    "max_length": null,
+    "max_new_tokens": null,
+    "min_length": null,
+    "min_new_tokens": null,
+    "early_stopping": null,
+    "max_time": null,
+    "stop_strings": null,
+    "do_sample": true,
+    "num_beams": null,
+    "use_mtp": null,
+    "use_cache": true,
+    "cache_implementation": null,
+    "cache_config": null,
+    "max_cache_len": null,
+    "temperature": 0.6,
+    "top_k": null,
+    "top_p": 0.9,
+    "min_p": null,
+    "top_h": null,
+    "typical_p": null,
+    "epsilon_cutoff": null,
+    "eta_cutoff": null,
+    "repetition_penalty": 1.1,
+    "encoder_repetition_penalty": null,
+    "length_penalty": null,
+    "no_repeat_ngram_size": null,
+    "bad_words_ids": null,
+    "renormalize_logits": null,
+    "forced_bos_token_id": null,
+    "forced_eos_token_id": null,
+    "remove_invalid_values": null,
+    "exponential_decay_length_penalty": null,
+    "suppress_tokens": null,
+    "begin_suppress_tokens": null,
+    "sequence_bias": null,
+    "token_healing": null,
+    "guidance_scale": null,
+    "watermarking_config": null,
+    "num_return_sequences": null,
+    "output_attentions": null,
+    "output_hidden_states": null,
+    "output_scores": null,
+    "output_logits": null,
+    "return_dict_in_generate": null,
+    "pad_token_id": 2,
+    "bos_token_id": 0,
+    "eos_token_id": [
+      1
+    ],
+    "encoder_no_repeat_ngram_size": null,
+    "decoder_start_token_id": null,
+    "is_assistant": null,
+    "num_assistant_tokens": null,
+    "num_assistant_tokens_schedule": null,
+    "assistant_confidence_threshold": null,
+    "prompt_lookup_num_tokens": null,
+    "max_matching_ngram_size": null,
+    "assistant_early_exit": null,
+    "assistant_lookbehind": null,
+    "target_lookbehind": null,
+    "assistant_ensemble_weight": null,
+    "speculation_type": null,
+    "compile_config": null,
+    "disable_compile": null,
+    "continuous_batching_config": null,
+    "low_memory": null,
+    "penalty_alpha": null,
+    "dola_layers": null,
+    "diversity_penalty": null,
+    "num_beam_groups": null,
+    "constraints": null,
+    "force_words_ids": null,
+    "prefill_chunk_size": null,
+    "_from_model_config": true,
+    "transformers_version": "5.24.1"
+  },
+  "smoke_test": {
+    "id": "TC_0006",
+    "query": "Adana için yarının hava tahminini getir.",
+    "selected_tool": "get_weather",
+    "final_call": {
+      "tool": "get_weather",
+      "arguments": {
+        "city": "Adana",
+        "date": "tomorrow"
+      }
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "fallback_used": false,
+    "correction_applied": false,
+    "selection_latency_seconds": 1.2841987780000181,
+    "argument_latency_seconds": 2.1366441330000043,
+    "total_latency_seconds": 3.421176318999983,
+    "total_generated_tokens": 25,
+    "peak_vram_gib": 6.580955505371094,
+    "selection_details": {
+      "request_id": "TC_0006",
+      "query": "Adana için yarının hava tahminini getir.",
+      "selected_tool": "get_weather",
+      "selected_label": "B",
+      "candidate_tools": [
+        "no_tool",
+        "get_weather",
+        "get_current_time",
+        "translate"
+      ],
+      "hybrid_scores": {
+        "A": 0.017908000002796978,
+        "B": 0.9128299207215935,
+        "C": 0.04450305635427089,
+        "D": 0.024759067406543406
+      },
+      "model_probabilities": {
+        "A": 0.017926521599292755,
+        "B": 0.9787549376487732,
+        "C": 0.0008925089496187866,
+        "D": 0.0024260911159217358
+      },
+      "normalized_retrieval_scores": {
+        "A": 0.01785243521330965,
+        "B": 0.7150548699400547,
+        "C": 0.1753346985682272,
+        "D": 0.09175799627840842
+      },
+      "hybrid_alpha": 0.75,
+      "elapsed_seconds": 1.2841987780000181,
+      "peak_vram_gib": 6.390448093414307
+    },
+    "argument_details": {
+      "request_id": "TC_0006",
+      "selected_tool": "get_weather",
+      "final_call": {
+        "tool": "get_weather",
+        "arguments": {
+          "city": "Adana",
+          "date": "tomorrow"
+        }
+      },
+      "json_valid": true,
+      "schema_valid": true,
+      "fallback_used": false,
+      "correction_applied": false,
+      "total_generated_tokens": 25,
+      "elapsed_seconds": 2.1366441330000043,
+      "peak_vram_gib": 6.580955505371094,
+      "attempts": [
+        {
+          "constrained": false,
+          "response": " {\"tool\": \"get_weather\", \"arguments\": {\"city\": \"Adana\", \"date\": \"tomorrow\"}}\n\n",
+          "json_valid": true,
+          "schema_valid": true,
+          "generated_tokens": 25
+        }
+      ]
+    },
+    "expected_tool": "get_weather",
+    "expected_call": {
+      "tool": "get_weather",
+      "arguments": {
+        "city": "Adana",
+        "date": "tomorrow"
+      }
+    },
+    "tool_correct": true,
+    "strict_call_correct": true,
+    "semantic_call_correct": true
+  }
+}

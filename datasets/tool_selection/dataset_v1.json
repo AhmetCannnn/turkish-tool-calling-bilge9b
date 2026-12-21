@@ -1,0 +1,3852 @@
+[
+    {
+        "id": "TS_0001",
+        "query": "Konya'da bugün hava nasıl?",
+        "expected_tool": "get_weather",
+        "difficulty": "easy",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0002",
+        "query": "Ankara'nın yarınki hava tahminini göster.",
+        "expected_tool": "get_weather",
+        "difficulty": "easy",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0003",
+        "query": "İzmir'de yağmur bekleniyor mu?",
+        "expected_tool": "get_weather",
+        "difficulty": "easy",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0004",
+        "query": "Bursa'da sıcaklık kaç derece?",
+        "expected_tool": "get_weather",
+        "difficulty": "easy",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0005",
+        "query": "Antalya'da hafta sonu hava nasıl olacak?",
+        "expected_tool": "get_weather",
+        "difficulty": "medium",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0006",
+        "query": "Samsun'da rüzgârın hızını öğren.",
+        "expected_tool": "get_weather",
+        "difficulty": "medium",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0007",
+        "query": "Erzurum'da kar yağışı bekleniyor mu?",
+        "expected_tool": "get_weather",
+        "difficulty": "medium",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0008",
+        "query": "Yarın İstanbul'da şemsiye almam gerekir mi?",
+        "expected_tool": "get_weather",
+        "difficulty": "hard",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0009",
+        "query": "Trabzon'da açık havada piknik yapmaya uygun hava var mı?",
+        "expected_tool": "get_weather",
+        "difficulty": "hard",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0010",
+        "query": "Kayseri'de gece don olayı bekleniyor mu?",
+        "expected_tool": "get_weather",
+        "difficulty": "hard",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0011",
+        "query": "Adana'nın güncel hava durumunu getir.",
+        "expected_tool": "get_weather",
+        "difficulty": "easy",
+        "split": "development"
+    },
+    {
+        "id": "TS_0012",
+        "query": "Eskişehir'de yarın kaç derece olacak?",
+        "expected_tool": "get_weather",
+        "difficulty": "easy",
+        "split": "development"
+    },
+    {
+        "id": "TS_0013",
+        "query": "Mersin'de yağış ihtimali nedir?",
+        "expected_tool": "get_weather",
+        "difficulty": "easy",
+        "split": "development"
+    },
+    {
+        "id": "TS_0014",
+        "query": "Van'da önümüzdeki üç gün hava nasıl?",
+        "expected_tool": "get_weather",
+        "difficulty": "medium",
+        "split": "development"
+    },
+    {
+        "id": "TS_0015",
+        "query": "Muğla'daki nem oranını öğren.",
+        "expected_tool": "get_weather",
+        "difficulty": "medium",
+        "split": "development"
+    },
+    {
+        "id": "TS_0016",
+        "query": "Kars'ta hissedilen sıcaklık kaç derece?",
+        "expected_tool": "get_weather",
+        "difficulty": "medium",
+        "split": "development"
+    },
+    {
+        "id": "TS_0017",
+        "query": "Aksaray'da bu akşam hava soğuyacak mı?",
+        "expected_tool": "get_weather",
+        "difficulty": "medium",
+        "split": "development"
+    },
+    {
+        "id": "TS_0018",
+        "query": "Denizli'de çamaşırları dışarı asmak için hava uygun mu?",
+        "expected_tool": "get_weather",
+        "difficulty": "hard",
+        "split": "development"
+    },
+    {
+        "id": "TS_0019",
+        "query": "Bolu'da sabah yola çıkarken sisle karşılaşır mıyım?",
+        "expected_tool": "get_weather",
+        "difficulty": "hard",
+        "split": "development"
+    },
+    {
+        "id": "TS_0020",
+        "query": "Sinop'ta fırtına riski bulunuyor mu?",
+        "expected_tool": "get_weather",
+        "difficulty": "hard",
+        "split": "development"
+    },
+    {
+        "id": "TS_0021",
+        "query": "Gaziantep'te hava sıcaklığı nedir?",
+        "expected_tool": "get_weather",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0022",
+        "query": "Malatya'nın hava tahminini getir.",
+        "expected_tool": "get_weather",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0023",
+        "query": "Hatay'da bugün yağış var mı?",
+        "expected_tool": "get_weather",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0024",
+        "query": "Sivas'ta yarın kar yağacak mı?",
+        "expected_tool": "get_weather",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0025",
+        "query": "Ordu'da hava kaç derece?",
+        "expected_tool": "get_weather",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0026",
+        "query": "Çorum'da bugün hava güneşli mi?",
+        "expected_tool": "get_weather",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0027",
+        "query": "Uşak'ın güncel meteorolojik durumunu göster.",
+        "expected_tool": "get_weather",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0028",
+        "query": "Tokat'ta akşam hava nasıl olacak?",
+        "expected_tool": "get_weather",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0029",
+        "query": "Rize'de yağmur ne zaman başlayacak?",
+        "expected_tool": "get_weather",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0030",
+        "query": "Yozgat'ta yarın sıcaklık ne olacak?",
+        "expected_tool": "get_weather",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0031",
+        "query": "Balıkesir'de günün en yüksek sıcaklığını öğren.",
+        "expected_tool": "get_weather",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0032",
+        "query": "Edirne'de önümüzdeki beş günün tahminini getir.",
+        "expected_tool": "get_weather",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0033",
+        "query": "Kütahya'da sabah saatlerinde sis bekleniyor mu?",
+        "expected_tool": "get_weather",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0034",
+        "query": "Bilecik'te gece sıcaklığı sıfırın altına düşecek mi?",
+        "expected_tool": "get_weather",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0035",
+        "query": "Artvin'de bugün rüzgâr hangi yönden esiyor?",
+        "expected_tool": "get_weather",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0036",
+        "query": "Isparta'da öğleden sonra yağış ihtimali nedir?",
+        "expected_tool": "get_weather",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0037",
+        "query": "Aydın'da hissedilen sıcaklığı göster.",
+        "expected_tool": "get_weather",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0038",
+        "query": "Kırşehir'de hafta sonu sıcaklık artacak mı?",
+        "expected_tool": "get_weather",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0039",
+        "query": "Nevşehir'de gün içindeki nem oranını öğren.",
+        "expected_tool": "get_weather",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0040",
+        "query": "Giresun'da önümüzdeki saatlerde sağanak var mı?",
+        "expected_tool": "get_weather",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0041",
+        "query": "Afyon'da sabah aracımın camları buz tutabilir mi?",
+        "expected_tool": "get_weather",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0042",
+        "query": "Çanakkale'de bugün açık hava etkinliği için meteorolojik koşullar uygun mu?",
+        "expected_tool": "get_weather",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0043",
+        "query": "Mardin'e giderken kalın mont almam gerekir mi?",
+        "expected_tool": "get_weather",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0044",
+        "query": "Karaman'da gece bitkilerimi dondan korumam gerekir mi?",
+        "expected_tool": "get_weather",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0045",
+        "query": "Bartın'da yürüyüş sırasında yağmura yakalanır mıyım?",
+        "expected_tool": "get_weather",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0046",
+        "query": "Niğde'de yarın dışarıda spor yapmak için hava uygun mu?",
+        "expected_tool": "get_weather",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0047",
+        "query": "Tekirdağ'da rüzgâr açık hava etkinliğini etkileyebilir mi?",
+        "expected_tool": "get_weather",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0048",
+        "query": "Burdur'da sabah görüş mesafesini azaltacak sis var mı?",
+        "expected_tool": "get_weather",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0049",
+        "query": "Kastamonu'da hafta sonu kamp için hava koşulları nasıl?",
+        "expected_tool": "get_weather",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0050",
+        "query": "Düzce'de akşam dışarı çıkarken yağmurluk almalı mıyım?",
+        "expected_tool": "get_weather",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0051",
+        "query": "347 ile 3 sayısını çarp.",
+        "expected_tool": "calculate",
+        "difficulty": "easy",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0052",
+        "query": "32 ile 13 sayısını çarp.",
+        "expected_tool": "calculate",
+        "difficulty": "easy",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0053",
+        "query": "160 ile 5 sayısını çarp.",
+        "expected_tool": "calculate",
+        "difficulty": "easy",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0054",
+        "query": "134 ile 4 sayısını çarp.",
+        "expected_tool": "calculate",
+        "difficulty": "easy",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0055",
+        "query": "397 ile 3 sayısını çarp.",
+        "expected_tool": "calculate",
+        "difficulty": "easy",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0056",
+        "query": "366 sayısının yüzde 13'si kaçtır?",
+        "expected_tool": "calculate",
+        "difficulty": "easy",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0057",
+        "query": "476 sayısının yüzde 10'si kaçtır?",
+        "expected_tool": "calculate",
+        "difficulty": "easy",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0058",
+        "query": "64 sayısının yüzde 11'si kaçtır?",
+        "expected_tool": "calculate",
+        "difficulty": "easy",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0059",
+        "query": "236 sayısının yüzde 2'si kaçtır?",
+        "expected_tool": "calculate",
+        "difficulty": "easy",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0060",
+        "query": "35 sayısının yüzde 3'si kaçtır?",
+        "expected_tool": "calculate",
+        "difficulty": "easy",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0061",
+        "query": "131 ile 5 sayısının toplamını bul.",
+        "expected_tool": "calculate",
+        "difficulty": "easy",
+        "split": "development"
+    },
+    {
+        "id": "TS_0062",
+        "query": "278 ile 11 sayısının toplamını bul.",
+        "expected_tool": "calculate",
+        "difficulty": "easy",
+        "split": "development"
+    },
+    {
+        "id": "TS_0063",
+        "query": "33 ile 10 sayısının toplamını bul.",
+        "expected_tool": "calculate",
+        "difficulty": "easy",
+        "split": "development"
+    },
+    {
+        "id": "TS_0064",
+        "query": "121 ile 13 sayısının toplamını bul.",
+        "expected_tool": "calculate",
+        "difficulty": "easy",
+        "split": "development"
+    },
+    {
+        "id": "TS_0065",
+        "query": "352 ile 13 sayısının toplamını bul.",
+        "expected_tool": "calculate",
+        "difficulty": "easy",
+        "split": "development"
+    },
+    {
+        "id": "TS_0066",
+        "query": "299 sayısını 8 sayısına böl.",
+        "expected_tool": "calculate",
+        "difficulty": "easy",
+        "split": "development"
+    },
+    {
+        "id": "TS_0067",
+        "query": "132 sayısını 9 sayısına böl.",
+        "expected_tool": "calculate",
+        "difficulty": "easy",
+        "split": "development"
+    },
+    {
+        "id": "TS_0068",
+        "query": "321 sayısını 6 sayısına böl.",
+        "expected_tool": "calculate",
+        "difficulty": "easy",
+        "split": "development"
+    },
+    {
+        "id": "TS_0069",
+        "query": "434 sayısını 15 sayısına böl.",
+        "expected_tool": "calculate",
+        "difficulty": "easy",
+        "split": "development"
+    },
+    {
+        "id": "TS_0070",
+        "query": "23 sayısını 14 sayısına böl.",
+        "expected_tool": "calculate",
+        "difficulty": "easy",
+        "split": "development"
+    },
+    {
+        "id": "TS_0071",
+        "query": "432 sayısından 4 çıkar.",
+        "expected_tool": "calculate",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0072",
+        "query": "377 sayısından 8 çıkar.",
+        "expected_tool": "calculate",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0073",
+        "query": "194 sayısından 6 çıkar.",
+        "expected_tool": "calculate",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0074",
+        "query": "99 sayısından 5 çıkar.",
+        "expected_tool": "calculate",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0075",
+        "query": "410 sayısından 7 çıkar.",
+        "expected_tool": "calculate",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0076",
+        "query": "72 TL'nin yüzde 3'si ne kadar eder?",
+        "expected_tool": "calculate",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0077",
+        "query": "214 TL'nin yüzde 3'si ne kadar eder?",
+        "expected_tool": "calculate",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0078",
+        "query": "203 TL'nin yüzde 15'si ne kadar eder?",
+        "expected_tool": "calculate",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0079",
+        "query": "196 TL'nin yüzde 11'si ne kadar eder?",
+        "expected_tool": "calculate",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0080",
+        "query": "155 TL'nin yüzde 14'si ne kadar eder?",
+        "expected_tool": "calculate",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0081",
+        "query": "42 adet ürünün her biri 13 TL ise toplam tutar nedir?",
+        "expected_tool": "calculate",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0082",
+        "query": "255 adet ürünün her biri 10 TL ise toplam tutar nedir?",
+        "expected_tool": "calculate",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0083",
+        "query": "83 adet ürünün her biri 8 TL ise toplam tutar nedir?",
+        "expected_tool": "calculate",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0084",
+        "query": "60 adet ürünün her biri 10 TL ise toplam tutar nedir?",
+        "expected_tool": "calculate",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0085",
+        "query": "170 adet ürünün her biri 15 TL ise toplam tutar nedir?",
+        "expected_tool": "calculate",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0086",
+        "query": "341 sayısının 11. kuvvetini hesapla.",
+        "expected_tool": "calculate",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0087",
+        "query": "473 sayısının 15. kuvvetini hesapla.",
+        "expected_tool": "calculate",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0088",
+        "query": "205 sayısının 11. kuvvetini hesapla.",
+        "expected_tool": "calculate",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0089",
+        "query": "118 sayısının 13. kuvvetini hesapla.",
+        "expected_tool": "calculate",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0090",
+        "query": "55 sayısının 2. kuvvetini hesapla.",
+        "expected_tool": "calculate",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0091",
+        "query": "358 öğrenciyi 5 kişilik gruplara ayırırsak kaç tam grup oluşur?",
+        "expected_tool": "calculate",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0092",
+        "query": "415 öğrenciyi 6 kişilik gruplara ayırırsak kaç tam grup oluşur?",
+        "expected_tool": "calculate",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0093",
+        "query": "60 öğrenciyi 15 kişilik gruplara ayırırsak kaç tam grup oluşur?",
+        "expected_tool": "calculate",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0094",
+        "query": "139 öğrenciyi 15 kişilik gruplara ayırırsak kaç tam grup oluşur?",
+        "expected_tool": "calculate",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0095",
+        "query": "71 öğrenciyi 8 kişilik gruplara ayırırsak kaç tam grup oluşur?",
+        "expected_tool": "calculate",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0096",
+        "query": "162 kilometrelik yolun 9 kilometresini gittim, ne kadar kaldı?",
+        "expected_tool": "calculate",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0097",
+        "query": "345 kilometrelik yolun 15 kilometresini gittim, ne kadar kaldı?",
+        "expected_tool": "calculate",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0098",
+        "query": "206 kilometrelik yolun 4 kilometresini gittim, ne kadar kaldı?",
+        "expected_tool": "calculate",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0099",
+        "query": "209 kilometrelik yolun 7 kilometresini gittim, ne kadar kaldı?",
+        "expected_tool": "calculate",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0100",
+        "query": "127 kilometrelik yolun 12 kilometresini gittim, ne kadar kaldı?",
+        "expected_tool": "calculate",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0101",
+        "query": "156 dolar kaç TL?",
+        "expected_tool": "convert_currency",
+        "difficulty": "easy",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0102",
+        "query": "499 dolar kaç TL?",
+        "expected_tool": "convert_currency",
+        "difficulty": "easy",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0103",
+        "query": "351 dolar kaç TL?",
+        "expected_tool": "convert_currency",
+        "difficulty": "easy",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0104",
+        "query": "331 dolar kaç TL?",
+        "expected_tool": "convert_currency",
+        "difficulty": "easy",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0105",
+        "query": "107 dolar kaç TL?",
+        "expected_tool": "convert_currency",
+        "difficulty": "easy",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0106",
+        "query": "393 euroyu dolar para birimine dönüştür.",
+        "expected_tool": "convert_currency",
+        "difficulty": "easy",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0107",
+        "query": "103 euroyu euro para birimine dönüştür.",
+        "expected_tool": "convert_currency",
+        "difficulty": "easy",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0108",
+        "query": "214 euroyu sterlin para birimine dönüştür.",
+        "expected_tool": "convert_currency",
+        "difficulty": "easy",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0109",
+        "query": "493 euroyu Japon yeni para birimine dönüştür.",
+        "expected_tool": "convert_currency",
+        "difficulty": "easy",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0110",
+        "query": "372 euroyu İsviçre frangı para birimine dönüştür.",
+        "expected_tool": "convert_currency",
+        "difficulty": "easy",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0111",
+        "query": "132 sterlinin Türk lirası karşılığını bul.",
+        "expected_tool": "convert_currency",
+        "difficulty": "easy",
+        "split": "development"
+    },
+    {
+        "id": "TS_0112",
+        "query": "186 sterlinin Türk lirası karşılığını bul.",
+        "expected_tool": "convert_currency",
+        "difficulty": "easy",
+        "split": "development"
+    },
+    {
+        "id": "TS_0113",
+        "query": "413 sterlinin Türk lirası karşılığını bul.",
+        "expected_tool": "convert_currency",
+        "difficulty": "easy",
+        "split": "development"
+    },
+    {
+        "id": "TS_0114",
+        "query": "48 sterlinin Türk lirası karşılığını bul.",
+        "expected_tool": "convert_currency",
+        "difficulty": "easy",
+        "split": "development"
+    },
+    {
+        "id": "TS_0115",
+        "query": "440 sterlinin Türk lirası karşılığını bul.",
+        "expected_tool": "convert_currency",
+        "difficulty": "easy",
+        "split": "development"
+    },
+    {
+        "id": "TS_0116",
+        "query": "432 TL kaç dolar eder?",
+        "expected_tool": "convert_currency",
+        "difficulty": "easy",
+        "split": "development"
+    },
+    {
+        "id": "TS_0117",
+        "query": "225 TL kaç euro eder?",
+        "expected_tool": "convert_currency",
+        "difficulty": "easy",
+        "split": "development"
+    },
+    {
+        "id": "TS_0118",
+        "query": "53 TL kaç sterlin eder?",
+        "expected_tool": "convert_currency",
+        "difficulty": "easy",
+        "split": "development"
+    },
+    {
+        "id": "TS_0119",
+        "query": "487 TL kaç Japon yeni eder?",
+        "expected_tool": "convert_currency",
+        "difficulty": "easy",
+        "split": "development"
+    },
+    {
+        "id": "TS_0120",
+        "query": "468 TL kaç İsviçre frangı eder?",
+        "expected_tool": "convert_currency",
+        "difficulty": "easy",
+        "split": "development"
+    },
+    {
+        "id": "TS_0121",
+        "query": "181 Japon yeninin TL karşılığı nedir?",
+        "expected_tool": "convert_currency",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0122",
+        "query": "355 Japon yeninin TL karşılığı nedir?",
+        "expected_tool": "convert_currency",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0123",
+        "query": "222 Japon yeninin TL karşılığı nedir?",
+        "expected_tool": "convert_currency",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0124",
+        "query": "254 Japon yeninin TL karşılığı nedir?",
+        "expected_tool": "convert_currency",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0125",
+        "query": "155 Japon yeninin TL karşılığı nedir?",
+        "expected_tool": "convert_currency",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0126",
+        "query": "146 İsviçre frangı kaç dolar eder?",
+        "expected_tool": "convert_currency",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0127",
+        "query": "307 İsviçre frangı kaç dolar eder?",
+        "expected_tool": "convert_currency",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0128",
+        "query": "154 İsviçre frangı kaç dolar eder?",
+        "expected_tool": "convert_currency",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0129",
+        "query": "319 İsviçre frangı kaç dolar eder?",
+        "expected_tool": "convert_currency",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0130",
+        "query": "479 İsviçre frangı kaç dolar eder?",
+        "expected_tool": "convert_currency",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0131",
+        "query": "224 euro ile kaç Türk lirası alabilirim?",
+        "expected_tool": "convert_currency",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0132",
+        "query": "132 euro ile kaç Türk lirası alabilirim?",
+        "expected_tool": "convert_currency",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0133",
+        "query": "280 euro ile kaç Türk lirası alabilirim?",
+        "expected_tool": "convert_currency",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0134",
+        "query": "66 euro ile kaç Türk lirası alabilirim?",
+        "expected_tool": "convert_currency",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0135",
+        "query": "44 euro ile kaç Türk lirası alabilirim?",
+        "expected_tool": "convert_currency",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0136",
+        "query": "76 Kanada dolarını euroya çevir.",
+        "expected_tool": "convert_currency",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0137",
+        "query": "341 Kanada dolarını euroya çevir.",
+        "expected_tool": "convert_currency",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0138",
+        "query": "425 Kanada dolarını euroya çevir.",
+        "expected_tool": "convert_currency",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0139",
+        "query": "236 Kanada dolarını euroya çevir.",
+        "expected_tool": "convert_currency",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0140",
+        "query": "52 Kanada dolarını euroya çevir.",
+        "expected_tool": "convert_currency",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0141",
+        "query": "215 TL bütçem var, bunun dolar karşılığı nedir?",
+        "expected_tool": "convert_currency",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0142",
+        "query": "259 TL bütçem var, bunun dolar karşılığı nedir?",
+        "expected_tool": "convert_currency",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0143",
+        "query": "148 TL bütçem var, bunun dolar karşılığı nedir?",
+        "expected_tool": "convert_currency",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0144",
+        "query": "460 TL bütçem var, bunun dolar karşılığı nedir?",
+        "expected_tool": "convert_currency",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0145",
+        "query": "368 TL bütçem var, bunun dolar karşılığı nedir?",
+        "expected_tool": "convert_currency",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0146",
+        "query": "78 Avustralya dolarının sterlin karşılığını öğren.",
+        "expected_tool": "convert_currency",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0147",
+        "query": "473 Avustralya dolarının sterlin karşılığını öğren.",
+        "expected_tool": "convert_currency",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0148",
+        "query": "404 Avustralya dolarının sterlin karşılığını öğren.",
+        "expected_tool": "convert_currency",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0149",
+        "query": "413 Avustralya dolarının sterlin karşılığını öğren.",
+        "expected_tool": "convert_currency",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0150",
+        "query": "194 Avustralya dolarının sterlin karşılığını öğren.",
+        "expected_tool": "convert_currency",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0151",
+        "query": "170 kilometre kaç metredir?",
+        "expected_tool": "convert_unit",
+        "difficulty": "easy",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0152",
+        "query": "100 kilometre kaç metredir?",
+        "expected_tool": "convert_unit",
+        "difficulty": "easy",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0153",
+        "query": "21 kilometre kaç metredir?",
+        "expected_tool": "convert_unit",
+        "difficulty": "easy",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0154",
+        "query": "468 kilometre kaç metredir?",
+        "expected_tool": "convert_unit",
+        "difficulty": "easy",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0155",
+        "query": "154 kilometre kaç metredir?",
+        "expected_tool": "convert_unit",
+        "difficulty": "easy",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0156",
+        "query": "410 kilogram kaç gram eder?",
+        "expected_tool": "convert_unit",
+        "difficulty": "easy",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0157",
+        "query": "279 kilogram kaç gram eder?",
+        "expected_tool": "convert_unit",
+        "difficulty": "easy",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0158",
+        "query": "465 kilogram kaç gram eder?",
+        "expected_tool": "convert_unit",
+        "difficulty": "easy",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0159",
+        "query": "172 kilogram kaç gram eder?",
+        "expected_tool": "convert_unit",
+        "difficulty": "easy",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0160",
+        "query": "347 kilogram kaç gram eder?",
+        "expected_tool": "convert_unit",
+        "difficulty": "easy",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0161",
+        "query": "331 litreyi mililitreye çevir.",
+        "expected_tool": "convert_unit",
+        "difficulty": "easy",
+        "split": "development"
+    },
+    {
+        "id": "TS_0162",
+        "query": "98 litreyi mililitreye çevir.",
+        "expected_tool": "convert_unit",
+        "difficulty": "easy",
+        "split": "development"
+    },
+    {
+        "id": "TS_0163",
+        "query": "410 litreyi mililitreye çevir.",
+        "expected_tool": "convert_unit",
+        "difficulty": "easy",
+        "split": "development"
+    },
+    {
+        "id": "TS_0164",
+        "query": "296 litreyi mililitreye çevir.",
+        "expected_tool": "convert_unit",
+        "difficulty": "easy",
+        "split": "development"
+    },
+    {
+        "id": "TS_0165",
+        "query": "492 litreyi mililitreye çevir.",
+        "expected_tool": "convert_unit",
+        "difficulty": "easy",
+        "split": "development"
+    },
+    {
+        "id": "TS_0166",
+        "query": "490 santimetre kaç milimetredir?",
+        "expected_tool": "convert_unit",
+        "difficulty": "easy",
+        "split": "development"
+    },
+    {
+        "id": "TS_0167",
+        "query": "326 santimetre kaç milimetredir?",
+        "expected_tool": "convert_unit",
+        "difficulty": "easy",
+        "split": "development"
+    },
+    {
+        "id": "TS_0168",
+        "query": "270 santimetre kaç milimetredir?",
+        "expected_tool": "convert_unit",
+        "difficulty": "easy",
+        "split": "development"
+    },
+    {
+        "id": "TS_0169",
+        "query": "77 santimetre kaç milimetredir?",
+        "expected_tool": "convert_unit",
+        "difficulty": "easy",
+        "split": "development"
+    },
+    {
+        "id": "TS_0170",
+        "query": "469 santimetre kaç milimetredir?",
+        "expected_tool": "convert_unit",
+        "difficulty": "easy",
+        "split": "development"
+    },
+    {
+        "id": "TS_0171",
+        "query": "433 mil kaç kilometredir?",
+        "expected_tool": "convert_unit",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0172",
+        "query": "142 mil kaç kilometredir?",
+        "expected_tool": "convert_unit",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0173",
+        "query": "143 mil kaç kilometredir?",
+        "expected_tool": "convert_unit",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0174",
+        "query": "60 mil kaç kilometredir?",
+        "expected_tool": "convert_unit",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0175",
+        "query": "394 mil kaç kilometredir?",
+        "expected_tool": "convert_unit",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0176",
+        "query": "437 Fahrenheit kaç Celsius eder?",
+        "expected_tool": "convert_unit",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0177",
+        "query": "409 Fahrenheit kaç Celsius eder?",
+        "expected_tool": "convert_unit",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0178",
+        "query": "412 Fahrenheit kaç Celsius eder?",
+        "expected_tool": "convert_unit",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0179",
+        "query": "85 Fahrenheit kaç Celsius eder?",
+        "expected_tool": "convert_unit",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0180",
+        "query": "263 Fahrenheit kaç Celsius eder?",
+        "expected_tool": "convert_unit",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0181",
+        "query": "104 inç uzunluğun santimetre karşılığı nedir?",
+        "expected_tool": "convert_unit",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0182",
+        "query": "290 inç uzunluğun santimetre karşılığı nedir?",
+        "expected_tool": "convert_unit",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0183",
+        "query": "330 inç uzunluğun santimetre karşılığı nedir?",
+        "expected_tool": "convert_unit",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0184",
+        "query": "128 inç uzunluğun santimetre karşılığı nedir?",
+        "expected_tool": "convert_unit",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0185",
+        "query": "406 inç uzunluğun santimetre karşılığı nedir?",
+        "expected_tool": "convert_unit",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0186",
+        "query": "373 hektar kaç metrekaredir?",
+        "expected_tool": "convert_unit",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0187",
+        "query": "385 hektar kaç metrekaredir?",
+        "expected_tool": "convert_unit",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0188",
+        "query": "224 hektar kaç metrekaredir?",
+        "expected_tool": "convert_unit",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0189",
+        "query": "352 hektar kaç metrekaredir?",
+        "expected_tool": "convert_unit",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0190",
+        "query": "244 hektar kaç metrekaredir?",
+        "expected_tool": "convert_unit",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0191",
+        "query": "251 pound ağırlığı kilograma dönüştür.",
+        "expected_tool": "convert_unit",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0192",
+        "query": "146 pound ağırlığı kilograma dönüştür.",
+        "expected_tool": "convert_unit",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0193",
+        "query": "52 pound ağırlığı kilograma dönüştür.",
+        "expected_tool": "convert_unit",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0194",
+        "query": "30 pound ağırlığı kilograma dönüştür.",
+        "expected_tool": "convert_unit",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0195",
+        "query": "303 pound ağırlığı kilograma dönüştür.",
+        "expected_tool": "convert_unit",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0196",
+        "query": "321 saat kaç saniye eder?",
+        "expected_tool": "convert_unit",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0197",
+        "query": "23 saat kaç saniye eder?",
+        "expected_tool": "convert_unit",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0198",
+        "query": "382 saat kaç saniye eder?",
+        "expected_tool": "convert_unit",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0199",
+        "query": "50 saat kaç saniye eder?",
+        "expected_tool": "convert_unit",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0200",
+        "query": "54 saat kaç saniye eder?",
+        "expected_tool": "convert_unit",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0201",
+        "query": "Tokyo şehrinde şu an saat kaç?",
+        "expected_tool": "get_current_time",
+        "difficulty": "easy",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0202",
+        "query": "Londra şehrinde şu an saat kaç?",
+        "expected_tool": "get_current_time",
+        "difficulty": "easy",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0203",
+        "query": "New York şehrinde şu an saat kaç?",
+        "expected_tool": "get_current_time",
+        "difficulty": "easy",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0204",
+        "query": "Berlin şehrinde şu an saat kaç?",
+        "expected_tool": "get_current_time",
+        "difficulty": "easy",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0205",
+        "query": "Dubai şehrinde şu an saat kaç?",
+        "expected_tool": "get_current_time",
+        "difficulty": "easy",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0206",
+        "query": "Paris için güncel yerel saati göster.",
+        "expected_tool": "get_current_time",
+        "difficulty": "easy",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0207",
+        "query": "Seul için güncel yerel saati göster.",
+        "expected_tool": "get_current_time",
+        "difficulty": "easy",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0208",
+        "query": "Toronto için güncel yerel saati göster.",
+        "expected_tool": "get_current_time",
+        "difficulty": "easy",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0209",
+        "query": "Roma için güncel yerel saati göster.",
+        "expected_tool": "get_current_time",
+        "difficulty": "easy",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0210",
+        "query": "Sidney için güncel yerel saati göster.",
+        "expected_tool": "get_current_time",
+        "difficulty": "easy",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0211",
+        "query": "Tokyo şehrinde şu anda günün hangi saatindeyiz?",
+        "expected_tool": "get_current_time",
+        "difficulty": "easy",
+        "split": "development"
+    },
+    {
+        "id": "TS_0212",
+        "query": "Londra şehrinde şu anda günün hangi saatindeyiz?",
+        "expected_tool": "get_current_time",
+        "difficulty": "easy",
+        "split": "development"
+    },
+    {
+        "id": "TS_0213",
+        "query": "New York şehrinde şu anda günün hangi saatindeyiz?",
+        "expected_tool": "get_current_time",
+        "difficulty": "easy",
+        "split": "development"
+    },
+    {
+        "id": "TS_0214",
+        "query": "Berlin şehrinde şu anda günün hangi saatindeyiz?",
+        "expected_tool": "get_current_time",
+        "difficulty": "easy",
+        "split": "development"
+    },
+    {
+        "id": "TS_0215",
+        "query": "Dubai şehrinde şu anda günün hangi saatindeyiz?",
+        "expected_tool": "get_current_time",
+        "difficulty": "easy",
+        "split": "development"
+    },
+    {
+        "id": "TS_0216",
+        "query": "Paris için bugünün yerel tarihini öğren.",
+        "expected_tool": "get_current_time",
+        "difficulty": "easy",
+        "split": "development"
+    },
+    {
+        "id": "TS_0217",
+        "query": "Seul için bugünün yerel tarihini öğren.",
+        "expected_tool": "get_current_time",
+        "difficulty": "easy",
+        "split": "development"
+    },
+    {
+        "id": "TS_0218",
+        "query": "Toronto için bugünün yerel tarihini öğren.",
+        "expected_tool": "get_current_time",
+        "difficulty": "easy",
+        "split": "development"
+    },
+    {
+        "id": "TS_0219",
+        "query": "Roma için bugünün yerel tarihini öğren.",
+        "expected_tool": "get_current_time",
+        "difficulty": "easy",
+        "split": "development"
+    },
+    {
+        "id": "TS_0220",
+        "query": "Sidney için bugünün yerel tarihini öğren.",
+        "expected_tool": "get_current_time",
+        "difficulty": "easy",
+        "split": "development"
+    },
+    {
+        "id": "TS_0221",
+        "query": "Tokyo şehrinin güncel saatini getir.",
+        "expected_tool": "get_current_time",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0222",
+        "query": "Londra şehrinin güncel saatini getir.",
+        "expected_tool": "get_current_time",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0223",
+        "query": "New York şehrinin güncel saatini getir.",
+        "expected_tool": "get_current_time",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0224",
+        "query": "Berlin şehrinin güncel saatini getir.",
+        "expected_tool": "get_current_time",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0225",
+        "query": "Dubai şehrinin güncel saatini getir.",
+        "expected_tool": "get_current_time",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0226",
+        "query": "Paris şehrinde şu anda tarih nedir?",
+        "expected_tool": "get_current_time",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0227",
+        "query": "Seul şehrinde şu anda tarih nedir?",
+        "expected_tool": "get_current_time",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0228",
+        "query": "Toronto şehrinde şu anda tarih nedir?",
+        "expected_tool": "get_current_time",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0229",
+        "query": "Roma şehrinde şu anda tarih nedir?",
+        "expected_tool": "get_current_time",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0230",
+        "query": "Sidney şehrinde şu anda tarih nedir?",
+        "expected_tool": "get_current_time",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0231",
+        "query": "Madrid şehrindeki yerel saat bilgisini kontrol et.",
+        "expected_tool": "get_current_time",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0232",
+        "query": "Pekin şehrindeki yerel saat bilgisini kontrol et.",
+        "expected_tool": "get_current_time",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0233",
+        "query": "Moskova şehrindeki yerel saat bilgisini kontrol et.",
+        "expected_tool": "get_current_time",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0234",
+        "query": "Singapur şehrindeki yerel saat bilgisini kontrol et.",
+        "expected_tool": "get_current_time",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0235",
+        "query": "Bangkok şehrindeki yerel saat bilgisini kontrol et.",
+        "expected_tool": "get_current_time",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0236",
+        "query": "Tokyo şehrinde şu an gece mi gündüz mü?",
+        "expected_tool": "get_current_time",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0237",
+        "query": "Londra şehrinde şu an gece mi gündüz mü?",
+        "expected_tool": "get_current_time",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0238",
+        "query": "New York şehrinde şu an gece mi gündüz mü?",
+        "expected_tool": "get_current_time",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0239",
+        "query": "Berlin şehrinde şu an gece mi gündüz mü?",
+        "expected_tool": "get_current_time",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0240",
+        "query": "Dubai şehrinde şu an gece mi gündüz mü?",
+        "expected_tool": "get_current_time",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0241",
+        "query": "Paris şehrindeki arkadaşımı aramadan önce orada saatin kaç olduğunu öğren.",
+        "expected_tool": "get_current_time",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0242",
+        "query": "Seul şehrindeki arkadaşımı aramadan önce orada saatin kaç olduğunu öğren.",
+        "expected_tool": "get_current_time",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0243",
+        "query": "Toronto şehrindeki arkadaşımı aramadan önce orada saatin kaç olduğunu öğren.",
+        "expected_tool": "get_current_time",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0244",
+        "query": "Roma şehrindeki arkadaşımı aramadan önce orada saatin kaç olduğunu öğren.",
+        "expected_tool": "get_current_time",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0245",
+        "query": "Sidney şehrindeki arkadaşımı aramadan önce orada saatin kaç olduğunu öğren.",
+        "expected_tool": "get_current_time",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0246",
+        "query": "Madrid şehrinde yerel takvime göre bugün günlerden ne?",
+        "expected_tool": "get_current_time",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0247",
+        "query": "Pekin şehrinde yerel takvime göre bugün günlerden ne?",
+        "expected_tool": "get_current_time",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0248",
+        "query": "Moskova şehrinde yerel takvime göre bugün günlerden ne?",
+        "expected_tool": "get_current_time",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0249",
+        "query": "Singapur şehrinde yerel takvime göre bugün günlerden ne?",
+        "expected_tool": "get_current_time",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0250",
+        "query": "Bangkok şehrinde yerel takvime göre bugün günlerden ne?",
+        "expected_tool": "get_current_time",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0251",
+        "query": "Türkiye'deki güncel yapay zekâ gelişmelerini araştır.",
+        "expected_tool": "search_web",
+        "difficulty": "easy",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0252",
+        "query": "Türkiye'deki güncel robotik gelişmelerini araştır.",
+        "expected_tool": "search_web",
+        "difficulty": "easy",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0253",
+        "query": "Türkiye'deki güncel enerji gelişmelerini araştır.",
+        "expected_tool": "search_web",
+        "difficulty": "easy",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0254",
+        "query": "Türkiye'deki güncel eğitim gelişmelerini araştır.",
+        "expected_tool": "search_web",
+        "difficulty": "easy",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0255",
+        "query": "Türkiye'deki güncel siber güvenlik gelişmelerini araştır.",
+        "expected_tool": "search_web",
+        "difficulty": "easy",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0256",
+        "query": "yapay zekâ hakkında yayımlanan son haberleri bul.",
+        "expected_tool": "search_web",
+        "difficulty": "medium",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0257",
+        "query": "robotik hakkında yayımlanan son haberleri bul.",
+        "expected_tool": "search_web",
+        "difficulty": "medium",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0258",
+        "query": "enerji hakkında yayımlanan son haberleri bul.",
+        "expected_tool": "search_web",
+        "difficulty": "medium",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0259",
+        "query": "eğitim hakkında yayımlanan son haberleri bul.",
+        "expected_tool": "search_web",
+        "difficulty": "medium",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0260",
+        "query": "siber güvenlik hakkında yayımlanan son haberleri bul.",
+        "expected_tool": "search_web",
+        "difficulty": "medium",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0261",
+        "query": "yapay zekâ konusunda güncel akademik yayınları araştır.",
+        "expected_tool": "search_web",
+        "difficulty": "hard",
+        "split": "development"
+    },
+    {
+        "id": "TS_0262",
+        "query": "robotik konusunda güncel akademik yayınları araştır.",
+        "expected_tool": "search_web",
+        "difficulty": "hard",
+        "split": "development"
+    },
+    {
+        "id": "TS_0263",
+        "query": "enerji konusunda güncel akademik yayınları araştır.",
+        "expected_tool": "search_web",
+        "difficulty": "hard",
+        "split": "development"
+    },
+    {
+        "id": "TS_0264",
+        "query": "eğitim konusunda güncel akademik yayınları araştır.",
+        "expected_tool": "search_web",
+        "difficulty": "hard",
+        "split": "development"
+    },
+    {
+        "id": "TS_0265",
+        "query": "siber güvenlik konusunda güncel akademik yayınları araştır.",
+        "expected_tool": "search_web",
+        "difficulty": "hard",
+        "split": "development"
+    },
+    {
+        "id": "TS_0266",
+        "query": "yapay zekâ ile ilgili güvenilir internet kaynaklarını bul.",
+        "expected_tool": "search_web",
+        "difficulty": "easy",
+        "split": "development"
+    },
+    {
+        "id": "TS_0267",
+        "query": "robotik ile ilgili güvenilir internet kaynaklarını bul.",
+        "expected_tool": "search_web",
+        "difficulty": "easy",
+        "split": "development"
+    },
+    {
+        "id": "TS_0268",
+        "query": "enerji ile ilgili güvenilir internet kaynaklarını bul.",
+        "expected_tool": "search_web",
+        "difficulty": "easy",
+        "split": "development"
+    },
+    {
+        "id": "TS_0269",
+        "query": "eğitim ile ilgili güvenilir internet kaynaklarını bul.",
+        "expected_tool": "search_web",
+        "difficulty": "easy",
+        "split": "development"
+    },
+    {
+        "id": "TS_0270",
+        "query": "siber güvenlik ile ilgili güvenilir internet kaynaklarını bul.",
+        "expected_tool": "search_web",
+        "difficulty": "easy",
+        "split": "development"
+    },
+    {
+        "id": "TS_0271",
+        "query": "yapay zekâ alanındaki son teknolojik gelişmeleri incele.",
+        "expected_tool": "search_web",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0272",
+        "query": "robotik alanındaki son teknolojik gelişmeleri incele.",
+        "expected_tool": "search_web",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0273",
+        "query": "enerji alanındaki son teknolojik gelişmeleri incele.",
+        "expected_tool": "search_web",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0274",
+        "query": "eğitim alanındaki son teknolojik gelişmeleri incele.",
+        "expected_tool": "search_web",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0275",
+        "query": "siber güvenlik alanındaki son teknolojik gelişmeleri incele.",
+        "expected_tool": "search_web",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0276",
+        "query": "yapay zekâ hakkında resmî kurumların açıklamalarını bul.",
+        "expected_tool": "search_web",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0277",
+        "query": "robotik hakkında resmî kurumların açıklamalarını bul.",
+        "expected_tool": "search_web",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0278",
+        "query": "enerji hakkında resmî kurumların açıklamalarını bul.",
+        "expected_tool": "search_web",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0279",
+        "query": "eğitim hakkında resmî kurumların açıklamalarını bul.",
+        "expected_tool": "search_web",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0280",
+        "query": "siber güvenlik hakkında resmî kurumların açıklamalarını bul.",
+        "expected_tool": "search_web",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0281",
+        "query": "yapay zekâ konusunda yakın zamanda yapılan araştırmaları bul.",
+        "expected_tool": "search_web",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0282",
+        "query": "robotik konusunda yakın zamanda yapılan araştırmaları bul.",
+        "expected_tool": "search_web",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0283",
+        "query": "enerji konusunda yakın zamanda yapılan araştırmaları bul.",
+        "expected_tool": "search_web",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0284",
+        "query": "eğitim konusunda yakın zamanda yapılan araştırmaları bul.",
+        "expected_tool": "search_web",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0285",
+        "query": "siber güvenlik konusunda yakın zamanda yapılan araştırmaları bul.",
+        "expected_tool": "search_web",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0286",
+        "query": "yapay zekâ alanındaki güncel raporlara ulaş.",
+        "expected_tool": "search_web",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0287",
+        "query": "robotik alanındaki güncel raporlara ulaş.",
+        "expected_tool": "search_web",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0288",
+        "query": "enerji alanındaki güncel raporlara ulaş.",
+        "expected_tool": "search_web",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0289",
+        "query": "eğitim alanındaki güncel raporlara ulaş.",
+        "expected_tool": "search_web",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0290",
+        "query": "siber güvenlik alanındaki güncel raporlara ulaş.",
+        "expected_tool": "search_web",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0291",
+        "query": "yapay zekâ hakkında internette yayımlanan istatistikleri araştır.",
+        "expected_tool": "search_web",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0292",
+        "query": "robotik hakkında internette yayımlanan istatistikleri araştır.",
+        "expected_tool": "search_web",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0293",
+        "query": "enerji hakkında internette yayımlanan istatistikleri araştır.",
+        "expected_tool": "search_web",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0294",
+        "query": "eğitim hakkında internette yayımlanan istatistikleri araştır.",
+        "expected_tool": "search_web",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0295",
+        "query": "siber güvenlik hakkında internette yayımlanan istatistikleri araştır.",
+        "expected_tool": "search_web",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0296",
+        "query": "yapay zekâ konusunda farklı kaynaklardan güncel bilgi topla.",
+        "expected_tool": "search_web",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0297",
+        "query": "robotik konusunda farklı kaynaklardan güncel bilgi topla.",
+        "expected_tool": "search_web",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0298",
+        "query": "enerji konusunda farklı kaynaklardan güncel bilgi topla.",
+        "expected_tool": "search_web",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0299",
+        "query": "eğitim konusunda farklı kaynaklardan güncel bilgi topla.",
+        "expected_tool": "search_web",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0300",
+        "query": "siber güvenlik konusunda farklı kaynaklardan güncel bilgi topla.",
+        "expected_tool": "search_web",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0301",
+        "query": "'Bugün yeni bir proje başlattık.' ifadesini İngilizceye çevir.",
+        "expected_tool": "translate",
+        "difficulty": "easy",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0302",
+        "query": "'Araştırma sonuçları oldukça umut verici.' ifadesini İngilizceye çevir.",
+        "expected_tool": "translate",
+        "difficulty": "easy",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0303",
+        "query": "'Yarın toplantıya katılacağım.' ifadesini İngilizceye çevir.",
+        "expected_tool": "translate",
+        "difficulty": "easy",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0304",
+        "query": "'Teknoloji hayatımızı değiştiriyor.' ifadesini İngilizceye çevir.",
+        "expected_tool": "translate",
+        "difficulty": "easy",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0305",
+        "query": "'Bu konuda daha fazla bilgi edinmek istiyorum.' ifadesini İngilizceye çevir.",
+        "expected_tool": "translate",
+        "difficulty": "easy",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0306",
+        "query": "'Bugün yeni bir proje başlattık.' cümlesinin Almanca karşılığını yaz.",
+        "expected_tool": "translate",
+        "difficulty": "medium",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0307",
+        "query": "'Araştırma sonuçları oldukça umut verici.' cümlesinin Almanca karşılığını yaz.",
+        "expected_tool": "translate",
+        "difficulty": "medium",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0308",
+        "query": "'Yarın toplantıya katılacağım.' cümlesinin Almanca karşılığını yaz.",
+        "expected_tool": "translate",
+        "difficulty": "medium",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0309",
+        "query": "'Teknoloji hayatımızı değiştiriyor.' cümlesinin Almanca karşılığını yaz.",
+        "expected_tool": "translate",
+        "difficulty": "medium",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0310",
+        "query": "'Bu konuda daha fazla bilgi edinmek istiyorum.' cümlesinin Almanca karşılığını yaz.",
+        "expected_tool": "translate",
+        "difficulty": "medium",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0311",
+        "query": "'Dosyaları dün teslim ettim.' ifadesini Fransızcaya aktar.",
+        "expected_tool": "translate",
+        "difficulty": "hard",
+        "split": "development"
+    },
+    {
+        "id": "TS_0312",
+        "query": "'Tren istasyona geç ulaştı.' ifadesini Fransızcaya aktar.",
+        "expected_tool": "translate",
+        "difficulty": "hard",
+        "split": "development"
+    },
+    {
+        "id": "TS_0313",
+        "query": "'Bu kitap oldukça sürükleyici.' ifadesini Fransızcaya aktar.",
+        "expected_tool": "translate",
+        "difficulty": "hard",
+        "split": "development"
+    },
+    {
+        "id": "TS_0314",
+        "query": "'Pencereyi kapatabilir misiniz?' ifadesini Fransızcaya aktar.",
+        "expected_tool": "translate",
+        "difficulty": "hard",
+        "split": "development"
+    },
+    {
+        "id": "TS_0315",
+        "query": "'Yeni bir dil öğreniyorum.' ifadesini Fransızcaya aktar.",
+        "expected_tool": "translate",
+        "difficulty": "hard",
+        "split": "development"
+    },
+    {
+        "id": "TS_0316",
+        "query": "'Dosyaları dün teslim ettim.' cümlesini İspanyolcaya tercüme et.",
+        "expected_tool": "translate",
+        "difficulty": "easy",
+        "split": "development"
+    },
+    {
+        "id": "TS_0317",
+        "query": "'Tren istasyona geç ulaştı.' cümlesini İspanyolcaya tercüme et.",
+        "expected_tool": "translate",
+        "difficulty": "easy",
+        "split": "development"
+    },
+    {
+        "id": "TS_0318",
+        "query": "'Bu kitap oldukça sürükleyici.' cümlesini İspanyolcaya tercüme et.",
+        "expected_tool": "translate",
+        "difficulty": "easy",
+        "split": "development"
+    },
+    {
+        "id": "TS_0319",
+        "query": "'Pencereyi kapatabilir misiniz?' cümlesini İspanyolcaya tercüme et.",
+        "expected_tool": "translate",
+        "difficulty": "easy",
+        "split": "development"
+    },
+    {
+        "id": "TS_0320",
+        "query": "'Yeni bir dil öğreniyorum.' cümlesini İspanyolcaya tercüme et.",
+        "expected_tool": "translate",
+        "difficulty": "easy",
+        "split": "development"
+    },
+    {
+        "id": "TS_0321",
+        "query": "'Başvurular cuma günü sona erecek.' ifadesinin İtalyanca karşılığı nedir?",
+        "expected_tool": "translate",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0322",
+        "query": "'Anahtarlarımı evde unutmuşum.' ifadesinin İtalyanca karşılığı nedir?",
+        "expected_tool": "translate",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0323",
+        "query": "'Deney sırasında beklenmedik bir sonuç elde edildi.' ifadesinin İtalyanca karşılığı nedir?",
+        "expected_tool": "translate",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0324",
+        "query": "'Kütüphane hafta sonları kapalıdır.' ifadesinin İtalyanca karşılığı nedir?",
+        "expected_tool": "translate",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0325",
+        "query": "'Karar vermeden önce seçenekleri değerlendirmeliyiz.' ifadesinin İtalyanca karşılığı nedir?",
+        "expected_tool": "translate",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0326",
+        "query": "'Başvurular cuma günü sona erecek.' cümlesini anlamını koruyarak İngilizceye aktar.",
+        "expected_tool": "translate",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0327",
+        "query": "'Anahtarlarımı evde unutmuşum.' cümlesini anlamını koruyarak İngilizceye aktar.",
+        "expected_tool": "translate",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0328",
+        "query": "'Deney sırasında beklenmedik bir sonuç elde edildi.' cümlesini anlamını koruyarak İngilizceye aktar.",
+        "expected_tool": "translate",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0329",
+        "query": "'Kütüphane hafta sonları kapalıdır.' cümlesini anlamını koruyarak İngilizceye aktar.",
+        "expected_tool": "translate",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0330",
+        "query": "'Karar vermeden önce seçenekleri değerlendirmeliyiz.' cümlesini anlamını koruyarak İngilizceye aktar.",
+        "expected_tool": "translate",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0331",
+        "query": "'Başvurular cuma günü sona erecek.' ifadesini Japoncaya çevir.",
+        "expected_tool": "translate",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0332",
+        "query": "'Anahtarlarımı evde unutmuşum.' ifadesini Japoncaya çevir.",
+        "expected_tool": "translate",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0333",
+        "query": "'Deney sırasında beklenmedik bir sonuç elde edildi.' ifadesini Japoncaya çevir.",
+        "expected_tool": "translate",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0334",
+        "query": "'Kütüphane hafta sonları kapalıdır.' ifadesini Japoncaya çevir.",
+        "expected_tool": "translate",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0335",
+        "query": "'Karar vermeden önce seçenekleri değerlendirmeliyiz.' ifadesini Japoncaya çevir.",
+        "expected_tool": "translate",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0336",
+        "query": "'Başvurular cuma günü sona erecek.' cümlesini Rusça olarak yaz.",
+        "expected_tool": "translate",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0337",
+        "query": "'Anahtarlarımı evde unutmuşum.' cümlesini Rusça olarak yaz.",
+        "expected_tool": "translate",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0338",
+        "query": "'Deney sırasında beklenmedik bir sonuç elde edildi.' cümlesini Rusça olarak yaz.",
+        "expected_tool": "translate",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0339",
+        "query": "'Kütüphane hafta sonları kapalıdır.' cümlesini Rusça olarak yaz.",
+        "expected_tool": "translate",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0340",
+        "query": "'Karar vermeden önce seçenekleri değerlendirmeliyiz.' cümlesini Rusça olarak yaz.",
+        "expected_tool": "translate",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0341",
+        "query": "'Başvurular cuma günü sona erecek.' ifadesini Arapçaya tercüme et.",
+        "expected_tool": "translate",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0342",
+        "query": "'Anahtarlarımı evde unutmuşum.' ifadesini Arapçaya tercüme et.",
+        "expected_tool": "translate",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0343",
+        "query": "'Deney sırasında beklenmedik bir sonuç elde edildi.' ifadesini Arapçaya tercüme et.",
+        "expected_tool": "translate",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0344",
+        "query": "'Kütüphane hafta sonları kapalıdır.' ifadesini Arapçaya tercüme et.",
+        "expected_tool": "translate",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0345",
+        "query": "'Karar vermeden önce seçenekleri değerlendirmeliyiz.' ifadesini Arapçaya tercüme et.",
+        "expected_tool": "translate",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0346",
+        "query": "'Başvurular cuma günü sona erecek.' cümlesini doğal bir İngilizceyle ifade et.",
+        "expected_tool": "translate",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0347",
+        "query": "'Anahtarlarımı evde unutmuşum.' cümlesini doğal bir İngilizceyle ifade et.",
+        "expected_tool": "translate",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0348",
+        "query": "'Deney sırasında beklenmedik bir sonuç elde edildi.' cümlesini doğal bir İngilizceyle ifade et.",
+        "expected_tool": "translate",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0349",
+        "query": "'Kütüphane hafta sonları kapalıdır.' cümlesini doğal bir İngilizceyle ifade et.",
+        "expected_tool": "translate",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0350",
+        "query": "'Karar vermeden önce seçenekleri değerlendirmeliyiz.' cümlesini doğal bir İngilizceyle ifade et.",
+        "expected_tool": "translate",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0351",
+        "query": "Şu metni özetle: Güneş enerjisi yenilenebilir bir kaynaktır. Elektrik üretiminde kullanılabilir. Fosil yakıtlara bağımlılığı azaltabilir.",
+        "expected_tool": "summarize",
+        "difficulty": "easy",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0352",
+        "query": "Şu metni özetle: Düzenli egzersiz fiziksel sağlığı destekler. Uyku kalitesini iyileştirebilir. Günlük hareket önemlidir.",
+        "expected_tool": "summarize",
+        "difficulty": "easy",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0353",
+        "query": "Şu metni özetle: Yapay zekâ verilerden örüntüler öğrenebilir. Birçok sektörde kullanılmaktadır. İnsan denetimi önemlidir.",
+        "expected_tool": "summarize",
+        "difficulty": "easy",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0354",
+        "query": "Şu metni özetle: Su kaynakları sınırlıdır. Tasarruflu kullanım çevreyi korur. İsrafın azaltılması gerekir.",
+        "expected_tool": "summarize",
+        "difficulty": "easy",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0355",
+        "query": "Şu metni özetle: Eğitim bireylerin gelişimini destekler. Teknoloji öğrenme süreçlerini çeşitlendirir. Öğretmenler önemli bir rol üstlenir.",
+        "expected_tool": "summarize",
+        "difficulty": "easy",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0356",
+        "query": "Bu metni tek cümleye indir: Güneş enerjisi yenilenebilir bir kaynaktır. Elektrik üretiminde kullanılabilir. Fosil yakıtlara bağımlılığı azaltabilir.",
+        "expected_tool": "summarize",
+        "difficulty": "medium",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0357",
+        "query": "Bu metni tek cümleye indir: Düzenli egzersiz fiziksel sağlığı destekler. Uyku kalitesini iyileştirebilir. Günlük hareket önemlidir.",
+        "expected_tool": "summarize",
+        "difficulty": "medium",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0358",
+        "query": "Bu metni tek cümleye indir: Yapay zekâ verilerden örüntüler öğrenebilir. Birçok sektörde kullanılmaktadır. İnsan denetimi önemlidir.",
+        "expected_tool": "summarize",
+        "difficulty": "medium",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0359",
+        "query": "Bu metni tek cümleye indir: Su kaynakları sınırlıdır. Tasarruflu kullanım çevreyi korur. İsrafın azaltılması gerekir.",
+        "expected_tool": "summarize",
+        "difficulty": "medium",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0360",
+        "query": "Bu metni tek cümleye indir: Eğitim bireylerin gelişimini destekler. Teknoloji öğrenme süreçlerini çeşitlendirir. Öğretmenler önemli bir rol üstlenir.",
+        "expected_tool": "summarize",
+        "difficulty": "medium",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0361",
+        "query": "Şu paragrafın ana fikrini yaz: Elektrikli araçlar bataryalarla çalışır. Şarj altyapısının yaygınlaşması kullanımı kolaylaştırır.",
+        "expected_tool": "summarize",
+        "difficulty": "hard",
+        "split": "development"
+    },
+    {
+        "id": "TS_0362",
+        "query": "Şu paragrafın ana fikrini yaz: Arılar bitkilerin tozlaşmasına katkı sağlar. Yaşam alanlarının korunması önemlidir.",
+        "expected_tool": "summarize",
+        "difficulty": "hard",
+        "split": "development"
+    },
+    {
+        "id": "TS_0363",
+        "query": "Şu paragrafın ana fikrini yaz: Uzaktan çalışma ulaşım ihtiyacını azaltabilir. Ancak ekip iletişimi dikkatle yönetilmelidir.",
+        "expected_tool": "summarize",
+        "difficulty": "hard",
+        "split": "development"
+    },
+    {
+        "id": "TS_0364",
+        "query": "Şu paragrafın ana fikrini yaz: Şehirlerde yeşil alanlar sıcaklık artışını sınırlayabilir. Parklar sosyal yaşamı destekler.",
+        "expected_tool": "summarize",
+        "difficulty": "hard",
+        "split": "development"
+    },
+    {
+        "id": "TS_0365",
+        "query": "Şu paragrafın ana fikrini yaz: Veri güvenliği düzenli yedekleme gerektirir. Erişim yetkileri kontrol edilmelidir.",
+        "expected_tool": "summarize",
+        "difficulty": "hard",
+        "split": "development"
+    },
+    {
+        "id": "TS_0366",
+        "query": "Bu metindeki temel noktaları kısaca aktar: Elektrikli araçlar bataryalarla çalışır. Şarj altyapısının yaygınlaşması kullanımı kolaylaştırır.",
+        "expected_tool": "summarize",
+        "difficulty": "easy",
+        "split": "development"
+    },
+    {
+        "id": "TS_0367",
+        "query": "Bu metindeki temel noktaları kısaca aktar: Arılar bitkilerin tozlaşmasına katkı sağlar. Yaşam alanlarının korunması önemlidir.",
+        "expected_tool": "summarize",
+        "difficulty": "easy",
+        "split": "development"
+    },
+    {
+        "id": "TS_0368",
+        "query": "Bu metindeki temel noktaları kısaca aktar: Uzaktan çalışma ulaşım ihtiyacını azaltabilir. Ancak ekip iletişimi dikkatle yönetilmelidir.",
+        "expected_tool": "summarize",
+        "difficulty": "easy",
+        "split": "development"
+    },
+    {
+        "id": "TS_0369",
+        "query": "Bu metindeki temel noktaları kısaca aktar: Şehirlerde yeşil alanlar sıcaklık artışını sınırlayabilir. Parklar sosyal yaşamı destekler.",
+        "expected_tool": "summarize",
+        "difficulty": "easy",
+        "split": "development"
+    },
+    {
+        "id": "TS_0370",
+        "query": "Bu metindeki temel noktaları kısaca aktar: Veri güvenliği düzenli yedekleme gerektirir. Erişim yetkileri kontrol edilmelidir.",
+        "expected_tool": "summarize",
+        "difficulty": "easy",
+        "split": "development"
+    },
+    {
+        "id": "TS_0371",
+        "query": "Şu açıklamayı anlamını koruyarak kısalt: Bir müze tarihi eserleri korur ve ziyaretçilere sunar. Sergiler kültürel mirasın tanınmasını sağlar.",
+        "expected_tool": "summarize",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0372",
+        "query": "Şu açıklamayı anlamını koruyarak kısalt: Demiryolu taşımacılığı yüksek yolcu kapasitesine sahiptir. Altyapı yatırımları ulaşım verimliliğini etkiler.",
+        "expected_tool": "summarize",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0373",
+        "query": "Şu açıklamayı anlamını koruyarak kısalt: Toprak erozyonu tarımsal verimliliği azaltır. Bitki örtüsü toprağın korunmasına yardımcı olur.",
+        "expected_tool": "summarize",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0374",
+        "query": "Şu açıklamayı anlamını koruyarak kısalt: Açık kaynak yazılımlar kaynak kodunun incelenmesine olanak tanır. Topluluk katkıları geliştirme sürecini destekler.",
+        "expected_tool": "summarize",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0375",
+        "query": "Şu açıklamayı anlamını koruyarak kısalt: Gıda saklama koşulları ürünlerin dayanıklılığını etkiler. Uygun sıcaklık ve hijyen bozulma riskini azaltır.",
+        "expected_tool": "summarize",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0376",
+        "query": "Bu paragrafın kısa bir özetini hazırla: Bir müze tarihi eserleri korur ve ziyaretçilere sunar. Sergiler kültürel mirasın tanınmasını sağlar.",
+        "expected_tool": "summarize",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0377",
+        "query": "Bu paragrafın kısa bir özetini hazırla: Demiryolu taşımacılığı yüksek yolcu kapasitesine sahiptir. Altyapı yatırımları ulaşım verimliliğini etkiler.",
+        "expected_tool": "summarize",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0378",
+        "query": "Bu paragrafın kısa bir özetini hazırla: Toprak erozyonu tarımsal verimliliği azaltır. Bitki örtüsü toprağın korunmasına yardımcı olur.",
+        "expected_tool": "summarize",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0379",
+        "query": "Bu paragrafın kısa bir özetini hazırla: Açık kaynak yazılımlar kaynak kodunun incelenmesine olanak tanır. Topluluk katkıları geliştirme sürecini destekler.",
+        "expected_tool": "summarize",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0380",
+        "query": "Bu paragrafın kısa bir özetini hazırla: Gıda saklama koşulları ürünlerin dayanıklılığını etkiler. Uygun sıcaklık ve hijyen bozulma riskini azaltır.",
+        "expected_tool": "summarize",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0381",
+        "query": "Şu metni iki kısa maddeyle özetle: Bir müze tarihi eserleri korur ve ziyaretçilere sunar. Sergiler kültürel mirasın tanınmasını sağlar.",
+        "expected_tool": "summarize",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0382",
+        "query": "Şu metni iki kısa maddeyle özetle: Demiryolu taşımacılığı yüksek yolcu kapasitesine sahiptir. Altyapı yatırımları ulaşım verimliliğini etkiler.",
+        "expected_tool": "summarize",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0383",
+        "query": "Şu metni iki kısa maddeyle özetle: Toprak erozyonu tarımsal verimliliği azaltır. Bitki örtüsü toprağın korunmasına yardımcı olur.",
+        "expected_tool": "summarize",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0384",
+        "query": "Şu metni iki kısa maddeyle özetle: Açık kaynak yazılımlar kaynak kodunun incelenmesine olanak tanır. Topluluk katkıları geliştirme sürecini destekler.",
+        "expected_tool": "summarize",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0385",
+        "query": "Şu metni iki kısa maddeyle özetle: Gıda saklama koşulları ürünlerin dayanıklılığını etkiler. Uygun sıcaklık ve hijyen bozulma riskini azaltır.",
+        "expected_tool": "summarize",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0386",
+        "query": "Bu açıklamanın en önemli mesajını belirt: Bir müze tarihi eserleri korur ve ziyaretçilere sunar. Sergiler kültürel mirasın tanınmasını sağlar.",
+        "expected_tool": "summarize",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0387",
+        "query": "Bu açıklamanın en önemli mesajını belirt: Demiryolu taşımacılığı yüksek yolcu kapasitesine sahiptir. Altyapı yatırımları ulaşım verimliliğini etkiler.",
+        "expected_tool": "summarize",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0388",
+        "query": "Bu açıklamanın en önemli mesajını belirt: Toprak erozyonu tarımsal verimliliği azaltır. Bitki örtüsü toprağın korunmasına yardımcı olur.",
+        "expected_tool": "summarize",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0389",
+        "query": "Bu açıklamanın en önemli mesajını belirt: Açık kaynak yazılımlar kaynak kodunun incelenmesine olanak tanır. Topluluk katkıları geliştirme sürecini destekler.",
+        "expected_tool": "summarize",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0390",
+        "query": "Bu açıklamanın en önemli mesajını belirt: Gıda saklama koşulları ürünlerin dayanıklılığını etkiler. Uygun sıcaklık ve hijyen bozulma riskini azaltır.",
+        "expected_tool": "summarize",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0391",
+        "query": "Şu metindeki ayrıntıları çıkararak özet oluştur: Bir müze tarihi eserleri korur ve ziyaretçilere sunar. Sergiler kültürel mirasın tanınmasını sağlar.",
+        "expected_tool": "summarize",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0392",
+        "query": "Şu metindeki ayrıntıları çıkararak özet oluştur: Demiryolu taşımacılığı yüksek yolcu kapasitesine sahiptir. Altyapı yatırımları ulaşım verimliliğini etkiler.",
+        "expected_tool": "summarize",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0393",
+        "query": "Şu metindeki ayrıntıları çıkararak özet oluştur: Toprak erozyonu tarımsal verimliliği azaltır. Bitki örtüsü toprağın korunmasına yardımcı olur.",
+        "expected_tool": "summarize",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0394",
+        "query": "Şu metindeki ayrıntıları çıkararak özet oluştur: Açık kaynak yazılımlar kaynak kodunun incelenmesine olanak tanır. Topluluk katkıları geliştirme sürecini destekler.",
+        "expected_tool": "summarize",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0395",
+        "query": "Şu metindeki ayrıntıları çıkararak özet oluştur: Gıda saklama koşulları ürünlerin dayanıklılığını etkiler. Uygun sıcaklık ve hijyen bozulma riskini azaltır.",
+        "expected_tool": "summarize",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0396",
+        "query": "Bu paragrafı kısa bir yönetici özetine dönüştür: Bir müze tarihi eserleri korur ve ziyaretçilere sunar. Sergiler kültürel mirasın tanınmasını sağlar.",
+        "expected_tool": "summarize",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0397",
+        "query": "Bu paragrafı kısa bir yönetici özetine dönüştür: Demiryolu taşımacılığı yüksek yolcu kapasitesine sahiptir. Altyapı yatırımları ulaşım verimliliğini etkiler.",
+        "expected_tool": "summarize",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0398",
+        "query": "Bu paragrafı kısa bir yönetici özetine dönüştür: Toprak erozyonu tarımsal verimliliği azaltır. Bitki örtüsü toprağın korunmasına yardımcı olur.",
+        "expected_tool": "summarize",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0399",
+        "query": "Bu paragrafı kısa bir yönetici özetine dönüştür: Açık kaynak yazılımlar kaynak kodunun incelenmesine olanak tanır. Topluluk katkıları geliştirme sürecini destekler.",
+        "expected_tool": "summarize",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0400",
+        "query": "Bu paragrafı kısa bir yönetici özetine dönüştür: Gıda saklama koşulları ürünlerin dayanıklılığını etkiler. Uygun sıcaklık ve hijyen bozulma riskini azaltır.",
+        "expected_tool": "summarize",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0401",
+        "query": "Şu metinden kişi adını çıkar: Ali, Ankara'da yaşayan bir doktordur.",
+        "expected_tool": "extract_information",
+        "difficulty": "easy",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0402",
+        "query": "Şu metinden kişi adını çıkar: Elif, Konya'da çalışan bir mühendistir.",
+        "expected_tool": "extract_information",
+        "difficulty": "easy",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0403",
+        "query": "Şu metinden kişi adını çıkar: Deniz, İzmir'de yaşayan bir öğretmendir.",
+        "expected_tool": "extract_information",
+        "difficulty": "easy",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0404",
+        "query": "Şu metinden kişi adını çıkar: Mert, Bursa'da çalışan bir mimardır.",
+        "expected_tool": "extract_information",
+        "difficulty": "easy",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0405",
+        "query": "Şu metinden kişi adını çıkar: Zeynep, Antalya'da yaşayan bir avukattır.",
+        "expected_tool": "extract_information",
+        "difficulty": "easy",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0406",
+        "query": "Bu metindeki şehir bilgisini belirle: Ali, Ankara'da yaşayan bir doktordur.",
+        "expected_tool": "extract_information",
+        "difficulty": "medium",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0407",
+        "query": "Bu metindeki şehir bilgisini belirle: Elif, Konya'da çalışan bir mühendistir.",
+        "expected_tool": "extract_information",
+        "difficulty": "medium",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0408",
+        "query": "Bu metindeki şehir bilgisini belirle: Deniz, İzmir'de yaşayan bir öğretmendir.",
+        "expected_tool": "extract_information",
+        "difficulty": "medium",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0409",
+        "query": "Bu metindeki şehir bilgisini belirle: Mert, Bursa'da çalışan bir mimardır.",
+        "expected_tool": "extract_information",
+        "difficulty": "medium",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0410",
+        "query": "Bu metindeki şehir bilgisini belirle: Zeynep, Antalya'da yaşayan bir avukattır.",
+        "expected_tool": "extract_information",
+        "difficulty": "medium",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0411",
+        "query": "Şu metinden meslek bilgisini çıkar: Selin, Eskişehir'de çalışan bir eczacıdır.",
+        "expected_tool": "extract_information",
+        "difficulty": "hard",
+        "split": "development"
+    },
+    {
+        "id": "TS_0412",
+        "query": "Şu metinden meslek bilgisini çıkar: Kerem, Samsun'da yaşayan bir pilot.",
+        "expected_tool": "extract_information",
+        "difficulty": "hard",
+        "split": "development"
+    },
+    {
+        "id": "TS_0413",
+        "query": "Şu metinden meslek bilgisini çıkar: Ece, Muğla'da çalışan bir tasarımcıdır.",
+        "expected_tool": "extract_information",
+        "difficulty": "hard",
+        "split": "development"
+    },
+    {
+        "id": "TS_0414",
+        "query": "Şu metinden meslek bilgisini çıkar: Burak, Adana'da yaşayan bir veteriner.",
+        "expected_tool": "extract_information",
+        "difficulty": "hard",
+        "split": "development"
+    },
+    {
+        "id": "TS_0415",
+        "query": "Şu metinden meslek bilgisini çıkar: Aslı, Trabzon'da çalışan bir hemşiredir.",
+        "expected_tool": "extract_information",
+        "difficulty": "hard",
+        "split": "development"
+    },
+    {
+        "id": "TS_0416",
+        "query": "Bu metindeki kişi ve şehir bilgilerini listele: Selin, Eskişehir'de çalışan bir eczacıdır.",
+        "expected_tool": "extract_information",
+        "difficulty": "easy",
+        "split": "development"
+    },
+    {
+        "id": "TS_0417",
+        "query": "Bu metindeki kişi ve şehir bilgilerini listele: Kerem, Samsun'da yaşayan bir pilot.",
+        "expected_tool": "extract_information",
+        "difficulty": "easy",
+        "split": "development"
+    },
+    {
+        "id": "TS_0418",
+        "query": "Bu metindeki kişi ve şehir bilgilerini listele: Ece, Muğla'da çalışan bir tasarımcıdır.",
+        "expected_tool": "extract_information",
+        "difficulty": "easy",
+        "split": "development"
+    },
+    {
+        "id": "TS_0419",
+        "query": "Bu metindeki kişi ve şehir bilgilerini listele: Burak, Adana'da yaşayan bir veteriner.",
+        "expected_tool": "extract_information",
+        "difficulty": "easy",
+        "split": "development"
+    },
+    {
+        "id": "TS_0420",
+        "query": "Bu metindeki kişi ve şehir bilgilerini listele: Aslı, Trabzon'da çalışan bir hemşiredir.",
+        "expected_tool": "extract_information",
+        "difficulty": "easy",
+        "split": "development"
+    },
+    {
+        "id": "TS_0421",
+        "query": "Şu metinden adı ve mesleği belirle: Gaziantep'te yaşayan Oğuz'un mesleği aşçılıktır.",
+        "expected_tool": "extract_information",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0422",
+        "query": "Şu metinden adı ve mesleği belirle: Fotoğrafçı Derya, Mardin'de ikamet ediyor.",
+        "expected_tool": "extract_information",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0423",
+        "query": "Şu metinden adı ve mesleği belirle: Bolu'da çalışan gazetecinin adı Cem'dir.",
+        "expected_tool": "extract_information",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0424",
+        "query": "Şu metinden adı ve mesleği belirle: İpek mesleğini Edirne'de diş hekimi olarak sürdürüyor.",
+        "expected_tool": "extract_information",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0425",
+        "query": "Şu metinden adı ve mesleği belirle: Kars'ta ikamet eden Tolga bir elektrik teknisyenidir.",
+        "expected_tool": "extract_information",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0426",
+        "query": "Bu metindeki kişi, şehir ve mesleği JSON olarak çıkar: Gaziantep'te yaşayan Oğuz'un mesleği aşçılıktır.",
+        "expected_tool": "extract_information",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0427",
+        "query": "Bu metindeki kişi, şehir ve mesleği JSON olarak çıkar: Fotoğrafçı Derya, Mardin'de ikamet ediyor.",
+        "expected_tool": "extract_information",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0428",
+        "query": "Bu metindeki kişi, şehir ve mesleği JSON olarak çıkar: Bolu'da çalışan gazetecinin adı Cem'dir.",
+        "expected_tool": "extract_information",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0429",
+        "query": "Bu metindeki kişi, şehir ve mesleği JSON olarak çıkar: İpek mesleğini Edirne'de diş hekimi olarak sürdürüyor.",
+        "expected_tool": "extract_information",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0430",
+        "query": "Bu metindeki kişi, şehir ve mesleği JSON olarak çıkar: Kars'ta ikamet eden Tolga bir elektrik teknisyenidir.",
+        "expected_tool": "extract_information",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0431",
+        "query": "Şu ifadeden kişinin yaşadığı yeri tespit et: Gaziantep'te yaşayan Oğuz'un mesleği aşçılıktır.",
+        "expected_tool": "extract_information",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0432",
+        "query": "Şu ifadeden kişinin yaşadığı yeri tespit et: Fotoğrafçı Derya, Mardin'de ikamet ediyor.",
+        "expected_tool": "extract_information",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0433",
+        "query": "Şu ifadeden kişinin yaşadığı yeri tespit et: Bolu'da çalışan gazetecinin adı Cem'dir.",
+        "expected_tool": "extract_information",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0434",
+        "query": "Şu ifadeden kişinin yaşadığı yeri tespit et: İpek mesleğini Edirne'de diş hekimi olarak sürdürüyor.",
+        "expected_tool": "extract_information",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0435",
+        "query": "Şu ifadeden kişinin yaşadığı yeri tespit et: Kars'ta ikamet eden Tolga bir elektrik teknisyenidir.",
+        "expected_tool": "extract_information",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0436",
+        "query": "Bu metinde belirtilen kişinin işini bul: Gaziantep'te yaşayan Oğuz'un mesleği aşçılıktır.",
+        "expected_tool": "extract_information",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0437",
+        "query": "Bu metinde belirtilen kişinin işini bul: Fotoğrafçı Derya, Mardin'de ikamet ediyor.",
+        "expected_tool": "extract_information",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0438",
+        "query": "Bu metinde belirtilen kişinin işini bul: Bolu'da çalışan gazetecinin adı Cem'dir.",
+        "expected_tool": "extract_information",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0439",
+        "query": "Bu metinde belirtilen kişinin işini bul: İpek mesleğini Edirne'de diş hekimi olarak sürdürüyor.",
+        "expected_tool": "extract_information",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0440",
+        "query": "Bu metinde belirtilen kişinin işini bul: Kars'ta ikamet eden Tolga bir elektrik teknisyenidir.",
+        "expected_tool": "extract_information",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0441",
+        "query": "Şu metindeki kişi bilgilerini yapılandırılmış biçimde çıkar: Gaziantep'te yaşayan Oğuz'un mesleği aşçılıktır.",
+        "expected_tool": "extract_information",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0442",
+        "query": "Şu metindeki kişi bilgilerini yapılandırılmış biçimde çıkar: Fotoğrafçı Derya, Mardin'de ikamet ediyor.",
+        "expected_tool": "extract_information",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0443",
+        "query": "Şu metindeki kişi bilgilerini yapılandırılmış biçimde çıkar: Bolu'da çalışan gazetecinin adı Cem'dir.",
+        "expected_tool": "extract_information",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0444",
+        "query": "Şu metindeki kişi bilgilerini yapılandırılmış biçimde çıkar: İpek mesleğini Edirne'de diş hekimi olarak sürdürüyor.",
+        "expected_tool": "extract_information",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0445",
+        "query": "Şu metindeki kişi bilgilerini yapılandırılmış biçimde çıkar: Kars'ta ikamet eden Tolga bir elektrik teknisyenidir.",
+        "expected_tool": "extract_information",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0446",
+        "query": "Bu metinden ad, konum ve meslek alanlarını ayıkla: Gaziantep'te yaşayan Oğuz'un mesleği aşçılıktır.",
+        "expected_tool": "extract_information",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0447",
+        "query": "Bu metinden ad, konum ve meslek alanlarını ayıkla: Fotoğrafçı Derya, Mardin'de ikamet ediyor.",
+        "expected_tool": "extract_information",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0448",
+        "query": "Bu metinden ad, konum ve meslek alanlarını ayıkla: Bolu'da çalışan gazetecinin adı Cem'dir.",
+        "expected_tool": "extract_information",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0449",
+        "query": "Bu metinden ad, konum ve meslek alanlarını ayıkla: İpek mesleğini Edirne'de diş hekimi olarak sürdürüyor.",
+        "expected_tool": "extract_information",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0450",
+        "query": "Bu metinden ad, konum ve meslek alanlarını ayıkla: Kars'ta ikamet eden Tolga bir elektrik teknisyenidir.",
+        "expected_tool": "extract_information",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0451",
+        "query": "kullanici1@example.com adresine toplantı hatırlatması gönder.",
+        "expected_tool": "send_email",
+        "difficulty": "easy",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0452",
+        "query": "kullanici2@example.com adresine toplantı hatırlatması gönder.",
+        "expected_tool": "send_email",
+        "difficulty": "easy",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0453",
+        "query": "kullanici3@example.com adresine toplantı hatırlatması gönder.",
+        "expected_tool": "send_email",
+        "difficulty": "easy",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0454",
+        "query": "kullanici4@example.com adresine toplantı hatırlatması gönder.",
+        "expected_tool": "send_email",
+        "difficulty": "easy",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0455",
+        "query": "kullanici5@example.com adresine toplantı hatırlatması gönder.",
+        "expected_tool": "send_email",
+        "difficulty": "easy",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0456",
+        "query": "kullanici1@example.com adresine teşekkür e-postası gönder.",
+        "expected_tool": "send_email",
+        "difficulty": "medium",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0457",
+        "query": "kullanici2@example.com adresine teşekkür e-postası gönder.",
+        "expected_tool": "send_email",
+        "difficulty": "medium",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0458",
+        "query": "kullanici3@example.com adresine teşekkür e-postası gönder.",
+        "expected_tool": "send_email",
+        "difficulty": "medium",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0459",
+        "query": "kullanici4@example.com adresine teşekkür e-postası gönder.",
+        "expected_tool": "send_email",
+        "difficulty": "medium",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0460",
+        "query": "kullanici5@example.com adresine teşekkür e-postası gönder.",
+        "expected_tool": "send_email",
+        "difficulty": "medium",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0461",
+        "query": "kullanici1@example.com adresine görüşme talebimi ilet.",
+        "expected_tool": "send_email",
+        "difficulty": "hard",
+        "split": "development"
+    },
+    {
+        "id": "TS_0462",
+        "query": "kullanici2@example.com adresine görüşme talebimi ilet.",
+        "expected_tool": "send_email",
+        "difficulty": "hard",
+        "split": "development"
+    },
+    {
+        "id": "TS_0463",
+        "query": "kullanici3@example.com adresine görüşme talebimi ilet.",
+        "expected_tool": "send_email",
+        "difficulty": "hard",
+        "split": "development"
+    },
+    {
+        "id": "TS_0464",
+        "query": "kullanici4@example.com adresine görüşme talebimi ilet.",
+        "expected_tool": "send_email",
+        "difficulty": "hard",
+        "split": "development"
+    },
+    {
+        "id": "TS_0465",
+        "query": "kullanici5@example.com adresine görüşme talebimi ilet.",
+        "expected_tool": "send_email",
+        "difficulty": "hard",
+        "split": "development"
+    },
+    {
+        "id": "TS_0466",
+        "query": "kullanici1@example.com adresine başvurumu e-posta ile gönder.",
+        "expected_tool": "send_email",
+        "difficulty": "easy",
+        "split": "development"
+    },
+    {
+        "id": "TS_0467",
+        "query": "kullanici2@example.com adresine başvurumu e-posta ile gönder.",
+        "expected_tool": "send_email",
+        "difficulty": "easy",
+        "split": "development"
+    },
+    {
+        "id": "TS_0468",
+        "query": "kullanici3@example.com adresine başvurumu e-posta ile gönder.",
+        "expected_tool": "send_email",
+        "difficulty": "easy",
+        "split": "development"
+    },
+    {
+        "id": "TS_0469",
+        "query": "kullanici4@example.com adresine başvurumu e-posta ile gönder.",
+        "expected_tool": "send_email",
+        "difficulty": "easy",
+        "split": "development"
+    },
+    {
+        "id": "TS_0470",
+        "query": "kullanici5@example.com adresine başvurumu e-posta ile gönder.",
+        "expected_tool": "send_email",
+        "difficulty": "easy",
+        "split": "development"
+    },
+    {
+        "id": "TS_0471",
+        "query": "kullanici1@example.com adresine etkinlik daveti gönder.",
+        "expected_tool": "send_email",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0472",
+        "query": "kullanici2@example.com adresine etkinlik daveti gönder.",
+        "expected_tool": "send_email",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0473",
+        "query": "kullanici3@example.com adresine etkinlik daveti gönder.",
+        "expected_tool": "send_email",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0474",
+        "query": "kullanici4@example.com adresine etkinlik daveti gönder.",
+        "expected_tool": "send_email",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0475",
+        "query": "kullanici5@example.com adresine etkinlik daveti gönder.",
+        "expected_tool": "send_email",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0476",
+        "query": "kullanici1@example.com adresine toplantının ertelendiğini e-posta ile bildir.",
+        "expected_tool": "send_email",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0477",
+        "query": "kullanici2@example.com adresine toplantının ertelendiğini e-posta ile bildir.",
+        "expected_tool": "send_email",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0478",
+        "query": "kullanici3@example.com adresine toplantının ertelendiğini e-posta ile bildir.",
+        "expected_tool": "send_email",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0479",
+        "query": "kullanici4@example.com adresine toplantının ertelendiğini e-posta ile bildir.",
+        "expected_tool": "send_email",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0480",
+        "query": "kullanici5@example.com adresine toplantının ertelendiğini e-posta ile bildir.",
+        "expected_tool": "send_email",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0481",
+        "query": "kullanici1@example.com adresine katılımımı onaylayan bir e-posta gönder.",
+        "expected_tool": "send_email",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0482",
+        "query": "kullanici2@example.com adresine katılımımı onaylayan bir e-posta gönder.",
+        "expected_tool": "send_email",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0483",
+        "query": "kullanici3@example.com adresine katılımımı onaylayan bir e-posta gönder.",
+        "expected_tool": "send_email",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0484",
+        "query": "kullanici4@example.com adresine katılımımı onaylayan bir e-posta gönder.",
+        "expected_tool": "send_email",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0485",
+        "query": "kullanici5@example.com adresine katılımımı onaylayan bir e-posta gönder.",
+        "expected_tool": "send_email",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0486",
+        "query": "kullanici1@example.com adresine proje hakkında bilgi isteyen bir e-posta gönder.",
+        "expected_tool": "send_email",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0487",
+        "query": "kullanici2@example.com adresine proje hakkında bilgi isteyen bir e-posta gönder.",
+        "expected_tool": "send_email",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0488",
+        "query": "kullanici3@example.com adresine proje hakkında bilgi isteyen bir e-posta gönder.",
+        "expected_tool": "send_email",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0489",
+        "query": "kullanici4@example.com adresine proje hakkında bilgi isteyen bir e-posta gönder.",
+        "expected_tool": "send_email",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0490",
+        "query": "kullanici5@example.com adresine proje hakkında bilgi isteyen bir e-posta gönder.",
+        "expected_tool": "send_email",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0491",
+        "query": "kullanici1@example.com adresine teslim tarihini hatırlatan bir e-posta gönder.",
+        "expected_tool": "send_email",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0492",
+        "query": "kullanici2@example.com adresine teslim tarihini hatırlatan bir e-posta gönder.",
+        "expected_tool": "send_email",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0493",
+        "query": "kullanici3@example.com adresine teslim tarihini hatırlatan bir e-posta gönder.",
+        "expected_tool": "send_email",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0494",
+        "query": "kullanici4@example.com adresine teslim tarihini hatırlatan bir e-posta gönder.",
+        "expected_tool": "send_email",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0495",
+        "query": "kullanici5@example.com adresine teslim tarihini hatırlatan bir e-posta gönder.",
+        "expected_tool": "send_email",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0496",
+        "query": "kullanici1@example.com adresine görüşme saatini onaylayan bir e-posta ilet.",
+        "expected_tool": "send_email",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0497",
+        "query": "kullanici2@example.com adresine görüşme saatini onaylayan bir e-posta ilet.",
+        "expected_tool": "send_email",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0498",
+        "query": "kullanici3@example.com adresine görüşme saatini onaylayan bir e-posta ilet.",
+        "expected_tool": "send_email",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0499",
+        "query": "kullanici4@example.com adresine görüşme saatini onaylayan bir e-posta ilet.",
+        "expected_tool": "send_email",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0500",
+        "query": "kullanici5@example.com adresine görüşme saatini onaylayan bir e-posta ilet.",
+        "expected_tool": "send_email",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0501",
+        "query": "makine öğrenmesi nedir?",
+        "expected_tool": "no_tool",
+        "difficulty": "easy",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0502",
+        "query": "veri tabanı nedir?",
+        "expected_tool": "no_tool",
+        "difficulty": "easy",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0503",
+        "query": "algoritma nedir?",
+        "expected_tool": "no_tool",
+        "difficulty": "easy",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0504",
+        "query": "işletim sistemi nedir?",
+        "expected_tool": "no_tool",
+        "difficulty": "easy",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0505",
+        "query": "nesne yönelimli programlama nedir?",
+        "expected_tool": "no_tool",
+        "difficulty": "easy",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0506",
+        "query": "makine öğrenmesi kavramını açıkla.",
+        "expected_tool": "no_tool",
+        "difficulty": "medium",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0507",
+        "query": "veri tabanı kavramını açıkla.",
+        "expected_tool": "no_tool",
+        "difficulty": "medium",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0508",
+        "query": "algoritma kavramını açıkla.",
+        "expected_tool": "no_tool",
+        "difficulty": "medium",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0509",
+        "query": "işletim sistemi kavramını açıkla.",
+        "expected_tool": "no_tool",
+        "difficulty": "medium",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0510",
+        "query": "nesne yönelimli programlama kavramını açıkla.",
+        "expected_tool": "no_tool",
+        "difficulty": "medium",
+        "split": "example_pool"
+    },
+    {
+        "id": "TS_0511",
+        "query": "fotosentez nasıl çalışır?",
+        "expected_tool": "no_tool",
+        "difficulty": "hard",
+        "split": "development"
+    },
+    {
+        "id": "TS_0512",
+        "query": "yer çekimi nasıl çalışır?",
+        "expected_tool": "no_tool",
+        "difficulty": "hard",
+        "split": "development"
+    },
+    {
+        "id": "TS_0513",
+        "query": "asal sayı nasıl çalışır?",
+        "expected_tool": "no_tool",
+        "difficulty": "hard",
+        "split": "development"
+    },
+    {
+        "id": "TS_0514",
+        "query": "hücre bölünmesi nasıl çalışır?",
+        "expected_tool": "no_tool",
+        "difficulty": "hard",
+        "split": "development"
+    },
+    {
+        "id": "TS_0515",
+        "query": "ekosistem nasıl çalışır?",
+        "expected_tool": "no_tool",
+        "difficulty": "hard",
+        "split": "development"
+    },
+    {
+        "id": "TS_0516",
+        "query": "fotosentez hakkında temel bilgi ver.",
+        "expected_tool": "no_tool",
+        "difficulty": "easy",
+        "split": "development"
+    },
+    {
+        "id": "TS_0517",
+        "query": "yer çekimi hakkında temel bilgi ver.",
+        "expected_tool": "no_tool",
+        "difficulty": "easy",
+        "split": "development"
+    },
+    {
+        "id": "TS_0518",
+        "query": "asal sayı hakkında temel bilgi ver.",
+        "expected_tool": "no_tool",
+        "difficulty": "easy",
+        "split": "development"
+    },
+    {
+        "id": "TS_0519",
+        "query": "hücre bölünmesi hakkında temel bilgi ver.",
+        "expected_tool": "no_tool",
+        "difficulty": "easy",
+        "split": "development"
+    },
+    {
+        "id": "TS_0520",
+        "query": "ekosistem hakkında temel bilgi ver.",
+        "expected_tool": "no_tool",
+        "difficulty": "easy",
+        "split": "development"
+    },
+    {
+        "id": "TS_0521",
+        "query": "tümevarım neden önemlidir?",
+        "expected_tool": "no_tool",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0522",
+        "query": "atalet neden önemlidir?",
+        "expected_tool": "no_tool",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0523",
+        "query": "doğal seçilim neden önemlidir?",
+        "expected_tool": "no_tool",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0524",
+        "query": "arz ve talep neden önemlidir?",
+        "expected_tool": "no_tool",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0525",
+        "query": "elektromanyetik dalga neden önemlidir?",
+        "expected_tool": "no_tool",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0526",
+        "query": "tümevarım kavramını bir öğrenciye anlat.",
+        "expected_tool": "no_tool",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0527",
+        "query": "atalet kavramını bir öğrenciye anlat.",
+        "expected_tool": "no_tool",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0528",
+        "query": "doğal seçilim kavramını bir öğrenciye anlat.",
+        "expected_tool": "no_tool",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0529",
+        "query": "arz ve talep kavramını bir öğrenciye anlat.",
+        "expected_tool": "no_tool",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0530",
+        "query": "elektromanyetik dalga kavramını bir öğrenciye anlat.",
+        "expected_tool": "no_tool",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0531",
+        "query": "tümevarım konusunu basit bir örnekle açıkla.",
+        "expected_tool": "no_tool",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0532",
+        "query": "atalet konusunu basit bir örnekle açıkla.",
+        "expected_tool": "no_tool",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0533",
+        "query": "doğal seçilim konusunu basit bir örnekle açıkla.",
+        "expected_tool": "no_tool",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0534",
+        "query": "arz ve talep konusunu basit bir örnekle açıkla.",
+        "expected_tool": "no_tool",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0535",
+        "query": "elektromanyetik dalga konusunu basit bir örnekle açıkla.",
+        "expected_tool": "no_tool",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0536",
+        "query": "tümevarım kavramının temel özellikleri nelerdir?",
+        "expected_tool": "no_tool",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0537",
+        "query": "atalet kavramının temel özellikleri nelerdir?",
+        "expected_tool": "no_tool",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0538",
+        "query": "doğal seçilim kavramının temel özellikleri nelerdir?",
+        "expected_tool": "no_tool",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0539",
+        "query": "arz ve talep kavramının temel özellikleri nelerdir?",
+        "expected_tool": "no_tool",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0540",
+        "query": "elektromanyetik dalga kavramının temel özellikleri nelerdir?",
+        "expected_tool": "no_tool",
+        "difficulty": "medium",
+        "split": "test"
+    },
+    {
+        "id": "TS_0541",
+        "query": "tümevarım hakkında genel bir açıklama yap.",
+        "expected_tool": "no_tool",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0542",
+        "query": "atalet hakkında genel bir açıklama yap.",
+        "expected_tool": "no_tool",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0543",
+        "query": "doğal seçilim hakkında genel bir açıklama yap.",
+        "expected_tool": "no_tool",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0544",
+        "query": "arz ve talep hakkında genel bir açıklama yap.",
+        "expected_tool": "no_tool",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0545",
+        "query": "elektromanyetik dalga hakkında genel bir açıklama yap.",
+        "expected_tool": "no_tool",
+        "difficulty": "hard",
+        "split": "test"
+    },
+    {
+        "id": "TS_0546",
+        "query": "tümevarım kavramını günlük hayattan bir benzetmeyle anlat.",
+        "expected_tool": "no_tool",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0547",
+        "query": "atalet kavramını günlük hayattan bir benzetmeyle anlat.",
+        "expected_tool": "no_tool",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0548",
+        "query": "doğal seçilim kavramını günlük hayattan bir benzetmeyle anlat.",
+        "expected_tool": "no_tool",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0549",
+        "query": "arz ve talep kavramını günlük hayattan bir benzetmeyle anlat.",
+        "expected_tool": "no_tool",
+        "difficulty": "easy",
+        "split": "test"
+    },
+    {
+        "id": "TS_0550",
+        "query": "elektromanyetik dalga kavramını günlük hayattan bir benzetmeyle anlat.",
+        "expected_tool": "no_tool",
+        "difficulty": "easy",
+        "split": "test"
+    }
+]

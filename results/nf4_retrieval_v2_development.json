@@ -1,0 +1,3411 @@
+{
+    "timestamp": "2026-12-12T11:57:33.960570+00:00",
+    "model": "BILGEM-AI/Bilge-9B-base",
+    "precision": "NF4",
+    "compute_dtype": "bfloat16",
+    "double_quantization": false,
+    "method": "tool_retrieval_logit_mandatory_no_tool",
+    "split": "development",
+    "dataset_sha256": "de5c70f42566c54dff8f4df0b8bbc85ef456c063e87ea3ad6c436f60ecb9fb34",
+    "seed": 42,
+    "gpu": "NVIDIA L4",
+    "torch_version": "2.14.1+cu130",
+    "transformers_version": "5.24.1",
+    "bitsandbytes_version": "0.50.2",
+    "warmup_runs": 1,
+    "total_questions": 110,
+    "correct_answers": 93,
+    "accuracy": 0.8454545454545455,
+    "valid_selection_rate": 1.0,
+    "mean_latency_seconds": 0.09035904152738526,
+    "mean_generated_tokens": 0,
+    "peak_vram_gib": 6.390348434448242,
+    "results": [
+        {
+            "id": "TS_0011",
+            "query": "Adana'nın güncel hava durumunu getir.",
+            "expected_tool": "get_weather",
+            "expected_label": "C",
+            "predicted_label": "C",
+            "predicted_tool": "get_weather",
+            "correct": true,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.8437947034835815,
+            "candidate_logits": {
+                "A": 232.0,
+                "B": 233.0,
+                "C": 235.0
+            },
+            "candidate_probabilities": {
+                "A": 0.04201006516814232,
+                "B": 0.11419519782066345,
+                "C": 0.8437947034835815
+            },
+            "option_map": {
+                "A": "get_current_time",
+                "B": "no_tool",
+                "C": "get_weather"
+            },
+            "elapsed_seconds": 0.08758456899886369,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.389897346496582
+        },
+        {
+            "id": "TS_0012",
+            "query": "Eskişehir'de yarın kaç derece olacak?",
+            "expected_tool": "get_weather",
+            "expected_label": "C",
+            "predicted_label": "B",
+            "predicted_tool": "no_tool",
+            "correct": false,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.42231881618499756,
+            "candidate_logits": {
+                "A": 231.0,
+                "B": 232.0,
+                "C": 232.0
+            },
+            "candidate_probabilities": {
+                "A": 0.15536242723464966,
+                "B": 0.42231881618499756,
+                "C": 0.42231881618499756
+            },
+            "option_map": {
+                "A": "extract_information",
+                "B": "no_tool",
+                "C": "get_weather"
+            },
+            "elapsed_seconds": 0.09046360300089873,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.389647483825684
+        },
+        {
+            "id": "TS_0013",
+            "query": "Mersin'de yağış ihtimali nedir?",
+            "expected_tool": "get_weather",
+            "expected_label": "B",
+            "predicted_label": "B",
+            "predicted_tool": "get_weather",
+            "correct": true,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.9755586981773376,
+            "candidate_logits": {
+                "A": 230.0,
+                "B": 234.0,
+                "C": 229.0
+            },
+            "candidate_probabilities": {
+                "A": 0.017867982387542725,
+                "B": 0.9755586981773376,
+                "C": 0.006573263090103865
+            },
+            "option_map": {
+                "A": "extract_information",
+                "B": "get_weather",
+                "C": "no_tool"
+            },
+            "elapsed_seconds": 0.08833549700102594,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.389596939086914
+        },
+        {
+            "id": "TS_0014",
+            "query": "Van'da önümüzdeki üç gün hava nasıl?",
+            "expected_tool": "get_weather",
+            "expected_label": "A",
+            "predicted_label": "A",
+            "predicted_tool": "get_weather",
+            "correct": true,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.7869859933853149,
+            "candidate_logits": {
+                "A": 236.0,
+                "B": 234.0,
+                "C": 234.0
+            },
+            "candidate_probabilities": {
+                "A": 0.7869859933853149,
+                "B": 0.10650697350502014,
+                "C": 0.10650697350502014
+            },
+            "option_map": {
+                "A": "get_weather",
+                "B": "no_tool",
+                "C": "search_web"
+            },
+            "elapsed_seconds": 0.09011150200058182,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.389747619628906
+        },
+        {
+            "id": "TS_0015",
+            "query": "Muğla'daki nem oranını öğren.",
+            "expected_tool": "get_weather",
+            "expected_label": "B",
+            "predicted_label": "B",
+            "predicted_tool": "get_weather",
+            "correct": true,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.6652408838272095,
+            "candidate_logits": {
+                "A": 233.0,
+                "B": 235.0,
+                "C": 234.0
+            },
+            "candidate_probabilities": {
+                "A": 0.09003056585788727,
+                "B": 0.6652408838272095,
+                "C": 0.2447284758090973
+            },
+            "option_map": {
+                "A": "summarize",
+                "B": "get_weather",
+                "C": "no_tool"
+            },
+            "elapsed_seconds": 0.09007739499975287,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.389396667480469
+        },
+        {
+            "id": "TS_0016",
+            "query": "Kars'ta hissedilen sıcaklık kaç derece?",
+            "expected_tool": "get_weather",
+            "expected_label": "B",
+            "predicted_label": "B",
+            "predicted_tool": "get_weather",
+            "correct": true,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.9755586981773376,
+            "candidate_logits": {
+                "A": 230.0,
+                "B": 235.0,
+                "C": 231.0
+            },
+            "candidate_probabilities": {
+                "A": 0.006573263090103865,
+                "B": 0.9755586981773376,
+                "C": 0.017867982387542725
+            },
+            "option_map": {
+                "A": "convert_currency",
+                "B": "get_weather",
+                "C": "no_tool"
+            },
+            "elapsed_seconds": 0.0889033350013051,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.389647483825684
+        },
+        {
+            "id": "TS_0017",
+            "query": "Aksaray'da bu akşam hava soğuyacak mı?",
+            "expected_tool": "get_weather",
+            "expected_label": "C",
+            "predicted_label": "C",
+            "predicted_tool": "get_weather",
+            "correct": true,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.8437947034835815,
+            "candidate_logits": {
+                "A": 229.0,
+                "B": 230.0,
+                "C": 232.0
+            },
+            "candidate_probabilities": {
+                "A": 0.04201006516814232,
+                "B": 0.11419519782066345,
+                "C": 0.8437947034835815
+            },
+            "option_map": {
+                "A": "search_web",
+                "B": "no_tool",
+                "C": "get_weather"
+            },
+            "elapsed_seconds": 0.08951952800089202,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.389847755432129
+        },
+        {
+            "id": "TS_0018",
+            "query": "Denizli'de çamaşırları dışarı asmak için hava uygun mu?",
+            "expected_tool": "get_weather",
+            "expected_label": "A",
+            "predicted_label": "A",
+            "predicted_tool": "get_weather",
+            "correct": true,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.6652408838272095,
+            "candidate_logits": {
+                "A": 234.0,
+                "B": 232.0,
+                "C": 233.0
+            },
+            "candidate_probabilities": {
+                "A": 0.6652408838272095,
+                "B": 0.09003056585788727,
+                "C": 0.2447284758090973
+            },
+            "option_map": {
+                "A": "get_weather",
+                "B": "get_current_time",
+                "C": "no_tool"
+            },
+            "elapsed_seconds": 0.09218407300068066,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.390148162841797
+        },
+        {
+            "id": "TS_0019",
+            "query": "Bolu'da sabah yola çıkarken sisle karşılaşır mıyım?",
+            "expected_tool": "get_weather",
+            "expected_label": null,
+            "predicted_label": "A",
+            "predicted_tool": "no_tool",
+            "correct": false,
+            "candidate_hit": false,
+            "valid_selection": true,
+            "candidate_probability": 0.42231881618499756,
+            "candidate_logits": {
+                "A": 230.0,
+                "B": 230.0,
+                "C": 229.0
+            },
+            "candidate_probabilities": {
+                "A": 0.42231881618499756,
+                "B": 0.42231881618499756,
+                "C": 0.15536242723464966
+            },
+            "option_map": {
+                "A": "no_tool",
+                "B": "extract_information",
+                "C": "translate"
+            },
+            "elapsed_seconds": 0.09279704999971727,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.389496803283691
+        },
+        {
+            "id": "TS_0020",
+            "query": "Sinop'ta fırtına riski bulunuyor mu?",
+            "expected_tool": "get_weather",
+            "expected_label": "B",
+            "predicted_label": "B",
+            "predicted_tool": "get_weather",
+            "correct": true,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.8437947034835815,
+            "candidate_logits": {
+                "A": 231.0,
+                "B": 233.0,
+                "C": 230.0
+            },
+            "candidate_probabilities": {
+                "A": 0.11419519782066345,
+                "B": 0.8437947034835815,
+                "C": 0.04201006516814232
+            },
+            "option_map": {
+                "A": "search_web",
+                "B": "get_weather",
+                "C": "no_tool"
+            },
+            "elapsed_seconds": 0.09236749299998337,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.389697074890137
+        },
+        {
+            "id": "TS_0061",
+            "query": "131 ile 5 sayısının toplamını bul.",
+            "expected_tool": "calculate",
+            "expected_label": "A",
+            "predicted_label": "A",
+            "predicted_tool": "calculate",
+            "correct": true,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.8668133020401001,
+            "candidate_logits": {
+                "A": 232.0,
+                "B": 228.0,
+                "C": 230.0
+            },
+            "candidate_probabilities": {
+                "A": 0.8668133020401001,
+                "B": 0.01587623916566372,
+                "C": 0.11731041967868805
+            },
+            "option_map": {
+                "A": "calculate",
+                "B": "translate",
+                "C": "no_tool"
+            },
+            "elapsed_seconds": 0.08983363799961808,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.389396667480469
+        },
+        {
+            "id": "TS_0062",
+            "query": "278 ile 11 sayısının toplamını bul.",
+            "expected_tool": "calculate",
+            "expected_label": "A",
+            "predicted_label": "A",
+            "predicted_tool": "calculate",
+            "correct": true,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.8668133020401001,
+            "candidate_logits": {
+                "A": 232.0,
+                "B": 228.0,
+                "C": 230.0
+            },
+            "candidate_probabilities": {
+                "A": 0.8668133020401001,
+                "B": 0.01587623916566372,
+                "C": 0.11731041967868805
+            },
+            "option_map": {
+                "A": "calculate",
+                "B": "translate",
+                "C": "no_tool"
+            },
+            "elapsed_seconds": 0.09067797999887262,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.389396667480469
+        },
+        {
+            "id": "TS_0063",
+            "query": "33 ile 10 sayısının toplamını bul.",
+            "expected_tool": "calculate",
+            "expected_label": "A",
+            "predicted_label": "A",
+            "predicted_tool": "calculate",
+            "correct": true,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.7869859933853149,
+            "candidate_logits": {
+                "A": 233.0,
+                "B": 231.0,
+                "C": 231.0
+            },
+            "candidate_probabilities": {
+                "A": 0.7869859933853149,
+                "B": 0.10650697350502014,
+                "C": 0.10650697350502014
+            },
+            "option_map": {
+                "A": "calculate",
+                "B": "no_tool",
+                "C": "translate"
+            },
+            "elapsed_seconds": 0.09052308799982711,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.389396667480469
+        },
+        {
+            "id": "TS_0064",
+            "query": "121 ile 13 sayısının toplamını bul.",
+            "expected_tool": "calculate",
+            "expected_label": "A",
+            "predicted_label": "A",
+            "predicted_tool": "calculate",
+            "correct": true,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.8437947034835815,
+            "candidate_logits": {
+                "A": 233.0,
+                "B": 231.0,
+                "C": 230.0
+            },
+            "candidate_probabilities": {
+                "A": 0.8437947034835815,
+                "B": 0.11419519782066345,
+                "C": 0.04201006516814232
+            },
+            "option_map": {
+                "A": "calculate",
+                "B": "no_tool",
+                "C": "translate"
+            },
+            "elapsed_seconds": 0.08925435399942216,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.389396667480469
+        },
+        {
+            "id": "TS_0065",
+            "query": "352 ile 13 sayısının toplamını bul.",
+            "expected_tool": "calculate",
+            "expected_label": "A",
+            "predicted_label": "A",
+            "predicted_tool": "calculate",
+            "correct": true,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.9094430208206177,
+            "candidate_logits": {
+                "A": 233.0,
+                "B": 230.0,
+                "C": 230.0
+            },
+            "candidate_probabilities": {
+                "A": 0.9094430208206177,
+                "B": 0.04527850076556206,
+                "C": 0.04527850076556206
+            },
+            "option_map": {
+                "A": "calculate",
+                "B": "no_tool",
+                "C": "translate"
+            },
+            "elapsed_seconds": 0.08858915200107731,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.389396667480469
+        },
+        {
+            "id": "TS_0066",
+            "query": "299 sayısını 8 sayısına böl.",
+            "expected_tool": "calculate",
+            "expected_label": "A",
+            "predicted_label": "A",
+            "predicted_tool": "calculate",
+            "correct": true,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.48785555362701416,
+            "candidate_logits": {
+                "A": 233.0,
+                "B": 230.0,
+                "C": 233.0
+            },
+            "candidate_probabilities": {
+                "A": 0.48785555362701416,
+                "B": 0.024288896471261978,
+                "C": 0.48785555362701416
+            },
+            "option_map": {
+                "A": "calculate",
+                "B": "convert_currency",
+                "C": "no_tool"
+            },
+            "elapsed_seconds": 0.0899451429995679,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.389396667480469
+        },
+        {
+            "id": "TS_0067",
+            "query": "132 sayısını 9 sayısına böl.",
+            "expected_tool": "calculate",
+            "expected_label": "A",
+            "predicted_label": "A",
+            "predicted_tool": "calculate",
+            "correct": true,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.7869859933853149,
+            "candidate_logits": {
+                "A": 233.0,
+                "B": 231.0,
+                "C": 231.0
+            },
+            "candidate_probabilities": {
+                "A": 0.7869859933853149,
+                "B": 0.10650697350502014,
+                "C": 0.10650697350502014
+            },
+            "option_map": {
+                "A": "calculate",
+                "B": "no_tool",
+                "C": "convert_currency"
+            },
+            "elapsed_seconds": 0.08793504599998414,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.389396667480469
+        },
+        {
+            "id": "TS_0068",
+            "query": "321 sayısını 6 sayısına böl.",
+            "expected_tool": "calculate",
+            "expected_label": "C",
+            "predicted_label": "C",
+            "predicted_tool": "calculate",
+            "correct": true,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.9094430208206177,
+            "candidate_logits": {
+                "A": 232.0,
+                "B": 232.0,
+                "C": 235.0
+            },
+            "candidate_probabilities": {
+                "A": 0.04527850076556206,
+                "B": 0.04527850076556206,
+                "C": 0.9094430208206177
+            },
+            "option_map": {
+                "A": "no_tool",
+                "B": "convert_unit",
+                "C": "calculate"
+            },
+            "elapsed_seconds": 0.09010008100085543,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.389347076416016
+        },
+        {
+            "id": "TS_0069",
+            "query": "434 sayısını 15 sayısına böl.",
+            "expected_tool": "calculate",
+            "expected_label": "C",
+            "predicted_label": "C",
+            "predicted_tool": "calculate",
+            "correct": true,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.9362395405769348,
+            "candidate_logits": {
+                "A": 232.0,
+                "B": 231.0,
+                "C": 235.0
+            },
+            "candidate_probabilities": {
+                "A": 0.04661262035369873,
+                "B": 0.01714782603085041,
+                "C": 0.9362395405769348
+            },
+            "option_map": {
+                "A": "no_tool",
+                "B": "convert_currency",
+                "C": "calculate"
+            },
+            "elapsed_seconds": 0.09189192300073046,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.389396667480469
+        },
+        {
+            "id": "TS_0070",
+            "query": "23 sayısını 14 sayısına böl.",
+            "expected_tool": "calculate",
+            "expected_label": "C",
+            "predicted_label": "C",
+            "predicted_tool": "calculate",
+            "correct": true,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.9362395405769348,
+            "candidate_logits": {
+                "A": 232.0,
+                "B": 231.0,
+                "C": 235.0
+            },
+            "candidate_probabilities": {
+                "A": 0.04661262035369873,
+                "B": 0.01714782603085041,
+                "C": 0.9362395405769348
+            },
+            "option_map": {
+                "A": "no_tool",
+                "B": "convert_currency",
+                "C": "calculate"
+            },
+            "elapsed_seconds": 0.09349171299982117,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.389396667480469
+        },
+        {
+            "id": "TS_0111",
+            "query": "132 sterlinin Türk lirası karşılığını bul.",
+            "expected_tool": "convert_currency",
+            "expected_label": "A",
+            "predicted_label": "A",
+            "predicted_tool": "convert_currency",
+            "correct": true,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.9094430208206177,
+            "candidate_logits": {
+                "A": 233.0,
+                "B": 230.0,
+                "C": 230.0
+            },
+            "candidate_probabilities": {
+                "A": 0.9094430208206177,
+                "B": 0.04527850076556206,
+                "C": 0.04527850076556206
+            },
+            "option_map": {
+                "A": "convert_currency",
+                "B": "no_tool",
+                "C": "translate"
+            },
+            "elapsed_seconds": 0.08982685299997684,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.389447212219238
+        },
+        {
+            "id": "TS_0112",
+            "query": "186 sterlinin Türk lirası karşılığını bul.",
+            "expected_tool": "convert_currency",
+            "expected_label": "C",
+            "predicted_label": "C",
+            "predicted_tool": "convert_currency",
+            "correct": true,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.9646630883216858,
+            "candidate_logits": {
+                "A": 228.0,
+                "B": 228.0,
+                "C": 232.0
+            },
+            "candidate_probabilities": {
+                "A": 0.01766842044889927,
+                "B": 0.01766842044889927,
+                "C": 0.9646630883216858
+            },
+            "option_map": {
+                "A": "translate",
+                "B": "no_tool",
+                "C": "convert_currency"
+            },
+            "elapsed_seconds": 0.09043170199947781,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.389447212219238
+        },
+        {
+            "id": "TS_0113",
+            "query": "413 sterlinin Türk lirası karşılığını bul.",
+            "expected_tool": "convert_currency",
+            "expected_label": "B",
+            "predicted_label": "B",
+            "predicted_tool": "convert_currency",
+            "correct": true,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.9094430208206177,
+            "candidate_logits": {
+                "A": 229.0,
+                "B": 232.0,
+                "C": 229.0
+            },
+            "candidate_probabilities": {
+                "A": 0.04527850076556206,
+                "B": 0.9094430208206177,
+                "C": 0.04527850076556206
+            },
+            "option_map": {
+                "A": "translate",
+                "B": "convert_currency",
+                "C": "no_tool"
+            },
+            "elapsed_seconds": 0.09094779999941238,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.389447212219238
+        },
+        {
+            "id": "TS_0114",
+            "query": "48 sterlinin Türk lirası karşılığını bul.",
+            "expected_tool": "convert_currency",
+            "expected_label": "C",
+            "predicted_label": "C",
+            "predicted_tool": "convert_currency",
+            "correct": true,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.9646630883216858,
+            "candidate_logits": {
+                "A": 229.0,
+                "B": 229.0,
+                "C": 233.0
+            },
+            "candidate_probabilities": {
+                "A": 0.01766842044889927,
+                "B": 0.01766842044889927,
+                "C": 0.9646630883216858
+            },
+            "option_map": {
+                "A": "translate",
+                "B": "no_tool",
+                "C": "convert_currency"
+            },
+            "elapsed_seconds": 0.09143811099966115,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.389447212219238
+        },
+        {
+            "id": "TS_0115",
+            "query": "440 sterlinin Türk lirası karşılığını bul.",
+            "expected_tool": "convert_currency",
+            "expected_label": "A",
+            "predicted_label": "A",
+            "predicted_tool": "convert_currency",
+            "correct": true,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.9362395405769348,
+            "candidate_logits": {
+                "A": 233.0,
+                "B": 229.0,
+                "C": 230.0
+            },
+            "candidate_probabilities": {
+                "A": 0.9362395405769348,
+                "B": 0.01714782603085041,
+                "C": 0.04661262035369873
+            },
+            "option_map": {
+                "A": "convert_currency",
+                "B": "translate",
+                "C": "no_tool"
+            },
+            "elapsed_seconds": 0.08781075200022315,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.389447212219238
+        },
+        {
+            "id": "TS_0116",
+            "query": "432 TL kaç dolar eder?",
+            "expected_tool": "convert_currency",
+            "expected_label": "B",
+            "predicted_label": "B",
+            "predicted_tool": "convert_currency",
+            "correct": true,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.8668133616447449,
+            "candidate_logits": {
+                "A": 231.0,
+                "B": 233.0,
+                "C": 229.0
+            },
+            "candidate_probabilities": {
+                "A": 0.11731042712926865,
+                "B": 0.8668133616447449,
+                "C": 0.01587624102830887
+            },
+            "option_map": {
+                "A": "no_tool",
+                "B": "convert_currency",
+                "C": "convert_unit"
+            },
+            "elapsed_seconds": 0.08989445299994259,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.389347076416016
+        },
+        {
+            "id": "TS_0117",
+            "query": "225 TL kaç euro eder?",
+            "expected_tool": "convert_currency",
+            "expected_label": "B",
+            "predicted_label": "B",
+            "predicted_tool": "convert_currency",
+            "correct": true,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.8668133616447449,
+            "candidate_logits": {
+                "A": 231.0,
+                "B": 233.0,
+                "C": 229.0
+            },
+            "candidate_probabilities": {
+                "A": 0.11731042712926865,
+                "B": 0.8668133616447449,
+                "C": 0.01587624102830887
+            },
+            "option_map": {
+                "A": "no_tool",
+                "B": "convert_currency",
+                "C": "convert_unit"
+            },
+            "elapsed_seconds": 0.09150837299966952,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.389347076416016
+        },
+        {
+            "id": "TS_0118",
+            "query": "53 TL kaç sterlin eder?",
+            "expected_tool": "convert_currency",
+            "expected_label": "C",
+            "predicted_label": "C",
+            "predicted_tool": "convert_currency",
+            "correct": true,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.9362395405769348,
+            "candidate_logits": {
+                "A": 231.0,
+                "B": 232.0,
+                "C": 235.0
+            },
+            "candidate_probabilities": {
+                "A": 0.01714782603085041,
+                "B": 0.04661262035369873,
+                "C": 0.9362395405769348
+            },
+            "option_map": {
+                "A": "get_current_time",
+                "B": "no_tool",
+                "C": "convert_currency"
+            },
+            "elapsed_seconds": 0.08930856100050732,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.389647483825684
+        },
+        {
+            "id": "TS_0119",
+            "query": "487 TL kaç Japon yeni eder?",
+            "expected_tool": "convert_currency",
+            "expected_label": "B",
+            "predicted_label": "B",
+            "predicted_tool": "convert_currency",
+            "correct": true,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.8437947034835815,
+            "candidate_logits": {
+                "A": 232.0,
+                "B": 234.0,
+                "C": 231.0
+            },
+            "candidate_probabilities": {
+                "A": 0.11419519782066345,
+                "B": 0.8437947034835815,
+                "C": 0.04201006516814232
+            },
+            "option_map": {
+                "A": "convert_unit",
+                "B": "convert_currency",
+                "C": "no_tool"
+            },
+            "elapsed_seconds": 0.08850236000034784,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.389396667480469
+        },
+        {
+            "id": "TS_0120",
+            "query": "468 TL kaç İsviçre frangı eder?",
+            "expected_tool": "convert_currency",
+            "expected_label": "C",
+            "predicted_label": "B",
+            "predicted_tool": "convert_unit",
+            "correct": false,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.7053844928741455,
+            "candidate_logits": {
+                "A": 230.0,
+                "B": 233.0,
+                "C": 232.0
+            },
+            "candidate_probabilities": {
+                "A": 0.03511902317404747,
+                "B": 0.7053844928741455,
+                "C": 0.2594964802265167
+            },
+            "option_map": {
+                "A": "no_tool",
+                "B": "convert_unit",
+                "C": "convert_currency"
+            },
+            "elapsed_seconds": 0.09171640000022308,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.389447212219238
+        },
+        {
+            "id": "TS_0161",
+            "query": "331 litreyi mililitreye çevir.",
+            "expected_tool": "convert_unit",
+            "expected_label": null,
+            "predicted_label": "C",
+            "predicted_tool": "no_tool",
+            "correct": false,
+            "candidate_hit": false,
+            "valid_selection": true,
+            "candidate_probability": 0.8437947034835815,
+            "candidate_logits": {
+                "A": 231.0,
+                "B": 230.0,
+                "C": 233.0
+            },
+            "candidate_probabilities": {
+                "A": 0.11419519782066345,
+                "B": 0.04201006516814232,
+                "C": 0.8437947034835815
+            },
+            "option_map": {
+                "A": "translate",
+                "B": "convert_currency",
+                "C": "no_tool"
+            },
+            "elapsed_seconds": 0.09173338800064812,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.389447212219238
+        },
+        {
+            "id": "TS_0162",
+            "query": "98 litreyi mililitreye çevir.",
+            "expected_tool": "convert_unit",
+            "expected_label": null,
+            "predicted_label": "C",
+            "predicted_tool": "summarize",
+            "correct": false,
+            "candidate_hit": false,
+            "valid_selection": true,
+            "candidate_probability": 0.5761168599128723,
+            "candidate_logits": {
+                "A": 234.0,
+                "B": 234.0,
+                "C": 235.0
+            },
+            "candidate_probabilities": {
+                "A": 0.21194157004356384,
+                "B": 0.21194157004356384,
+                "C": 0.5761168599128723
+            },
+            "option_map": {
+                "A": "translate",
+                "B": "no_tool",
+                "C": "summarize"
+            },
+            "elapsed_seconds": 0.08091245099967637,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.389245510101318
+        },
+        {
+            "id": "TS_0163",
+            "query": "410 litreyi mililitreye çevir.",
+            "expected_tool": "convert_unit",
+            "expected_label": null,
+            "predicted_label": "C",
+            "predicted_tool": "no_tool",
+            "correct": false,
+            "candidate_hit": false,
+            "valid_selection": true,
+            "candidate_probability": 0.9094430208206177,
+            "candidate_logits": {
+                "A": 232.0,
+                "B": 232.0,
+                "C": 235.0
+            },
+            "candidate_probabilities": {
+                "A": 0.04527850076556206,
+                "B": 0.04527850076556206,
+                "C": 0.9094430208206177
+            },
+            "option_map": {
+                "A": "summarize",
+                "B": "translate",
+                "C": "no_tool"
+            },
+            "elapsed_seconds": 0.08409379899967462,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.389245510101318
+        },
+        {
+            "id": "TS_0164",
+            "query": "296 litreyi mililitreye çevir.",
+            "expected_tool": "convert_unit",
+            "expected_label": null,
+            "predicted_label": "C",
+            "predicted_tool": "no_tool",
+            "correct": false,
+            "candidate_hit": false,
+            "valid_selection": true,
+            "candidate_probability": 0.9094430208206177,
+            "candidate_logits": {
+                "A": 232.0,
+                "B": 232.0,
+                "C": 235.0
+            },
+            "candidate_probabilities": {
+                "A": 0.04527850076556206,
+                "B": 0.04527850076556206,
+                "C": 0.9094430208206177
+            },
+            "option_map": {
+                "A": "summarize",
+                "B": "translate",
+                "C": "no_tool"
+            },
+            "elapsed_seconds": 0.08786281200082158,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.389245510101318
+        },
+        {
+            "id": "TS_0165",
+            "query": "492 litreyi mililitreye çevir.",
+            "expected_tool": "convert_unit",
+            "expected_label": null,
+            "predicted_label": "A",
+            "predicted_tool": "no_tool",
+            "correct": false,
+            "candidate_hit": false,
+            "valid_selection": true,
+            "candidate_probability": 0.42231881618499756,
+            "candidate_logits": {
+                "A": 233.0,
+                "B": 232.0,
+                "C": 233.0
+            },
+            "candidate_probabilities": {
+                "A": 0.42231881618499756,
+                "B": 0.15536242723464966,
+                "C": 0.42231881618499756
+            },
+            "option_map": {
+                "A": "no_tool",
+                "B": "translate",
+                "C": "summarize"
+            },
+            "elapsed_seconds": 0.08876212399991346,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.389245510101318
+        },
+        {
+            "id": "TS_0166",
+            "query": "490 santimetre kaç milimetredir?",
+            "expected_tool": "convert_unit",
+            "expected_label": "C",
+            "predicted_label": "C",
+            "predicted_tool": "convert_unit",
+            "correct": true,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.9755586981773376,
+            "candidate_logits": {
+                "A": 232.0,
+                "B": 231.0,
+                "C": 236.0
+            },
+            "candidate_probabilities": {
+                "A": 0.017867982387542725,
+                "B": 0.006573263090103865,
+                "C": 0.9755586981773376
+            },
+            "option_map": {
+                "A": "no_tool",
+                "B": "convert_currency",
+                "C": "convert_unit"
+            },
+            "elapsed_seconds": 0.08685654299915768,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.389396667480469
+        },
+        {
+            "id": "TS_0167",
+            "query": "326 santimetre kaç milimetredir?",
+            "expected_tool": "convert_unit",
+            "expected_label": "C",
+            "predicted_label": "B",
+            "predicted_tool": "calculate",
+            "correct": false,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.6652408838272095,
+            "candidate_logits": {
+                "A": 231.0,
+                "B": 233.0,
+                "C": 232.0
+            },
+            "candidate_probabilities": {
+                "A": 0.09003056585788727,
+                "B": 0.6652408838272095,
+                "C": 0.2447284758090973
+            },
+            "option_map": {
+                "A": "no_tool",
+                "B": "calculate",
+                "C": "convert_unit"
+            },
+            "elapsed_seconds": 0.0903202669996972,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.389347076416016
+        },
+        {
+            "id": "TS_0168",
+            "query": "270 santimetre kaç milimetredir?",
+            "expected_tool": "convert_unit",
+            "expected_label": "B",
+            "predicted_label": "B",
+            "predicted_tool": "convert_unit",
+            "correct": true,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.7213991284370422,
+            "candidate_logits": {
+                "A": 233.0,
+                "B": 234.0,
+                "C": 230.0
+            },
+            "candidate_probabilities": {
+                "A": 0.2653879225254059,
+                "B": 0.7213991284370422,
+                "C": 0.01321288663893938
+            },
+            "option_map": {
+                "A": "no_tool",
+                "B": "convert_unit",
+                "C": "convert_currency"
+            },
+            "elapsed_seconds": 0.09043433700026071,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.389396667480469
+        },
+        {
+            "id": "TS_0169",
+            "query": "77 santimetre kaç milimetredir?",
+            "expected_tool": "convert_unit",
+            "expected_label": "C",
+            "predicted_label": "C",
+            "predicted_tool": "convert_unit",
+            "correct": true,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.9755586981773376,
+            "candidate_logits": {
+                "A": 232.0,
+                "B": 231.0,
+                "C": 236.0
+            },
+            "candidate_probabilities": {
+                "A": 0.017867982387542725,
+                "B": 0.006573263090103865,
+                "C": 0.9755586981773376
+            },
+            "option_map": {
+                "A": "no_tool",
+                "B": "convert_currency",
+                "C": "convert_unit"
+            },
+            "elapsed_seconds": 0.08804047299963713,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.389396667480469
+        },
+        {
+            "id": "TS_0170",
+            "query": "469 santimetre kaç milimetredir?",
+            "expected_tool": "convert_unit",
+            "expected_label": "B",
+            "predicted_label": "B",
+            "predicted_tool": "convert_unit",
+            "correct": true,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.9755586981773376,
+            "candidate_logits": {
+                "A": 229.0,
+                "B": 234.0,
+                "C": 230.0
+            },
+            "candidate_probabilities": {
+                "A": 0.006573263090103865,
+                "B": 0.9755586981773376,
+                "C": 0.017867982387542725
+            },
+            "option_map": {
+                "A": "convert_currency",
+                "B": "convert_unit",
+                "C": "no_tool"
+            },
+            "elapsed_seconds": 0.09061656900121307,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.389396667480469
+        },
+        {
+            "id": "TS_0211",
+            "query": "Tokyo şehrinde şu anda günün hangi saatindeyiz?",
+            "expected_tool": "get_current_time",
+            "expected_label": "B",
+            "predicted_label": "B",
+            "predicted_tool": "get_current_time",
+            "correct": true,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.9755586981773376,
+            "candidate_logits": {
+                "A": 232.0,
+                "B": 236.0,
+                "C": 231.0
+            },
+            "candidate_probabilities": {
+                "A": 0.017867982387542725,
+                "B": 0.9755586981773376,
+                "C": 0.006573263090103865
+            },
+            "option_map": {
+                "A": "get_weather",
+                "B": "get_current_time",
+                "C": "no_tool"
+            },
+            "elapsed_seconds": 0.09318178000103217,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.389997482299805
+        },
+        {
+            "id": "TS_0212",
+            "query": "Londra şehrinde şu anda günün hangi saatindeyiz?",
+            "expected_tool": "get_current_time",
+            "expected_label": "B",
+            "predicted_label": "B",
+            "predicted_tool": "get_current_time",
+            "correct": true,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.9646632075309753,
+            "candidate_logits": {
+                "A": 232.0,
+                "B": 236.0,
+                "C": 232.0
+            },
+            "candidate_probabilities": {
+                "A": 0.017668424174189568,
+                "B": 0.9646632075309753,
+                "C": 0.017668424174189568
+            },
+            "option_map": {
+                "A": "get_weather",
+                "B": "get_current_time",
+                "C": "no_tool"
+            },
+            "elapsed_seconds": 0.09406440400016436,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.389997482299805
+        },
+        {
+            "id": "TS_0213",
+            "query": "New York şehrinde şu anda günün hangi saatindeyiz?",
+            "expected_tool": "get_current_time",
+            "expected_label": "B",
+            "predicted_label": "B",
+            "predicted_tool": "get_current_time",
+            "correct": true,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.9755586981773376,
+            "candidate_logits": {
+                "A": 231.0,
+                "B": 235.0,
+                "C": 230.0
+            },
+            "candidate_probabilities": {
+                "A": 0.017867982387542725,
+                "B": 0.9755586981773376,
+                "C": 0.006573263090103865
+            },
+            "option_map": {
+                "A": "get_weather",
+                "B": "get_current_time",
+                "C": "no_tool"
+            },
+            "elapsed_seconds": 0.0926541749995522,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.390048027038574
+        },
+        {
+            "id": "TS_0214",
+            "query": "Berlin şehrinde şu anda günün hangi saatindeyiz?",
+            "expected_tool": "get_current_time",
+            "expected_label": "B",
+            "predicted_label": "B",
+            "predicted_tool": "get_current_time",
+            "correct": true,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.8756005764007568,
+            "candidate_logits": {
+                "A": 234.0,
+                "B": 236.0,
+                "C": 231.0
+            },
+            "candidate_probabilities": {
+                "A": 0.11849965155124664,
+                "B": 0.8756005764007568,
+                "C": 0.0058997501619160175
+            },
+            "option_map": {
+                "A": "no_tool",
+                "B": "get_current_time",
+                "C": "convert_currency"
+            },
+            "elapsed_seconds": 0.09094962400013173,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.389747619628906
+        },
+        {
+            "id": "TS_0215",
+            "query": "Dubai şehrinde şu anda günün hangi saatindeyiz?",
+            "expected_tool": "get_current_time",
+            "expected_label": "C",
+            "predicted_label": "C",
+            "predicted_tool": "get_current_time",
+            "correct": true,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.7869859933853149,
+            "candidate_logits": {
+                "A": 235.0,
+                "B": 235.0,
+                "C": 237.0
+            },
+            "candidate_probabilities": {
+                "A": 0.10650697350502014,
+                "B": 0.10650697350502014,
+                "C": 0.7869859933853149
+            },
+            "option_map": {
+                "A": "get_weather",
+                "B": "no_tool",
+                "C": "get_current_time"
+            },
+            "elapsed_seconds": 0.0911126549999608,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.389997482299805
+        },
+        {
+            "id": "TS_0216",
+            "query": "Paris için bugünün yerel tarihini öğren.",
+            "expected_tool": "get_current_time",
+            "expected_label": "C",
+            "predicted_label": "C",
+            "predicted_tool": "get_current_time",
+            "correct": true,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.7869859933853149,
+            "candidate_logits": {
+                "A": 236.0,
+                "B": 236.0,
+                "C": 238.0
+            },
+            "candidate_probabilities": {
+                "A": 0.10650697350502014,
+                "B": 0.10650697350502014,
+                "C": 0.7869859933853149
+            },
+            "option_map": {
+                "A": "get_weather",
+                "B": "no_tool",
+                "C": "get_current_time"
+            },
+            "elapsed_seconds": 0.09245964100045967,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.389897346496582
+        },
+        {
+            "id": "TS_0217",
+            "query": "Seul için bugünün yerel tarihini öğren.",
+            "expected_tool": "get_current_time",
+            "expected_label": "A",
+            "predicted_label": "A",
+            "predicted_tool": "get_current_time",
+            "correct": true,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.9094430208206177,
+            "candidate_logits": {
+                "A": 235.0,
+                "B": 232.0,
+                "C": 232.0
+            },
+            "candidate_probabilities": {
+                "A": 0.9094430208206177,
+                "B": 0.04527850076556206,
+                "C": 0.04527850076556206
+            },
+            "option_map": {
+                "A": "get_current_time",
+                "B": "no_tool",
+                "C": "get_weather"
+            },
+            "elapsed_seconds": 0.09055625800101552,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.389897346496582
+        },
+        {
+            "id": "TS_0218",
+            "query": "Toronto için bugünün yerel tarihini öğren.",
+            "expected_tool": "get_current_time",
+            "expected_label": "A",
+            "predicted_label": "A",
+            "predicted_tool": "get_current_time",
+            "correct": true,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.8437947034835815,
+            "candidate_logits": {
+                "A": 236.0,
+                "B": 233.0,
+                "C": 234.0
+            },
+            "candidate_probabilities": {
+                "A": 0.8437947034835815,
+                "B": 0.04201006516814232,
+                "C": 0.11419519782066345
+            },
+            "option_map": {
+                "A": "get_current_time",
+                "B": "get_weather",
+                "C": "no_tool"
+            },
+            "elapsed_seconds": 0.08982748199923662,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.389897346496582
+        },
+        {
+            "id": "TS_0219",
+            "query": "Roma için bugünün yerel tarihini öğren.",
+            "expected_tool": "get_current_time",
+            "expected_label": "A",
+            "predicted_label": "A",
+            "predicted_tool": "get_current_time",
+            "correct": true,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.7053844928741455,
+            "candidate_logits": {
+                "A": 236.0,
+                "B": 233.0,
+                "C": 235.0
+            },
+            "candidate_probabilities": {
+                "A": 0.7053844928741455,
+                "B": 0.03511902317404747,
+                "C": 0.2594964802265167
+            },
+            "option_map": {
+                "A": "get_current_time",
+                "B": "get_weather",
+                "C": "no_tool"
+            },
+            "elapsed_seconds": 0.09063628100011556,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.389897346496582
+        },
+        {
+            "id": "TS_0220",
+            "query": "Sidney için bugünün yerel tarihini öğren.",
+            "expected_tool": "get_current_time",
+            "expected_label": "C",
+            "predicted_label": "C",
+            "predicted_tool": "get_current_time",
+            "correct": true,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.8437947034835815,
+            "candidate_logits": {
+                "A": 234.0,
+                "B": 235.0,
+                "C": 237.0
+            },
+            "candidate_probabilities": {
+                "A": 0.04201006516814232,
+                "B": 0.11419519782066345,
+                "C": 0.8437947034835815
+            },
+            "option_map": {
+                "A": "get_weather",
+                "B": "no_tool",
+                "C": "get_current_time"
+            },
+            "elapsed_seconds": 0.09180937800010724,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.389897346496582
+        },
+        {
+            "id": "TS_0261",
+            "query": "yapay zekâ konusunda güncel akademik yayınları araştır.",
+            "expected_tool": "search_web",
+            "expected_label": "B",
+            "predicted_label": "B",
+            "predicted_tool": "search_web",
+            "correct": true,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.9503302574157715,
+            "candidate_logits": {
+                "A": 232.0,
+                "B": 235.0,
+                "C": 229.0
+            },
+            "candidate_probabilities": {
+                "A": 0.04731415584683418,
+                "B": 0.9503302574157715,
+                "C": 0.0023556333035230637
+            },
+            "option_map": {
+                "A": "no_tool",
+                "B": "search_web",
+                "C": "summarize"
+            },
+            "elapsed_seconds": 0.08510064199981571,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.3892951011657715
+        },
+        {
+            "id": "TS_0262",
+            "query": "robotik konusunda güncel akademik yayınları araştır.",
+            "expected_tool": "search_web",
+            "expected_label": "C",
+            "predicted_label": "C",
+            "predicted_tool": "search_web",
+            "correct": true,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.9908674955368042,
+            "candidate_logits": {
+                "A": 229.0,
+                "B": 230.0,
+                "C": 235.0
+            },
+            "candidate_probabilities": {
+                "A": 0.0024561150930821896,
+                "B": 0.006676412653177977,
+                "C": 0.9908674955368042
+            },
+            "option_map": {
+                "A": "translate",
+                "B": "no_tool",
+                "C": "search_web"
+            },
+            "elapsed_seconds": 0.0871546340003988,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.389396667480469
+        },
+        {
+            "id": "TS_0263",
+            "query": "enerji konusunda güncel akademik yayınları araştır.",
+            "expected_tool": "search_web",
+            "expected_label": "C",
+            "predicted_label": "C",
+            "predicted_tool": "search_web",
+            "correct": true,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.9908674955368042,
+            "candidate_logits": {
+                "A": 229.0,
+                "B": 230.0,
+                "C": 235.0
+            },
+            "candidate_probabilities": {
+                "A": 0.0024561150930821896,
+                "B": 0.006676412653177977,
+                "C": 0.9908674955368042
+            },
+            "option_map": {
+                "A": "translate",
+                "B": "no_tool",
+                "C": "search_web"
+            },
+            "elapsed_seconds": 0.09244868200039491,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.389396667480469
+        },
+        {
+            "id": "TS_0264",
+            "query": "eğitim konusunda güncel akademik yayınları araştır.",
+            "expected_tool": "search_web",
+            "expected_label": "B",
+            "predicted_label": "B",
+            "predicted_tool": "search_web",
+            "correct": true,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.9811351895332336,
+            "candidate_logits": {
+                "A": 231.0,
+                "B": 235.0,
+                "C": 228.0
+            },
+            "candidate_probabilities": {
+                "A": 0.017970118671655655,
+                "B": 0.9811351895332336,
+                "C": 0.0008946795132942498
+            },
+            "option_map": {
+                "A": "no_tool",
+                "B": "search_web",
+                "C": "translate"
+            },
+            "elapsed_seconds": 0.09225042100115388,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.389396667480469
+        },
+        {
+            "id": "TS_0265",
+            "query": "siber güvenlik konusunda güncel akademik yayınları araştır.",
+            "expected_tool": "search_web",
+            "expected_label": "C",
+            "predicted_label": "C",
+            "predicted_tool": "search_web",
+            "correct": true,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.9646630883216858,
+            "candidate_logits": {
+                "A": 231.0,
+                "B": 231.0,
+                "C": 235.0
+            },
+            "candidate_probabilities": {
+                "A": 0.01766842044889927,
+                "B": 0.01766842044889927,
+                "C": 0.9646630883216858
+            },
+            "option_map": {
+                "A": "no_tool",
+                "B": "translate",
+                "C": "search_web"
+            },
+            "elapsed_seconds": 0.08963162699910754,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.389447212219238
+        },
+        {
+            "id": "TS_0266",
+            "query": "yapay zekâ ile ilgili güvenilir internet kaynaklarını bul.",
+            "expected_tool": "search_web",
+            "expected_label": "C",
+            "predicted_label": "C",
+            "predicted_tool": "search_web",
+            "correct": true,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.8668133020401001,
+            "candidate_logits": {
+                "A": 232.0,
+                "B": 234.0,
+                "C": 236.0
+            },
+            "candidate_probabilities": {
+                "A": 0.01587623916566372,
+                "B": 0.11731041967868805,
+                "C": 0.8668133020401001
+            },
+            "option_map": {
+                "A": "summarize",
+                "B": "no_tool",
+                "C": "search_web"
+            },
+            "elapsed_seconds": 0.08981307399881189,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.389347076416016
+        },
+        {
+            "id": "TS_0267",
+            "query": "robotik ile ilgili güvenilir internet kaynaklarını bul.",
+            "expected_tool": "search_web",
+            "expected_label": "B",
+            "predicted_label": "B",
+            "predicted_tool": "search_web",
+            "correct": true,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.9503302574157715,
+            "candidate_logits": {
+                "A": 231.0,
+                "B": 234.0,
+                "C": 228.0
+            },
+            "candidate_probabilities": {
+                "A": 0.04731415584683418,
+                "B": 0.9503302574157715,
+                "C": 0.0023556333035230637
+            },
+            "option_map": {
+                "A": "no_tool",
+                "B": "search_web",
+                "C": "summarize"
+            },
+            "elapsed_seconds": 0.08269060699967667,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.3892951011657715
+        },
+        {
+            "id": "TS_0268",
+            "query": "enerji ile ilgili güvenilir internet kaynaklarını bul.",
+            "expected_tool": "search_web",
+            "expected_label": "A",
+            "predicted_label": "A",
+            "predicted_tool": "search_web",
+            "correct": true,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.9362395405769348,
+            "candidate_logits": {
+                "A": 233.0,
+                "B": 230.0,
+                "C": 229.0
+            },
+            "candidate_probabilities": {
+                "A": 0.9362395405769348,
+                "B": 0.04661262035369873,
+                "C": 0.01714782603085041
+            },
+            "option_map": {
+                "A": "search_web",
+                "B": "no_tool",
+                "C": "summarize"
+            },
+            "elapsed_seconds": 0.0819120850010222,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.3892951011657715
+        },
+        {
+            "id": "TS_0269",
+            "query": "eğitim ile ilgili güvenilir internet kaynaklarını bul.",
+            "expected_tool": "search_web",
+            "expected_label": "C",
+            "predicted_label": "C",
+            "predicted_tool": "search_web",
+            "correct": true,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.9646630883216858,
+            "candidate_logits": {
+                "A": 232.0,
+                "B": 232.0,
+                "C": 236.0
+            },
+            "candidate_probabilities": {
+                "A": 0.01766842044889927,
+                "B": 0.01766842044889927,
+                "C": 0.9646630883216858
+            },
+            "option_map": {
+                "A": "no_tool",
+                "B": "summarize",
+                "C": "search_web"
+            },
+            "elapsed_seconds": 0.08517482300158008,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.3892951011657715
+        },
+        {
+            "id": "TS_0270",
+            "query": "siber güvenlik ile ilgili güvenilir internet kaynaklarını bul.",
+            "expected_tool": "search_web",
+            "expected_label": "A",
+            "predicted_label": "A",
+            "predicted_tool": "search_web",
+            "correct": true,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.9646630883216858,
+            "candidate_logits": {
+                "A": 234.0,
+                "B": 230.0,
+                "C": 230.0
+            },
+            "candidate_probabilities": {
+                "A": 0.9646630883216858,
+                "B": 0.01766842044889927,
+                "C": 0.01766842044889927
+            },
+            "option_map": {
+                "A": "search_web",
+                "B": "no_tool",
+                "C": "summarize"
+            },
+            "elapsed_seconds": 0.08704997999848274,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.389347076416016
+        },
+        {
+            "id": "TS_0311",
+            "query": "'Dosyaları dün teslim ettim.' ifadesini Fransızcaya aktar.",
+            "expected_tool": "translate",
+            "expected_label": "B",
+            "predicted_label": "B",
+            "predicted_tool": "translate",
+            "correct": true,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.996620774269104,
+            "candidate_logits": {
+                "A": 226.0,
+                "B": 233.0,
+                "C": 227.0
+            },
+            "candidate_probabilities": {
+                "A": 0.0009088005172088742,
+                "B": 0.996620774269104,
+                "C": 0.002470375970005989
+            },
+            "option_map": {
+                "A": "convert_currency",
+                "B": "translate",
+                "C": "no_tool"
+            },
+            "elapsed_seconds": 0.08936474900110625,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.389596939086914
+        },
+        {
+            "id": "TS_0312",
+            "query": "'Tren istasyona geç ulaştı.' ifadesini Fransızcaya aktar.",
+            "expected_tool": "translate",
+            "expected_label": "C",
+            "predicted_label": "C",
+            "predicted_tool": "translate",
+            "correct": true,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.8788782358169556,
+            "candidate_logits": {
+                "A": 224.0,
+                "B": 228.0,
+                "C": 230.0
+            },
+            "candidate_probabilities": {
+                "A": 0.0021785213612020016,
+                "B": 0.1189432367682457,
+                "C": 0.8788782358169556
+            },
+            "option_map": {
+                "A": "convert_currency",
+                "B": "no_tool",
+                "C": "translate"
+            },
+            "elapsed_seconds": 0.0903902170011861,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.389647483825684
+        },
+        {
+            "id": "TS_0313",
+            "query": "'Bu kitap oldukça sürükleyici.' ifadesini Fransızcaya aktar.",
+            "expected_tool": "translate",
+            "expected_label": "A",
+            "predicted_label": "A",
+            "predicted_tool": "translate",
+            "correct": true,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.7869859933853149,
+            "candidate_logits": {
+                "A": 233.0,
+                "B": 231.0,
+                "C": 231.0
+            },
+            "candidate_probabilities": {
+                "A": 0.7869859933853149,
+                "B": 0.10650697350502014,
+                "C": 0.10650697350502014
+            },
+            "option_map": {
+                "A": "translate",
+                "B": "convert_currency",
+                "C": "no_tool"
+            },
+            "elapsed_seconds": 0.09258171199871867,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.389547348022461
+        },
+        {
+            "id": "TS_0314",
+            "query": "'Pencereyi kapatabilir misiniz?' ifadesini Fransızcaya aktar.",
+            "expected_tool": "translate",
+            "expected_label": "A",
+            "predicted_label": "A",
+            "predicted_tool": "translate",
+            "correct": true,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.9094430208206177,
+            "candidate_logits": {
+                "A": 233.0,
+                "B": 230.0,
+                "C": 230.0
+            },
+            "candidate_probabilities": {
+                "A": 0.9094430208206177,
+                "B": 0.04527850076556206,
+                "C": 0.04527850076556206
+            },
+            "option_map": {
+                "A": "translate",
+                "B": "no_tool",
+                "C": "summarize"
+            },
+            "elapsed_seconds": 0.09443105500031379,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.389447212219238
+        },
+        {
+            "id": "TS_0315",
+            "query": "'Yeni bir dil öğreniyorum.' ifadesini Fransızcaya aktar.",
+            "expected_tool": "translate",
+            "expected_label": "A",
+            "predicted_label": "A",
+            "predicted_tool": "translate",
+            "correct": true,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.9094430208206177,
+            "candidate_logits": {
+                "A": 233.0,
+                "B": 230.0,
+                "C": 230.0
+            },
+            "candidate_probabilities": {
+                "A": 0.9094430208206177,
+                "B": 0.04527850076556206,
+                "C": 0.04527850076556206
+            },
+            "option_map": {
+                "A": "translate",
+                "B": "no_tool",
+                "C": "summarize"
+            },
+            "elapsed_seconds": 0.09123435999936191,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.389396667480469
+        },
+        {
+            "id": "TS_0316",
+            "query": "'Dosyaları dün teslim ettim.' cümlesini İspanyolcaya tercüme et.",
+            "expected_tool": "translate",
+            "expected_label": "A",
+            "predicted_label": "A",
+            "predicted_tool": "translate",
+            "correct": true,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.6652408838272095,
+            "candidate_logits": {
+                "A": 233.0,
+                "B": 231.0,
+                "C": 232.0
+            },
+            "candidate_probabilities": {
+                "A": 0.6652408838272095,
+                "B": 0.09003056585788727,
+                "C": 0.2447284758090973
+            },
+            "option_map": {
+                "A": "translate",
+                "B": "summarize",
+                "C": "no_tool"
+            },
+            "elapsed_seconds": 0.08805155000118248,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.389447212219238
+        },
+        {
+            "id": "TS_0317",
+            "query": "'Tren istasyona geç ulaştı.' cümlesini İspanyolcaya tercüme et.",
+            "expected_tool": "translate",
+            "expected_label": "C",
+            "predicted_label": "C",
+            "predicted_tool": "translate",
+            "correct": true,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.9646630883216858,
+            "candidate_logits": {
+                "A": 227.0,
+                "B": 227.0,
+                "C": 231.0
+            },
+            "candidate_probabilities": {
+                "A": 0.01766842044889927,
+                "B": 0.01766842044889927,
+                "C": 0.9646630883216858
+            },
+            "option_map": {
+                "A": "no_tool",
+                "B": "summarize",
+                "C": "translate"
+            },
+            "elapsed_seconds": 0.09282210099991062,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.389496803283691
+        },
+        {
+            "id": "TS_0318",
+            "query": "'Bu kitap oldukça sürükleyici.' cümlesini İspanyolcaya tercüme et.",
+            "expected_tool": "translate",
+            "expected_label": "C",
+            "predicted_label": "C",
+            "predicted_tool": "translate",
+            "correct": true,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.9362395405769348,
+            "candidate_logits": {
+                "A": 228.0,
+                "B": 229.0,
+                "C": 232.0
+            },
+            "candidate_probabilities": {
+                "A": 0.01714782603085041,
+                "B": 0.04661262035369873,
+                "C": 0.9362395405769348
+            },
+            "option_map": {
+                "A": "summarize",
+                "B": "no_tool",
+                "C": "translate"
+            },
+            "elapsed_seconds": 0.09496320700054639,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.389396667480469
+        },
+        {
+            "id": "TS_0319",
+            "query": "'Pencereyi kapatabilir misiniz?' cümlesini İspanyolcaya tercüme et.",
+            "expected_tool": "translate",
+            "expected_label": "B",
+            "predicted_label": "B",
+            "predicted_tool": "translate",
+            "correct": true,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.7053844928741455,
+            "candidate_logits": {
+                "A": 232.0,
+                "B": 233.0,
+                "C": 230.0
+            },
+            "candidate_probabilities": {
+                "A": 0.2594964802265167,
+                "B": 0.7053844928741455,
+                "C": 0.03511902317404747
+            },
+            "option_map": {
+                "A": "no_tool",
+                "B": "translate",
+                "C": "summarize"
+            },
+            "elapsed_seconds": 0.0915446390008583,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.389496803283691
+        },
+        {
+            "id": "TS_0320",
+            "query": "'Yeni bir dil öğreniyorum.' cümlesini İspanyolcaya tercüme et.",
+            "expected_tool": "translate",
+            "expected_label": "A",
+            "predicted_label": "A",
+            "predicted_tool": "translate",
+            "correct": true,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.8437947034835815,
+            "candidate_logits": {
+                "A": 233.0,
+                "B": 230.0,
+                "C": 231.0
+            },
+            "candidate_probabilities": {
+                "A": 0.8437947034835815,
+                "B": 0.04201006516814232,
+                "C": 0.11419519782066345
+            },
+            "option_map": {
+                "A": "translate",
+                "B": "summarize",
+                "C": "no_tool"
+            },
+            "elapsed_seconds": 0.08975538699996832,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.389447212219238
+        },
+        {
+            "id": "TS_0361",
+            "query": "Şu paragrafın ana fikrini yaz: Elektrikli araçlar bataryalarla çalışır. Şarj altyapısının yaygınlaşması kullanımı kolaylaştırır.",
+            "expected_tool": "summarize",
+            "expected_label": "A",
+            "predicted_label": "C",
+            "predicted_tool": "no_tool",
+            "correct": false,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.5761168599128723,
+            "candidate_logits": {
+                "A": 232.0,
+                "B": 232.0,
+                "C": 233.0
+            },
+            "candidate_probabilities": {
+                "A": 0.21194157004356384,
+                "B": 0.21194157004356384,
+                "C": 0.5761168599128723
+            },
+            "option_map": {
+                "A": "summarize",
+                "B": "search_web",
+                "C": "no_tool"
+            },
+            "elapsed_seconds": 0.08944343800067145,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.389847755432129
+        },
+        {
+            "id": "TS_0362",
+            "query": "Şu paragrafın ana fikrini yaz: Arılar bitkilerin tozlaşmasına katkı sağlar. Yaşam alanlarının korunması önemlidir.",
+            "expected_tool": "summarize",
+            "expected_label": "A",
+            "predicted_label": "A",
+            "predicted_tool": "summarize",
+            "correct": true,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.6652408838272095,
+            "candidate_logits": {
+                "A": 234.0,
+                "B": 232.0,
+                "C": 233.0
+            },
+            "candidate_probabilities": {
+                "A": 0.6652408838272095,
+                "B": 0.09003056585788727,
+                "C": 0.2447284758090973
+            },
+            "option_map": {
+                "A": "summarize",
+                "B": "translate",
+                "C": "no_tool"
+            },
+            "elapsed_seconds": 0.091071920000104,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.389797210693359
+        },
+        {
+            "id": "TS_0363",
+            "query": "Şu paragrafın ana fikrini yaz: Uzaktan çalışma ulaşım ihtiyacını azaltabilir. Ancak ekip iletişimi dikkatle yönetilmelidir.",
+            "expected_tool": "summarize",
+            "expected_label": "C",
+            "predicted_label": "B",
+            "predicted_tool": "extract_information",
+            "correct": false,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.5761168599128723,
+            "candidate_logits": {
+                "A": 233.0,
+                "B": 234.0,
+                "C": 233.0
+            },
+            "candidate_probabilities": {
+                "A": 0.21194157004356384,
+                "B": 0.5761168599128723,
+                "C": 0.21194157004356384
+            },
+            "option_map": {
+                "A": "no_tool",
+                "B": "extract_information",
+                "C": "summarize"
+            },
+            "elapsed_seconds": 0.09217734099911468,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.389847755432129
+        },
+        {
+            "id": "TS_0364",
+            "query": "Şu paragrafın ana fikrini yaz: Şehirlerde yeşil alanlar sıcaklık artışını sınırlayabilir. Parklar sosyal yaşamı destekler.",
+            "expected_tool": "summarize",
+            "expected_label": "A",
+            "predicted_label": "A",
+            "predicted_tool": "summarize",
+            "correct": true,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.3333333432674408,
+            "candidate_logits": {
+                "A": 233.0,
+                "B": 233.0,
+                "C": 233.0
+            },
+            "candidate_probabilities": {
+                "A": 0.3333333432674408,
+                "B": 0.3333333432674408,
+                "C": 0.3333333432674408
+            },
+            "option_map": {
+                "A": "summarize",
+                "B": "get_weather",
+                "C": "no_tool"
+            },
+            "elapsed_seconds": 0.09124834499925782,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.390148162841797
+        },
+        {
+            "id": "TS_0365",
+            "query": "Şu paragrafın ana fikrini yaz: Veri güvenliği düzenli yedekleme gerektirir. Erişim yetkileri kontrol edilmelidir.",
+            "expected_tool": "summarize",
+            "expected_label": "C",
+            "predicted_label": "A",
+            "predicted_tool": "no_tool",
+            "correct": false,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.42231881618499756,
+            "candidate_logits": {
+                "A": 235.0,
+                "B": 234.0,
+                "C": 235.0
+            },
+            "candidate_probabilities": {
+                "A": 0.42231881618499756,
+                "B": 0.15536242723464966,
+                "C": 0.42231881618499756
+            },
+            "option_map": {
+                "A": "no_tool",
+                "B": "search_web",
+                "C": "summarize"
+            },
+            "elapsed_seconds": 0.09074385399981111,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.389797210693359
+        },
+        {
+            "id": "TS_0366",
+            "query": "Bu metindeki temel noktaları kısaca aktar: Elektrikli araçlar bataryalarla çalışır. Şarj altyapısının yaygınlaşması kullanımı kolaylaştırır.",
+            "expected_tool": "summarize",
+            "expected_label": "B",
+            "predicted_label": "B",
+            "predicted_tool": "summarize",
+            "correct": true,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.6652408838272095,
+            "candidate_logits": {
+                "A": 232.0,
+                "B": 234.0,
+                "C": 233.0
+            },
+            "candidate_probabilities": {
+                "A": 0.09003056585788727,
+                "B": 0.6652408838272095,
+                "C": 0.2447284758090973
+            },
+            "option_map": {
+                "A": "no_tool",
+                "B": "summarize",
+                "C": "extract_information"
+            },
+            "elapsed_seconds": 0.0921736050004256,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.389797210693359
+        },
+        {
+            "id": "TS_0367",
+            "query": "Bu metindeki temel noktaları kısaca aktar: Arılar bitkilerin tozlaşmasına katkı sağlar. Yaşam alanlarının korunması önemlidir.",
+            "expected_tool": "summarize",
+            "expected_label": "C",
+            "predicted_label": "A",
+            "predicted_tool": "extract_information",
+            "correct": false,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.7869859933853149,
+            "candidate_logits": {
+                "A": 232.0,
+                "B": 230.0,
+                "C": 230.0
+            },
+            "candidate_probabilities": {
+                "A": 0.7869859933853149,
+                "B": 0.10650697350502014,
+                "C": 0.10650697350502014
+            },
+            "option_map": {
+                "A": "extract_information",
+                "B": "no_tool",
+                "C": "summarize"
+            },
+            "elapsed_seconds": 0.09109531700050866,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.389847755432129
+        },
+        {
+            "id": "TS_0368",
+            "query": "Bu metindeki temel noktaları kısaca aktar: Uzaktan çalışma ulaşım ihtiyacını azaltabilir. Ancak ekip iletişimi dikkatle yönetilmelidir.",
+            "expected_tool": "summarize",
+            "expected_label": "B",
+            "predicted_label": "B",
+            "predicted_tool": "summarize",
+            "correct": true,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.6652408838272095,
+            "candidate_logits": {
+                "A": 233.0,
+                "B": 235.0,
+                "C": 234.0
+            },
+            "candidate_probabilities": {
+                "A": 0.09003056585788727,
+                "B": 0.6652408838272095,
+                "C": 0.2447284758090973
+            },
+            "option_map": {
+                "A": "no_tool",
+                "B": "summarize",
+                "C": "extract_information"
+            },
+            "elapsed_seconds": 0.0959638870008348,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.389847755432129
+        },
+        {
+            "id": "TS_0369",
+            "query": "Bu metindeki temel noktaları kısaca aktar: Şehirlerde yeşil alanlar sıcaklık artışını sınırlayabilir. Parklar sosyal yaşamı destekler.",
+            "expected_tool": "summarize",
+            "expected_label": null,
+            "predicted_label": "A",
+            "predicted_tool": "extract_information",
+            "correct": false,
+            "candidate_hit": false,
+            "valid_selection": true,
+            "candidate_probability": 0.5761168599128723,
+            "candidate_logits": {
+                "A": 233.0,
+                "B": 232.0,
+                "C": 232.0
+            },
+            "candidate_probabilities": {
+                "A": 0.5761168599128723,
+                "B": 0.21194157004356384,
+                "C": 0.21194157004356384
+            },
+            "option_map": {
+                "A": "extract_information",
+                "B": "no_tool",
+                "C": "get_weather"
+            },
+            "elapsed_seconds": 0.09384113200030697,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.390348434448242
+        },
+        {
+            "id": "TS_0370",
+            "query": "Bu metindeki temel noktaları kısaca aktar: Veri güvenliği düzenli yedekleme gerektirir. Erişim yetkileri kontrol edilmelidir.",
+            "expected_tool": "summarize",
+            "expected_label": "A",
+            "predicted_label": "A",
+            "predicted_tool": "summarize",
+            "correct": true,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.42231881618499756,
+            "candidate_logits": {
+                "A": 234.0,
+                "B": 234.0,
+                "C": 233.0
+            },
+            "candidate_probabilities": {
+                "A": 0.42231881618499756,
+                "B": 0.42231881618499756,
+                "C": 0.15536242723464966
+            },
+            "option_map": {
+                "A": "summarize",
+                "B": "no_tool",
+                "C": "search_web"
+            },
+            "elapsed_seconds": 0.09240860399950179,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.389797210693359
+        },
+        {
+            "id": "TS_0411",
+            "query": "Şu metinden meslek bilgisini çıkar: Selin, Eskişehir'de çalışan bir eczacıdır.",
+            "expected_tool": "extract_information",
+            "expected_label": "B",
+            "predicted_label": "B",
+            "predicted_tool": "extract_information",
+            "correct": true,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.8668133616447449,
+            "candidate_logits": {
+                "A": 227.0,
+                "B": 231.0,
+                "C": 229.0
+            },
+            "candidate_probabilities": {
+                "A": 0.01587624102830887,
+                "B": 0.8668133616447449,
+                "C": 0.11731042712926865
+            },
+            "option_map": {
+                "A": "get_weather",
+                "B": "extract_information",
+                "C": "no_tool"
+            },
+            "elapsed_seconds": 0.08975573400130088,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.390048027038574
+        },
+        {
+            "id": "TS_0412",
+            "query": "Şu metinden meslek bilgisini çıkar: Kerem, Samsun'da yaşayan bir pilot.",
+            "expected_tool": "extract_information",
+            "expected_label": "C",
+            "predicted_label": "C",
+            "predicted_tool": "extract_information",
+            "correct": true,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.9646630883216858,
+            "candidate_logits": {
+                "A": 230.0,
+                "B": 230.0,
+                "C": 234.0
+            },
+            "candidate_probabilities": {
+                "A": 0.01766842044889927,
+                "B": 0.01766842044889927,
+                "C": 0.9646630883216858
+            },
+            "option_map": {
+                "A": "no_tool",
+                "B": "get_weather",
+                "C": "extract_information"
+            },
+            "elapsed_seconds": 0.09196613899985095,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.389997482299805
+        },
+        {
+            "id": "TS_0413",
+            "query": "Şu metinden meslek bilgisini çıkar: Ece, Muğla'da çalışan bir tasarımcıdır.",
+            "expected_tool": "extract_information",
+            "expected_label": "C",
+            "predicted_label": "C",
+            "predicted_tool": "extract_information",
+            "correct": true,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.9755586981773376,
+            "candidate_logits": {
+                "A": 229.0,
+                "B": 230.0,
+                "C": 234.0
+            },
+            "candidate_probabilities": {
+                "A": 0.006573263090103865,
+                "B": 0.017867982387542725,
+                "C": 0.9755586981773376
+            },
+            "option_map": {
+                "A": "no_tool",
+                "B": "summarize",
+                "C": "extract_information"
+            },
+            "elapsed_seconds": 0.09068030399976124,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.389596939086914
+        },
+        {
+            "id": "TS_0414",
+            "query": "Şu metinden meslek bilgisini çıkar: Burak, Adana'da yaşayan bir veteriner.",
+            "expected_tool": "extract_information",
+            "expected_label": "B",
+            "predicted_label": "B",
+            "predicted_tool": "extract_information",
+            "correct": true,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.7869860529899597,
+            "candidate_logits": {
+                "A": 230.0,
+                "B": 232.0,
+                "C": 230.0
+            },
+            "candidate_probabilities": {
+                "A": 0.10650698095560074,
+                "B": 0.7869860529899597,
+                "C": 0.10650698095560074
+            },
+            "option_map": {
+                "A": "no_tool",
+                "B": "extract_information",
+                "C": "summarize"
+            },
+            "elapsed_seconds": 0.09173061800174764,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.389547348022461
+        },
+        {
+            "id": "TS_0415",
+            "query": "Şu metinden meslek bilgisini çıkar: Aslı, Trabzon'da çalışan bir hemşiredir.",
+            "expected_tool": "extract_information",
+            "expected_label": "B",
+            "predicted_label": "B",
+            "predicted_tool": "extract_information",
+            "correct": true,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.8668133616447449,
+            "candidate_logits": {
+                "A": 227.0,
+                "B": 231.0,
+                "C": 229.0
+            },
+            "candidate_probabilities": {
+                "A": 0.01587624102830887,
+                "B": 0.8668133616447449,
+                "C": 0.11731042712926865
+            },
+            "option_map": {
+                "A": "get_weather",
+                "B": "extract_information",
+                "C": "no_tool"
+            },
+            "elapsed_seconds": 0.09063880100075039,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.390048027038574
+        },
+        {
+            "id": "TS_0416",
+            "query": "Bu metindeki kişi ve şehir bilgilerini listele: Selin, Eskişehir'de çalışan bir eczacıdır.",
+            "expected_tool": "extract_information",
+            "expected_label": "A",
+            "predicted_label": "A",
+            "predicted_tool": "extract_information",
+            "correct": true,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.42231881618499756,
+            "candidate_logits": {
+                "A": 231.0,
+                "B": 230.0,
+                "C": 231.0
+            },
+            "candidate_probabilities": {
+                "A": 0.42231881618499756,
+                "B": 0.15536242723464966,
+                "C": 0.42231881618499756
+            },
+            "option_map": {
+                "A": "extract_information",
+                "B": "search_web",
+                "C": "no_tool"
+            },
+            "elapsed_seconds": 0.09071333899919409,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.389997482299805
+        },
+        {
+            "id": "TS_0417",
+            "query": "Bu metindeki kişi ve şehir bilgilerini listele: Kerem, Samsun'da yaşayan bir pilot.",
+            "expected_tool": "extract_information",
+            "expected_label": "A",
+            "predicted_label": "A",
+            "predicted_tool": "extract_information",
+            "correct": true,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.5761168599128723,
+            "candidate_logits": {
+                "A": 232.0,
+                "B": 231.0,
+                "C": 231.0
+            },
+            "candidate_probabilities": {
+                "A": 0.5761168599128723,
+                "B": 0.21194157004356384,
+                "C": 0.21194157004356384
+            },
+            "option_map": {
+                "A": "extract_information",
+                "B": "no_tool",
+                "C": "get_weather"
+            },
+            "elapsed_seconds": 0.09196423399953346,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.390148162841797
+        },
+        {
+            "id": "TS_0418",
+            "query": "Bu metindeki kişi ve şehir bilgilerini listele: Ece, Muğla'da çalışan bir tasarımcıdır.",
+            "expected_tool": "extract_information",
+            "expected_label": "C",
+            "predicted_label": "C",
+            "predicted_tool": "extract_information",
+            "correct": true,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.9362395405769348,
+            "candidate_logits": {
+                "A": 230.0,
+                "B": 231.0,
+                "C": 234.0
+            },
+            "candidate_probabilities": {
+                "A": 0.01714782603085041,
+                "B": 0.04661262035369873,
+                "C": 0.9362395405769348
+            },
+            "option_map": {
+                "A": "no_tool",
+                "B": "summarize",
+                "C": "extract_information"
+            },
+            "elapsed_seconds": 0.09194200700039801,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.389747619628906
+        },
+        {
+            "id": "TS_0419",
+            "query": "Bu metindeki kişi ve şehir bilgilerini listele: Burak, Adana'da yaşayan bir veteriner.",
+            "expected_tool": "extract_information",
+            "expected_label": "C",
+            "predicted_label": "C",
+            "predicted_tool": "extract_information",
+            "correct": true,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.9362395405769348,
+            "candidate_logits": {
+                "A": 229.0,
+                "B": 230.0,
+                "C": 233.0
+            },
+            "candidate_probabilities": {
+                "A": 0.01714782603085041,
+                "B": 0.04661262035369873,
+                "C": 0.9362395405769348
+            },
+            "option_map": {
+                "A": "search_web",
+                "B": "no_tool",
+                "C": "extract_information"
+            },
+            "elapsed_seconds": 0.09336140300001716,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.389947891235352
+        },
+        {
+            "id": "TS_0420",
+            "query": "Bu metindeki kişi ve şehir bilgilerini listele: Aslı, Trabzon'da çalışan bir hemşiredir.",
+            "expected_tool": "extract_information",
+            "expected_label": "A",
+            "predicted_label": "A",
+            "predicted_tool": "extract_information",
+            "correct": true,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.5761168599128723,
+            "candidate_logits": {
+                "A": 232.0,
+                "B": 231.0,
+                "C": 231.0
+            },
+            "candidate_probabilities": {
+                "A": 0.5761168599128723,
+                "B": 0.21194157004356384,
+                "C": 0.21194157004356384
+            },
+            "option_map": {
+                "A": "extract_information",
+                "B": "no_tool",
+                "C": "get_weather"
+            },
+            "elapsed_seconds": 0.0924858079997648,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.39019775390625
+        },
+        {
+            "id": "TS_0461",
+            "query": "kullanici1@example.com adresine görüşme talebimi ilet.",
+            "expected_tool": "send_email",
+            "expected_label": "B",
+            "predicted_label": "B",
+            "predicted_tool": "send_email",
+            "correct": true,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.8437947034835815,
+            "candidate_logits": {
+                "A": 232.0,
+                "B": 235.0,
+                "C": 233.0
+            },
+            "candidate_probabilities": {
+                "A": 0.04201006516814232,
+                "B": 0.8437947034835815,
+                "C": 0.11419519782066345
+            },
+            "option_map": {
+                "A": "summarize",
+                "B": "send_email",
+                "C": "no_tool"
+            },
+            "elapsed_seconds": 0.08891198600031203,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.389347076416016
+        },
+        {
+            "id": "TS_0462",
+            "query": "kullanici2@example.com adresine görüşme talebimi ilet.",
+            "expected_tool": "send_email",
+            "expected_label": "B",
+            "predicted_label": "B",
+            "predicted_tool": "send_email",
+            "correct": true,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.9362395405769348,
+            "candidate_logits": {
+                "A": 232.0,
+                "B": 235.0,
+                "C": 231.0
+            },
+            "candidate_probabilities": {
+                "A": 0.04661262035369873,
+                "B": 0.9362395405769348,
+                "C": 0.01714782603085041
+            },
+            "option_map": {
+                "A": "no_tool",
+                "B": "send_email",
+                "C": "summarize"
+            },
+            "elapsed_seconds": 0.09078586199939309,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.389347076416016
+        },
+        {
+            "id": "TS_0463",
+            "query": "kullanici3@example.com adresine görüşme talebimi ilet.",
+            "expected_tool": "send_email",
+            "expected_label": "B",
+            "predicted_label": "B",
+            "predicted_tool": "send_email",
+            "correct": true,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.9362395405769348,
+            "candidate_logits": {
+                "A": 232.0,
+                "B": 235.0,
+                "C": 231.0
+            },
+            "candidate_probabilities": {
+                "A": 0.04661262035369873,
+                "B": 0.9362395405769348,
+                "C": 0.01714782603085041
+            },
+            "option_map": {
+                "A": "no_tool",
+                "B": "send_email",
+                "C": "summarize"
+            },
+            "elapsed_seconds": 0.09030442400035099,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.389347076416016
+        },
+        {
+            "id": "TS_0464",
+            "query": "kullanici4@example.com adresine görüşme talebimi ilet.",
+            "expected_tool": "send_email",
+            "expected_label": "A",
+            "predicted_label": "A",
+            "predicted_tool": "send_email",
+            "correct": true,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.5761168599128723,
+            "candidate_logits": {
+                "A": 234.0,
+                "B": 233.0,
+                "C": 233.0
+            },
+            "candidate_probabilities": {
+                "A": 0.5761168599128723,
+                "B": 0.21194157004356384,
+                "C": 0.21194157004356384
+            },
+            "option_map": {
+                "A": "send_email",
+                "B": "no_tool",
+                "C": "summarize"
+            },
+            "elapsed_seconds": 0.08933215300021402,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.389347076416016
+        },
+        {
+            "id": "TS_0465",
+            "query": "kullanici5@example.com adresine görüşme talebimi ilet.",
+            "expected_tool": "send_email",
+            "expected_label": "A",
+            "predicted_label": "A",
+            "predicted_tool": "send_email",
+            "correct": true,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.6652408838272095,
+            "candidate_logits": {
+                "A": 234.0,
+                "B": 232.0,
+                "C": 233.0
+            },
+            "candidate_probabilities": {
+                "A": 0.6652408838272095,
+                "B": 0.09003056585788727,
+                "C": 0.2447284758090973
+            },
+            "option_map": {
+                "A": "send_email",
+                "B": "no_tool",
+                "C": "summarize"
+            },
+            "elapsed_seconds": 0.08898558799955936,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.389347076416016
+        },
+        {
+            "id": "TS_0466",
+            "query": "kullanici1@example.com adresine başvurumu e-posta ile gönder.",
+            "expected_tool": "send_email",
+            "expected_label": "B",
+            "predicted_label": "B",
+            "predicted_tool": "send_email",
+            "correct": true,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.996620774269104,
+            "candidate_logits": {
+                "A": 228.0,
+                "B": 235.0,
+                "C": 229.0
+            },
+            "candidate_probabilities": {
+                "A": 0.0009088005172088742,
+                "B": 0.996620774269104,
+                "C": 0.002470375970005989
+            },
+            "option_map": {
+                "A": "calculate",
+                "B": "send_email",
+                "C": "no_tool"
+            },
+            "elapsed_seconds": 0.09219619199939189,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.389596939086914
+        },
+        {
+            "id": "TS_0467",
+            "query": "kullanici2@example.com adresine başvurumu e-posta ile gönder.",
+            "expected_tool": "send_email",
+            "expected_label": "C",
+            "predicted_label": "C",
+            "predicted_tool": "send_email",
+            "correct": true,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.9464991688728333,
+            "candidate_logits": {
+                "A": 230.0,
+                "B": 232.0,
+                "C": 235.0
+            },
+            "candidate_probabilities": {
+                "A": 0.006377460900694132,
+                "B": 0.047123417258262634,
+                "C": 0.9464991688728333
+            },
+            "option_map": {
+                "A": "calculate",
+                "B": "no_tool",
+                "C": "send_email"
+            },
+            "elapsed_seconds": 0.09108712600027502,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.389596939086914
+        },
+        {
+            "id": "TS_0468",
+            "query": "kullanici3@example.com adresine başvurumu e-posta ile gönder.",
+            "expected_tool": "send_email",
+            "expected_label": "C",
+            "predicted_label": "C",
+            "predicted_tool": "send_email",
+            "correct": true,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.9362395405769348,
+            "candidate_logits": {
+                "A": 231.0,
+                "B": 232.0,
+                "C": 235.0
+            },
+            "candidate_probabilities": {
+                "A": 0.01714782603085041,
+                "B": 0.04661262035369873,
+                "C": 0.9362395405769348
+            },
+            "option_map": {
+                "A": "calculate",
+                "B": "no_tool",
+                "C": "send_email"
+            },
+            "elapsed_seconds": 0.09130369000013161,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.389596939086914
+        },
+        {
+            "id": "TS_0469",
+            "query": "kullanici4@example.com adresine başvurumu e-posta ile gönder.",
+            "expected_tool": "send_email",
+            "expected_label": "B",
+            "predicted_label": "B",
+            "predicted_tool": "send_email",
+            "correct": true,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.992408275604248,
+            "candidate_logits": {
+                "A": 228.0,
+                "B": 235.0,
+                "C": 230.0
+            },
+            "candidate_probabilities": {
+                "A": 0.0009049592190422118,
+                "B": 0.992408275604248,
+                "C": 0.006686794571578503
+            },
+            "option_map": {
+                "A": "calculate",
+                "B": "send_email",
+                "C": "no_tool"
+            },
+            "elapsed_seconds": 0.09175298700029089,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.389596939086914
+        },
+        {
+            "id": "TS_0470",
+            "query": "kullanici5@example.com adresine başvurumu e-posta ile gönder.",
+            "expected_tool": "send_email",
+            "expected_label": "C",
+            "predicted_label": "C",
+            "predicted_tool": "send_email",
+            "correct": true,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.9362395405769348,
+            "candidate_logits": {
+                "A": 230.0,
+                "B": 231.0,
+                "C": 234.0
+            },
+            "candidate_probabilities": {
+                "A": 0.01714782603085041,
+                "B": 0.04661262035369873,
+                "C": 0.9362395405769348
+            },
+            "option_map": {
+                "A": "no_tool",
+                "B": "calculate",
+                "C": "send_email"
+            },
+            "elapsed_seconds": 0.09287018599934527,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.389596939086914
+        },
+        {
+            "id": "TS_0511",
+            "query": "fotosentez nasıl çalışır?",
+            "expected_tool": "no_tool",
+            "expected_label": "B",
+            "predicted_label": "C",
+            "predicted_tool": "extract_information",
+            "correct": false,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.6652408838272095,
+            "candidate_logits": {
+                "A": 233.0,
+                "B": 234.0,
+                "C": 235.0
+            },
+            "candidate_probabilities": {
+                "A": 0.09003056585788727,
+                "B": 0.2447284758090973,
+                "C": 0.6652408838272095
+            },
+            "option_map": {
+                "A": "get_weather",
+                "B": "no_tool",
+                "C": "extract_information"
+            },
+            "elapsed_seconds": 0.08991908600000897,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.389496803283691
+        },
+        {
+            "id": "TS_0512",
+            "query": "yer çekimi nasıl çalışır?",
+            "expected_tool": "no_tool",
+            "expected_label": "B",
+            "predicted_label": "B",
+            "predicted_tool": "no_tool",
+            "correct": true,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.46831050515174866,
+            "candidate_logits": {
+                "A": 233.0,
+                "B": 235.0,
+                "C": 235.0
+            },
+            "candidate_probabilities": {
+                "A": 0.06337893009185791,
+                "B": 0.46831050515174866,
+                "C": 0.46831050515174866
+            },
+            "option_map": {
+                "A": "extract_information",
+                "B": "no_tool",
+                "C": "get_weather"
+            },
+            "elapsed_seconds": 0.08957992700015893,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.389547348022461
+        },
+        {
+            "id": "TS_0513",
+            "query": "asal sayı nasıl çalışır?",
+            "expected_tool": "no_tool",
+            "expected_label": "B",
+            "predicted_label": "C",
+            "predicted_tool": "extract_information",
+            "correct": false,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.6652408838272095,
+            "candidate_logits": {
+                "A": 234.0,
+                "B": 235.0,
+                "C": 236.0
+            },
+            "candidate_probabilities": {
+                "A": 0.09003056585788727,
+                "B": 0.2447284758090973,
+                "C": 0.6652408838272095
+            },
+            "option_map": {
+                "A": "get_weather",
+                "B": "no_tool",
+                "C": "extract_information"
+            },
+            "elapsed_seconds": 0.0895080099999177,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.389547348022461
+        },
+        {
+            "id": "TS_0514",
+            "query": "hücre bölünmesi nasıl çalışır?",
+            "expected_tool": "no_tool",
+            "expected_label": "C",
+            "predicted_label": "C",
+            "predicted_tool": "no_tool",
+            "correct": true,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.6652408838272095,
+            "candidate_logits": {
+                "A": 235.0,
+                "B": 234.0,
+                "C": 236.0
+            },
+            "candidate_probabilities": {
+                "A": 0.2447284758090973,
+                "B": 0.09003056585788727,
+                "C": 0.6652408838272095
+            },
+            "option_map": {
+                "A": "extract_information",
+                "B": "get_weather",
+                "C": "no_tool"
+            },
+            "elapsed_seconds": 0.09244908000073337,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.389547348022461
+        },
+        {
+            "id": "TS_0515",
+            "query": "ekosistem nasıl çalışır?",
+            "expected_tool": "no_tool",
+            "expected_label": "B",
+            "predicted_label": "B",
+            "predicted_tool": "no_tool",
+            "correct": true,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.5761168599128723,
+            "candidate_logits": {
+                "A": 234.0,
+                "B": 235.0,
+                "C": 234.0
+            },
+            "candidate_probabilities": {
+                "A": 0.21194157004356384,
+                "B": 0.5761168599128723,
+                "C": 0.21194157004356384
+            },
+            "option_map": {
+                "A": "extract_information",
+                "B": "no_tool",
+                "C": "get_weather"
+            },
+            "elapsed_seconds": 0.09051741300027061,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.389496803283691
+        },
+        {
+            "id": "TS_0516",
+            "query": "fotosentez hakkında temel bilgi ver.",
+            "expected_tool": "no_tool",
+            "expected_label": "C",
+            "predicted_label": "C",
+            "predicted_tool": "no_tool",
+            "correct": true,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.7053844928741455,
+            "candidate_logits": {
+                "A": 232.0,
+                "B": 230.0,
+                "C": 233.0
+            },
+            "candidate_probabilities": {
+                "A": 0.2594964802265167,
+                "B": 0.03511902317404747,
+                "C": 0.7053844928741455
+            },
+            "option_map": {
+                "A": "search_web",
+                "B": "translate",
+                "C": "no_tool"
+            },
+            "elapsed_seconds": 0.08913536700129043,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.389347076416016
+        },
+        {
+            "id": "TS_0517",
+            "query": "yer çekimi hakkında temel bilgi ver.",
+            "expected_tool": "no_tool",
+            "expected_label": "B",
+            "predicted_label": "B",
+            "predicted_tool": "no_tool",
+            "correct": true,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.42231881618499756,
+            "candidate_logits": {
+                "A": 233.0,
+                "B": 234.0,
+                "C": 234.0
+            },
+            "candidate_probabilities": {
+                "A": 0.15536242723464966,
+                "B": 0.42231881618499756,
+                "C": 0.42231881618499756
+            },
+            "option_map": {
+                "A": "translate",
+                "B": "no_tool",
+                "C": "search_web"
+            },
+            "elapsed_seconds": 0.0906380979995447,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.389396667480469
+        },
+        {
+            "id": "TS_0518",
+            "query": "asal sayı hakkında temel bilgi ver.",
+            "expected_tool": "no_tool",
+            "expected_label": "B",
+            "predicted_label": "A",
+            "predicted_tool": "search_web",
+            "correct": false,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.42231881618499756,
+            "candidate_logits": {
+                "A": 235.0,
+                "B": 235.0,
+                "C": 234.0
+            },
+            "candidate_probabilities": {
+                "A": 0.42231881618499756,
+                "B": 0.42231881618499756,
+                "C": 0.15536242723464966
+            },
+            "option_map": {
+                "A": "search_web",
+                "B": "no_tool",
+                "C": "translate"
+            },
+            "elapsed_seconds": 0.09275856100066449,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.389396667480469
+        },
+        {
+            "id": "TS_0519",
+            "query": "hücre bölünmesi hakkında temel bilgi ver.",
+            "expected_tool": "no_tool",
+            "expected_label": "A",
+            "predicted_label": "A",
+            "predicted_tool": "no_tool",
+            "correct": true,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.7053844928741455,
+            "candidate_logits": {
+                "A": 235.0,
+                "B": 232.0,
+                "C": 234.0
+            },
+            "candidate_probabilities": {
+                "A": 0.7053844928741455,
+                "B": 0.03511902317404747,
+                "C": 0.2594964802265167
+            },
+            "option_map": {
+                "A": "no_tool",
+                "B": "translate",
+                "C": "search_web"
+            },
+            "elapsed_seconds": 0.08945906499866396,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.389396667480469
+        },
+        {
+            "id": "TS_0520",
+            "query": "ekosistem hakkında temel bilgi ver.",
+            "expected_tool": "no_tool",
+            "expected_label": "C",
+            "predicted_label": "C",
+            "predicted_tool": "no_tool",
+            "correct": true,
+            "candidate_hit": true,
+            "valid_selection": true,
+            "candidate_probability": 0.7053844928741455,
+            "candidate_logits": {
+                "A": 235.0,
+                "B": 233.0,
+                "C": 236.0
+            },
+            "candidate_probabilities": {
+                "A": 0.2594964802265167,
+                "B": 0.03511902317404747,
+                "C": 0.7053844928741455
+            },
+            "option_map": {
+                "A": "search_web",
+                "B": "translate",
+                "C": "no_tool"
+            },
+            "elapsed_seconds": 0.09137241600001289,
+            "generated_tokens": 0,
+            "peak_vram_gib": 6.389347076416016
+        }
+    ],
+    "retrieval_method": "char_tfidf_cosine",
+    "aggregation": "maximum_example_similarity",
+    "ngram_range": [
+        3,
+        5
+    ],
+    "k": 3,
+    "candidate_order": "deterministic_shuffle",
+    "recall_at_k": 0.9363636363636364,
+    "conditional_accuracy": 0.9029126213592233,
+    "retrieval_errors": 7,
+    "model_selection_errors": 10,
+    "latency_includes_retrieval": false,
+    "sample_prompt": "Kullanıcının isteğine en uygun aracı seç.\nSadece doğru seçeneğin harfini yaz.\n\nKullanıcı isteği: Adana'nın güncel hava durumunu getir.\n\nA) get_current_time: Belirli bir konumun güncel saat ve tarih bilgisini getirir.\nB) no_tool: İstek herhangi bir araç kullanılmadan yanıtlanabilir.\nC) get_weather: Belirli bir konumun hava durumunu veya hava tahminini getirir.\n\nDoğru cevap:",
+    "candidate_format": "space_prefixed_single_token",
+    "mean_candidate_probability": 0.7985605781728571,
+    "latency_includes_tokenization": false,
+    "candidate_policy": "top2_real_tools_plus_no_tool",
+    "class_comparison": {
+        "get_weather": {
+            "v1_accuracy": 1.0,
+            "v2_accuracy": 0.8,
+            "v1_recall": 1.0,
+            "v2_recall": 0.9
+        },
+        "calculate": {
+            "v1_accuracy": 1.0,
+            "v2_accuracy": 1.0,
+            "v1_recall": 1.0,
+            "v2_recall": 1.0
+        },
+        "search_web": {
+            "v1_accuracy": 1.0,
+            "v2_accuracy": 1.0,
+            "v1_recall": 1.0,
+            "v2_recall": 1.0
+        },
+        "translate": {
+            "v1_accuracy": 1.0,
+            "v2_accuracy": 1.0,
+            "v1_recall": 1.0,
+            "v2_recall": 1.0
+        },
+        "summarize": {
+            "v1_accuracy": 0.6,
+            "v2_accuracy": 0.5,
+            "v1_recall": 1.0,
+            "v2_recall": 0.9
+        },
+        "get_current_time": {
+            "v1_accuracy": 1.0,
+            "v2_accuracy": 1.0,
+            "v1_recall": 1.0,
+            "v2_recall": 1.0
+        },
+        "convert_currency": {
+            "v1_accuracy": 0.8,
+            "v2_accuracy": 0.9,
+            "v1_recall": 1.0,
+            "v2_recall": 1.0
+        },
+        "convert_unit": {
+            "v1_accuracy": 0.9,
+            "v2_accuracy": 0.4,
+            "v1_recall": 0.9,
+            "v2_recall": 0.5
+        },
+        "extract_information": {
+            "v1_accuracy": 1.0,
+            "v2_accuracy": 1.0,
+            "v1_recall": 1.0,
+            "v2_recall": 1.0
+        },
+        "send_email": {
+            "v1_accuracy": 1.0,
+            "v2_accuracy": 1.0,
+            "v1_recall": 1.0,
+            "v2_recall": 1.0
+        },
+        "no_tool": {
+            "v1_accuracy": 0.2,
+            "v2_accuracy": 0.7,
+            "v1_recall": 0.5,
+            "v2_recall": 1.0
+        }
+    }
+}

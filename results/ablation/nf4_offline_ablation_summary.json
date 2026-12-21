@@ -1,0 +1,132 @@
+{
+  "created_at": "2026-12-14T16:12:19.099834+00:00",
+  "protocol_sha256": "4eea5cb0882e95963a124aac408258857fd14084b4d66a4bba35802293967381",
+  "precision": "NF4",
+  "reference_selection_replay_verified": 330,
+  "reference_calling_replay_verified": 220,
+  "total_offline_evaluations": 1100,
+  "variants": {
+    "A3": {
+      "metrics": {
+        "total_samples": 330,
+        "mean_latency_seconds": null,
+        "median_latency_seconds": null,
+        "p95_latency_seconds": null,
+        "peak_vram_gib": null,
+        "correct_count": 281,
+        "accuracy": 0.8515151515151516,
+        "candidate_recall": 0.9545454545454546,
+        "conditional_accuracy": 0.8920634920634921
+      },
+      "comparison": {
+        "both_correct": 277,
+        "reference_only_correct": 13,
+        "ablation_only_correct": 4,
+        "both_wrong": 36,
+        "reference_accuracy": 0.8787878787878788,
+        "ablation_accuracy": 0.8515151515151516,
+        "ablation_minus_reference_pp": -2.7272727272727226,
+        "component_contribution_pp": 2.7272727272727226,
+        "mcnemar_exact_p_value": 0.049041748046875,
+        "holm_adjusted_p_value": null
+      }
+    },
+    "A7": {
+      "metrics": {
+        "total_samples": 220,
+        "mean_latency_seconds": null,
+        "median_latency_seconds": null,
+        "p95_latency_seconds": null,
+        "peak_vram_gib": null,
+        "tool_correct_count": 173,
+        "tool_correct_rate": 0.7863636363636364,
+        "json_valid_count": 200,
+        "json_valid_rate": 0.9090909090909091,
+        "schema_valid_count": 173,
+        "schema_valid_rate": 0.7863636363636364,
+        "strict_call_correct_count": 157,
+        "strict_call_correct_rate": 0.7136363636363636,
+        "semantic_call_correct_count": 158,
+        "semantic_call_correct_rate": 0.7181818181818181,
+        "conditional_semantic_accuracy": 0.9132947976878613,
+        "fallback_count": 0,
+        "correction_count": 0,
+        "mean_generated_tokens": 46.70454545454545
+      },
+      "comparison": {
+        "both_correct": 158,
+        "reference_only_correct": 13,
+        "ablation_only_correct": 0,
+        "both_wrong": 49,
+        "reference_accuracy": 0.7772727272727272,
+        "ablation_accuracy": 0.7181818181818181,
+        "ablation_minus_reference_pp": -5.909090909090908,
+        "component_contribution_pp": 5.909090909090908,
+        "mcnemar_exact_p_value": 0.000244140625,
+        "holm_adjusted_p_value": null
+      }
+    },
+    "A8": {
+      "metrics": {
+        "total_samples": 220,
+        "mean_latency_seconds": null,
+        "median_latency_seconds": null,
+        "p95_latency_seconds": null,
+        "peak_vram_gib": null,
+        "tool_correct_count": 173,
+        "tool_correct_rate": 0.7863636363636364,
+        "json_valid_count": 220,
+        "json_valid_rate": 1.0,
+        "schema_valid_count": 220,
+        "schema_valid_rate": 1.0,
+        "strict_call_correct_count": 170,
+        "strict_call_correct_rate": 0.7727272727272727,
+        "semantic_call_correct_count": 171,
+        "semantic_call_correct_rate": 0.7772727272727272,
+        "conditional_semantic_accuracy": 0.9884393063583815,
+        "fallback_count": 47,
+        "correction_count": 0,
+        "mean_generated_tokens": 52.60909090909091
+      },
+      "comparison": {
+        "both_correct": 171,
+        "reference_only_correct": 0,
+        "ablation_only_correct": 0,
+        "both_wrong": 49,
+        "reference_accuracy": 0.7772727272727272,
+        "ablation_accuracy": 0.7772727272727272,
+        "ablation_minus_reference_pp": 0.0,
+        "component_contribution_pp": 0.0,
+        "mcnemar_exact_p_value": 1.0,
+        "holm_adjusted_p_value": null
+      }
+    },
+    "A9": {
+      "metrics": {
+        "total_samples": 330,
+        "mean_latency_seconds": null,
+        "median_latency_seconds": null,
+        "p95_latency_seconds": null,
+        "peak_vram_gib": null,
+        "correct_count": 265,
+        "accuracy": 0.803030303030303,
+        "candidate_recall": 0.9545454545454546,
+        "conditional_accuracy": 0.8412698412698413
+      },
+      "comparison": {
+        "both_correct": 253,
+        "reference_only_correct": 37,
+        "ablation_only_correct": 12,
+        "both_wrong": 28,
+        "reference_accuracy": 0.8787878787878788,
+        "ablation_accuracy": 0.803030303030303,
+        "ablation_minus_reference_pp": -7.57575757575758,
+        "component_contribution_pp": 7.57575757575758,
+        "mcnemar_exact_p_value": 0.0004697573180081349,
+        "holm_adjusted_p_value": null
+      }
+    }
+  },
+  "statistical_note": "Holm correction will be applied after all variants in each predefined family are complete.",
+  "runtime_note": "No new model inference or runtime measurement."
+}

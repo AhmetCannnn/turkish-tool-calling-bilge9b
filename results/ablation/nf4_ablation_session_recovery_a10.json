@@ -1,0 +1,121 @@
+{
+  "created_at": "2026-12-14T20:45:15.439332+00:00",
+  "gpu": "NVIDIA L4",
+  "precision": "NF4",
+  "model_load_seconds": 334.50937658099997,
+  "protocol_sha256": "4eea5cb0882e95963a124aac408258857fd14084b4d66a4bba35802293967381",
+  "hybrid_sha256": "a4aa8c1f32f03b6ee0b1766c1c750d27f344222cff74c3d8f24a453b8c54a3b2",
+  "ablation_module_sha256": "270c6af4fbeb665e36cdfb7220202cf881199de217f5e73747fbd6d67dda127a",
+  "runner_sha256": "f40b143cd07bae20df732a3904be5979658aaa15e749ada9d6c53d348efc0928",
+  "versions": {
+    "torch_version": "2.14.1+cu130",
+    "transformers_version": "5.24.1",
+    "accelerate_version": "1.16.0",
+    "bitsandbytes_version": "0.50.2",
+    "lm_format_enforcer_version": "0.11.3"
+  },
+  "resumed_variant": "A10",
+  "saved_samples": 140,
+  "remaining_samples": 80,
+  "total_remaining_gpu_samples": 80,
+  "smoke_result": {
+    "id": "TC_0006",
+    "query": "Adana için yarının hava tahminini getir.",
+    "selected_tool": "get_weather",
+    "final_call": {
+      "tool": "get_weather",
+      "arguments": {
+        "city": "",
+        "date": "<a href=\"https://www.google.com/search?q=Adana%20hava+durumu&source=&sa=t&amp;ved=%2B0ahUKEwi3Q4H5K6AIV8X9GZjMzUwIBAiACoECAAxVWkYDAfCA#imgrcovRrDlNnSosOTIbTpNAvMA==\" rel="
+      }
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "fallback_used": true,
+    "correction_applied": false,
+    "selection_latency_seconds": 1.2067703149999716,
+    "argument_latency_seconds": 14.978669287000002,
+    "total_latency_seconds": 16.251402549999966,
+    "total_generated_tokens": 155,
+    "peak_vram_gib": 6.580959796905518,
+    "selection_details": {
+      "request_id": "TC_0006",
+      "query": "Adana için yarının hava tahminini getir.",
+      "selected_tool": "get_weather",
+      "selected_label": "B",
+      "candidate_tools": [
+        "no_tool",
+        "get_weather",
+        "get_current_time",
+        "translate"
+      ],
+      "hybrid_scores": {
+        "A": 0.017908000002796978,
+        "B": 0.9128299207215935,
+        "C": 0.04450305635427089,
+        "D": 0.024759067406543406
+      },
+      "model_probabilities": {
+        "A": 0.017926521599292755,
+        "B": 0.9787549376487732,
+        "C": 0.0008925089496187866,
+        "D": 0.0024260911159217358
+      },
+      "normalized_retrieval_scores": {
+        "A": 0.01785243521330965,
+        "B": 0.7150548699400547,
+        "C": 0.1753346985682272,
+        "D": 0.09175799627840842
+      },
+      "hybrid_alpha": 0.75,
+      "elapsed_seconds": 1.2067703149999716,
+      "peak_vram_gib": 6.390448093414307
+    },
+    "argument_details": {
+      "request_id": "TC_0006",
+      "selected_tool": "get_weather",
+      "final_call": {
+        "tool": "get_weather",
+        "arguments": {
+          "city": "",
+          "date": "<a href=\"https://www.google.com/search?q=Adana%20hava+durumu&source=&sa=t&amp;ved=%2B0ahUKEwi3Q4H5K6AIV8X9GZjMzUwIBAiACoECAAxVWkYDAfCA#imgrcovRrDlNnSosOTIbTpNAvMA==\" rel="
+        }
+      },
+      "json_valid": true,
+      "schema_valid": true,
+      "fallback_used": true,
+      "correction_applied": false,
+      "total_generated_tokens": 155,
+      "elapsed_seconds": 14.978669287000002,
+      "peak_vram_gib": 6.580959796905518,
+      "attempts": [
+        {
+          "constrained": false,
+          "response": " {\n    tool:\"{'$ref': '#/definitions/getWeather#definition}',\n        arguments:\n            city:'Adana'\n                date\":\"tomorow\"\n}\n",
+          "json_valid": false,
+          "schema_valid": false,
+          "generated_tokens": 36
+        },
+        {
+          "constrained": true,
+          "response": " {\n   \"tool\":\"get_weather\",\n\t\"arguments\":{\"city\":\"\",\"date\":\"<a href=\\\"https://www.google.com/search?q=Adana%20hava+durumu&source=&sa=t&amp;ved=%2B0ahUKEwi3Q4H5K6AIV8X9GZjMzUwIBAiACoECAAxVWkYDAfCA#imgrcovRrDlNnSosOTIbTpNAvMA==\\\" rel=\"   }}\n",
+          "json_valid": true,
+          "schema_valid": true,
+          "generated_tokens": 119
+        }
+      ]
+    },
+    "expected_tool": "get_weather",
+    "expected_call": {
+      "tool": "get_weather",
+      "arguments": {
+        "city": "Adana",
+        "date": "tomorrow"
+      }
+    },
+    "tool_correct": true,
+    "strict_call_correct": false,
+    "semantic_call_correct": false,
+    "difficulty": "medium"
+  }
+}

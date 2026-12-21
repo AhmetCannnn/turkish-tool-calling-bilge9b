@@ -1,0 +1,7 @@
+reportlab==4.4.10
+PyMuPDF==1.26.6
+lxml
+Pillow
+
+pandas
+jupyter

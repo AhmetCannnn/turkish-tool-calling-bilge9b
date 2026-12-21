@@ -1,0 +1,2244 @@
+{
+    "timestamp": "2026-12-12T12:02:21.664094+00:00",
+    "model": "BILGEM-AI/Bilge-9B-base",
+    "precision": "NF4",
+    "method": "confidence_based_error_detection",
+    "split": "development",
+    "dataset_sha256": "de5c70f42566c54dff8f4df0b8bbc85ef456c063e87ea3ad6c436f60ecb9fb34",
+    "total_questions_per_version": 110,
+    "metrics": [
+        "confidence",
+        "margin",
+        "normalized_entropy"
+    ],
+    "evaluation_metric": "AUROC",
+    "confidence_calibrated": false,
+    "results": [
+        {
+            "version": "V1",
+            "auroc": {
+                "confidence": 0.8768421052631579,
+                "margin": 0.8726315789473684,
+                "normalized_entropy": 0.876140350877193
+            },
+            "results": [
+                {
+                    "id": "TS_0011",
+                    "expected_tool": "get_weather",
+                    "predicted_tool": "get_weather",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9094430208206177,
+                    "margin": 0.8641645200550556,
+                    "normalized_entropy": 0.33368818514557186
+                },
+                {
+                    "id": "TS_0012",
+                    "expected_tool": "get_weather",
+                    "predicted_tool": "get_weather",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.8437947034835815,
+                    "margin": 0.7295995056629181,
+                    "normalized_entropy": 0.4772080596064593
+                },
+                {
+                    "id": "TS_0013",
+                    "expected_tool": "get_weather",
+                    "predicted_tool": "get_weather",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.6652408838272095,
+                    "margin": 0.4205124080181122,
+                    "normalized_entropy": 0.7576791418519343
+                },
+                {
+                    "id": "TS_0014",
+                    "expected_tool": "get_weather",
+                    "predicted_tool": "get_weather",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9094430208206177,
+                    "margin": 0.8641645200550556,
+                    "normalized_entropy": 0.33368818514557186
+                },
+                {
+                    "id": "TS_0015",
+                    "expected_tool": "get_weather",
+                    "predicted_tool": "get_weather",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9464991688728333,
+                    "margin": 0.8993757516145706,
+                    "normalized_entropy": 0.20775550170331372
+                },
+                {
+                    "id": "TS_0016",
+                    "expected_tool": "get_weather",
+                    "predicted_tool": "get_weather",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9646632075309753,
+                    "margin": 0.9469947833567858,
+                    "normalized_entropy": 0.16140693227422598
+                },
+                {
+                    "id": "TS_0017",
+                    "expected_tool": "get_weather",
+                    "predicted_tool": "get_weather",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9464991688728333,
+                    "margin": 0.8993757516145706,
+                    "normalized_entropy": 0.20775550170331372
+                },
+                {
+                    "id": "TS_0018",
+                    "expected_tool": "get_weather",
+                    "predicted_tool": "get_weather",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.8437947034835815,
+                    "margin": 0.7295995056629181,
+                    "normalized_entropy": 0.4772080596064593
+                },
+                {
+                    "id": "TS_0019",
+                    "expected_tool": "get_weather",
+                    "predicted_tool": "get_weather",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.7869859933853149,
+                    "margin": 0.6804790198802948,
+                    "normalized_entropy": 0.605830384780719
+                },
+                {
+                    "id": "TS_0020",
+                    "expected_tool": "get_weather",
+                    "predicted_tool": "get_weather",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.8437947034835815,
+                    "margin": 0.7295995056629181,
+                    "normalized_entropy": 0.4772080596064593
+                },
+                {
+                    "id": "TS_0061",
+                    "expected_tool": "calculate",
+                    "predicted_tool": "calculate",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.8668133020401001,
+                    "margin": 0.749502882361412,
+                    "normalized_entropy": 0.40146779950854167
+                },
+                {
+                    "id": "TS_0062",
+                    "expected_tool": "calculate",
+                    "predicted_tool": "calculate",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.8668133020401001,
+                    "margin": 0.749502882361412,
+                    "normalized_entropy": 0.40146779950854167
+                },
+                {
+                    "id": "TS_0063",
+                    "expected_tool": "calculate",
+                    "predicted_tool": "calculate",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.7869859933853149,
+                    "margin": 0.6804790198802948,
+                    "normalized_entropy": 0.605830384780719
+                },
+                {
+                    "id": "TS_0064",
+                    "expected_tool": "calculate",
+                    "predicted_tool": "calculate",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.8437947034835815,
+                    "margin": 0.7295995056629181,
+                    "normalized_entropy": 0.4772080596064593
+                },
+                {
+                    "id": "TS_0065",
+                    "expected_tool": "calculate",
+                    "predicted_tool": "calculate",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9094430208206177,
+                    "margin": 0.8641645200550556,
+                    "normalized_entropy": 0.33368818514557186
+                },
+                {
+                    "id": "TS_0066",
+                    "expected_tool": "calculate",
+                    "predicted_tool": "calculate",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.48785555362701416,
+                    "margin": 0.0,
+                    "normalized_entropy": 0.7196375055912135
+                },
+                {
+                    "id": "TS_0067",
+                    "expected_tool": "calculate",
+                    "predicted_tool": "calculate",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.48785555362701416,
+                    "margin": 0.0,
+                    "normalized_entropy": 0.7196375055912135
+                },
+                {
+                    "id": "TS_0068",
+                    "expected_tool": "calculate",
+                    "predicted_tool": "calculate",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9094430208206177,
+                    "margin": 0.8641645200550556,
+                    "normalized_entropy": 0.33368818514557186
+                },
+                {
+                    "id": "TS_0069",
+                    "expected_tool": "calculate",
+                    "predicted_tool": "calculate",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9362395405769348,
+                    "margin": 0.8896269202232361,
+                    "normalized_entropy": 0.24969052681358128
+                },
+                {
+                    "id": "TS_0070",
+                    "expected_tool": "calculate",
+                    "predicted_tool": "calculate",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9362395405769348,
+                    "margin": 0.8896269202232361,
+                    "normalized_entropy": 0.24969052681358128
+                },
+                {
+                    "id": "TS_0111",
+                    "expected_tool": "convert_currency",
+                    "predicted_tool": "convert_currency",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9755586981773376,
+                    "margin": 0.9576907157897949,
+                    "normalized_entropy": 0.11749658311829762
+                },
+                {
+                    "id": "TS_0112",
+                    "expected_tool": "convert_currency",
+                    "predicted_tool": "convert_currency",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9464991688728333,
+                    "margin": 0.8993757516145706,
+                    "normalized_entropy": 0.20775550170331372
+                },
+                {
+                    "id": "TS_0113",
+                    "expected_tool": "convert_currency",
+                    "predicted_tool": "convert_currency",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.7869860529899597,
+                    "margin": 0.680479072034359,
+                    "normalized_entropy": 0.6058303603353289
+                },
+                {
+                    "id": "TS_0114",
+                    "expected_tool": "convert_currency",
+                    "predicted_tool": "convert_currency",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9755586981773376,
+                    "margin": 0.9576907157897949,
+                    "normalized_entropy": 0.11749658311829762
+                },
+                {
+                    "id": "TS_0115",
+                    "expected_tool": "convert_currency",
+                    "predicted_tool": "convert_currency",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9755586981773376,
+                    "margin": 0.9576907157897949,
+                    "normalized_entropy": 0.11749658311829762
+                },
+                {
+                    "id": "TS_0116",
+                    "expected_tool": "convert_currency",
+                    "predicted_tool": "convert_currency",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9362395405769348,
+                    "margin": 0.8896269202232361,
+                    "normalized_entropy": 0.24969052681358128
+                },
+                {
+                    "id": "TS_0117",
+                    "expected_tool": "convert_currency",
+                    "predicted_tool": "convert_currency",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9094430208206177,
+                    "margin": 0.8641645200550556,
+                    "normalized_entropy": 0.33368818514557186
+                },
+                {
+                    "id": "TS_0118",
+                    "expected_tool": "convert_currency",
+                    "predicted_tool": "convert_unit",
+                    "correct": false,
+                    "candidate_hit": true,
+                    "confidence": 0.7213991284370422,
+                    "margin": 0.45601120591163635,
+                    "normalized_entropy": 0.5869242125007604
+                },
+                {
+                    "id": "TS_0119",
+                    "expected_tool": "convert_currency",
+                    "predicted_tool": "convert_currency",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.6652408838272095,
+                    "margin": 0.4205124080181122,
+                    "normalized_entropy": 0.7576791418519343
+                },
+                {
+                    "id": "TS_0120",
+                    "expected_tool": "convert_currency",
+                    "predicted_tool": "convert_unit",
+                    "correct": false,
+                    "candidate_hit": true,
+                    "confidence": 0.4954625964164734,
+                    "margin": 0.0,
+                    "normalized_entropy": 0.6722682905746035
+                },
+                {
+                    "id": "TS_0161",
+                    "expected_tool": "convert_unit",
+                    "predicted_tool": "summarize",
+                    "correct": false,
+                    "candidate_hit": false,
+                    "confidence": 0.8437947034835815,
+                    "margin": 0.7295995056629181,
+                    "normalized_entropy": 0.4772080596064593
+                },
+                {
+                    "id": "TS_0162",
+                    "expected_tool": "convert_unit",
+                    "predicted_tool": "convert_unit",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9362395405769348,
+                    "margin": 0.8896269202232361,
+                    "normalized_entropy": 0.24969052681358128
+                },
+                {
+                    "id": "TS_0163",
+                    "expected_tool": "convert_unit",
+                    "predicted_tool": "convert_unit",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9755586981773376,
+                    "margin": 0.9576907157897949,
+                    "normalized_entropy": 0.11749658311829762
+                },
+                {
+                    "id": "TS_0164",
+                    "expected_tool": "convert_unit",
+                    "predicted_tool": "convert_unit",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9908674955368042,
+                    "margin": 0.9841910828836262,
+                    "normalized_entropy": 0.05215053202811156
+                },
+                {
+                    "id": "TS_0165",
+                    "expected_tool": "convert_unit",
+                    "predicted_tool": "convert_unit",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9755586981773376,
+                    "margin": 0.9576907157897949,
+                    "normalized_entropy": 0.11749658311829762
+                },
+                {
+                    "id": "TS_0166",
+                    "expected_tool": "convert_unit",
+                    "predicted_tool": "convert_unit",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9362395405769348,
+                    "margin": 0.8896269202232361,
+                    "normalized_entropy": 0.24969052681358128
+                },
+                {
+                    "id": "TS_0167",
+                    "expected_tool": "convert_unit",
+                    "predicted_tool": "convert_unit",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.6652408838272095,
+                    "margin": 0.4205124080181122,
+                    "normalized_entropy": 0.7576791418519343
+                },
+                {
+                    "id": "TS_0168",
+                    "expected_tool": "convert_unit",
+                    "predicted_tool": "convert_unit",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9755586981773376,
+                    "margin": 0.9576907157897949,
+                    "normalized_entropy": 0.11749658311829762
+                },
+                {
+                    "id": "TS_0169",
+                    "expected_tool": "convert_unit",
+                    "predicted_tool": "convert_unit",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9362395405769348,
+                    "margin": 0.8896269202232361,
+                    "normalized_entropy": 0.24969052681358128
+                },
+                {
+                    "id": "TS_0170",
+                    "expected_tool": "convert_unit",
+                    "predicted_tool": "convert_unit",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.8668133616447449,
+                    "margin": 0.7495029345154762,
+                    "normalized_entropy": 0.40146776608857604
+                },
+                {
+                    "id": "TS_0211",
+                    "expected_tool": "get_current_time",
+                    "predicted_tool": "get_current_time",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9094430208206177,
+                    "margin": 0.8641645200550556,
+                    "normalized_entropy": 0.33368818514557186
+                },
+                {
+                    "id": "TS_0212",
+                    "expected_tool": "get_current_time",
+                    "predicted_tool": "get_current_time",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9362395405769348,
+                    "margin": 0.8896269202232361,
+                    "normalized_entropy": 0.24969052681358128
+                },
+                {
+                    "id": "TS_0213",
+                    "expected_tool": "get_current_time",
+                    "predicted_tool": "get_current_time",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9362395405769348,
+                    "margin": 0.8896269202232361,
+                    "normalized_entropy": 0.24969052681358128
+                },
+                {
+                    "id": "TS_0214",
+                    "expected_tool": "get_current_time",
+                    "predicted_tool": "get_current_time",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9362395405769348,
+                    "margin": 0.8896269202232361,
+                    "normalized_entropy": 0.24969052681358128
+                },
+                {
+                    "id": "TS_0215",
+                    "expected_tool": "get_current_time",
+                    "predicted_tool": "get_current_time",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9464991688728333,
+                    "margin": 0.8993757516145706,
+                    "normalized_entropy": 0.20775550170331372
+                },
+                {
+                    "id": "TS_0216",
+                    "expected_tool": "get_current_time",
+                    "predicted_tool": "get_current_time",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.8756005764007568,
+                    "margin": 0.7571009248495102,
+                    "normalized_entropy": 0.363497942574816
+                },
+                {
+                    "id": "TS_0217",
+                    "expected_tool": "get_current_time",
+                    "predicted_tool": "get_current_time",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9811351895332336,
+                    "margin": 0.963165070861578,
+                    "normalized_entropy": 0.08846455861573692
+                },
+                {
+                    "id": "TS_0218",
+                    "expected_tool": "get_current_time",
+                    "predicted_tool": "get_current_time",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9464991688728333,
+                    "margin": 0.8993757516145706,
+                    "normalized_entropy": 0.20775550170331372
+                },
+                {
+                    "id": "TS_0219",
+                    "expected_tool": "get_current_time",
+                    "predicted_tool": "get_current_time",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.8756005764007568,
+                    "margin": 0.7571009248495102,
+                    "normalized_entropy": 0.363497942574816
+                },
+                {
+                    "id": "TS_0220",
+                    "expected_tool": "get_current_time",
+                    "predicted_tool": "get_current_time",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9503302574157715,
+                    "margin": 0.9030161015689373,
+                    "normalized_entropy": 0.18843953306023667
+                },
+                {
+                    "id": "TS_0261",
+                    "expected_tool": "search_web",
+                    "predicted_tool": "search_web",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9908674955368042,
+                    "margin": 0.9841910828836262,
+                    "normalized_entropy": 0.05215053202811156
+                },
+                {
+                    "id": "TS_0262",
+                    "expected_tool": "search_web",
+                    "predicted_tool": "search_web",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9908674955368042,
+                    "margin": 0.9841910828836262,
+                    "normalized_entropy": 0.05215053202811156
+                },
+                {
+                    "id": "TS_0263",
+                    "expected_tool": "search_web",
+                    "predicted_tool": "search_web",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9908674955368042,
+                    "margin": 0.9841910828836262,
+                    "normalized_entropy": 0.05215053202811156
+                },
+                {
+                    "id": "TS_0264",
+                    "expected_tool": "search_web",
+                    "predicted_tool": "search_web",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9950668811798096,
+                    "margin": 0.9926003569271415,
+                    "normalized_entropy": 0.03144295557854918
+                },
+                {
+                    "id": "TS_0265",
+                    "expected_tool": "search_web",
+                    "predicted_tool": "search_web",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9755586981773376,
+                    "margin": 0.9576907157897949,
+                    "normalized_entropy": 0.11749658311829762
+                },
+                {
+                    "id": "TS_0266",
+                    "expected_tool": "search_web",
+                    "predicted_tool": "search_web",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9867032766342163,
+                    "margin": 0.9800549219362438,
+                    "normalized_entropy": 0.07270031776255
+                },
+                {
+                    "id": "TS_0267",
+                    "expected_tool": "search_web",
+                    "predicted_tool": "search_web",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9950668811798096,
+                    "margin": 0.9926003569271415,
+                    "normalized_entropy": 0.03144295557854918
+                },
+                {
+                    "id": "TS_0268",
+                    "expected_tool": "search_web",
+                    "predicted_tool": "search_web",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9908674955368042,
+                    "margin": 0.9841910828836262,
+                    "normalized_entropy": 0.05215053202811156
+                },
+                {
+                    "id": "TS_0269",
+                    "expected_tool": "search_web",
+                    "predicted_tool": "search_web",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9796292185783386,
+                    "margin": 0.9616866838186979,
+                    "normalized_entropy": 0.09732352017102609
+                },
+                {
+                    "id": "TS_0270",
+                    "expected_tool": "search_web",
+                    "predicted_tool": "search_web",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9908674955368042,
+                    "margin": 0.9841910828836262,
+                    "normalized_entropy": 0.05215053202811156
+                },
+                {
+                    "id": "TS_0311",
+                    "expected_tool": "translate",
+                    "predicted_tool": "translate",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9867032766342163,
+                    "margin": 0.9800549219362438,
+                    "normalized_entropy": 0.07270031776255
+                },
+                {
+                    "id": "TS_0312",
+                    "expected_tool": "translate",
+                    "predicted_tool": "translate",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.8788782358169556,
+                    "margin": 0.7599349990487099,
+                    "normalized_entropy": 0.34595145141362543
+                },
+                {
+                    "id": "TS_0313",
+                    "expected_tool": "translate",
+                    "predicted_tool": "translate",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9362395405769348,
+                    "margin": 0.8896269202232361,
+                    "normalized_entropy": 0.24969052681358128
+                },
+                {
+                    "id": "TS_0314",
+                    "expected_tool": "translate",
+                    "predicted_tool": "translate",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.7869859933853149,
+                    "margin": 0.6804790198802948,
+                    "normalized_entropy": 0.605830384780719
+                },
+                {
+                    "id": "TS_0315",
+                    "expected_tool": "translate",
+                    "predicted_tool": "translate",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9094430208206177,
+                    "margin": 0.8641645200550556,
+                    "normalized_entropy": 0.33368818514557186
+                },
+                {
+                    "id": "TS_0316",
+                    "expected_tool": "translate",
+                    "predicted_tool": "translate",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9094430208206177,
+                    "margin": 0.8641645200550556,
+                    "normalized_entropy": 0.33368818514557186
+                },
+                {
+                    "id": "TS_0317",
+                    "expected_tool": "translate",
+                    "predicted_tool": "translate",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9796292185783386,
+                    "margin": 0.9616866838186979,
+                    "normalized_entropy": 0.09732352017102609
+                },
+                {
+                    "id": "TS_0318",
+                    "expected_tool": "translate",
+                    "predicted_tool": "translate",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9867032766342163,
+                    "margin": 0.9800549219362438,
+                    "normalized_entropy": 0.07270031776255
+                },
+                {
+                    "id": "TS_0319",
+                    "expected_tool": "translate",
+                    "predicted_tool": "translate",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9362395405769348,
+                    "margin": 0.8896269202232361,
+                    "normalized_entropy": 0.24969052681358128
+                },
+                {
+                    "id": "TS_0320",
+                    "expected_tool": "translate",
+                    "predicted_tool": "translate",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9464991688728333,
+                    "margin": 0.8993757516145706,
+                    "normalized_entropy": 0.20775550170331372
+                },
+                {
+                    "id": "TS_0361",
+                    "expected_tool": "summarize",
+                    "predicted_tool": "summarize",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.8437947034835815,
+                    "margin": 0.7295995056629181,
+                    "normalized_entropy": 0.4772080596064593
+                },
+                {
+                    "id": "TS_0362",
+                    "expected_tool": "summarize",
+                    "predicted_tool": "summarize",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9094430208206177,
+                    "margin": 0.8641645200550556,
+                    "normalized_entropy": 0.33368818514557186
+                },
+                {
+                    "id": "TS_0363",
+                    "expected_tool": "summarize",
+                    "predicted_tool": "extract_information",
+                    "correct": false,
+                    "candidate_hit": true,
+                    "confidence": 0.3333333432674408,
+                    "margin": 0.0,
+                    "normalized_entropy": 1.000000002675079
+                },
+                {
+                    "id": "TS_0364",
+                    "expected_tool": "summarize",
+                    "predicted_tool": "summarize",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.6652408838272095,
+                    "margin": 0.4205124080181122,
+                    "normalized_entropy": 0.7576791418519343
+                },
+                {
+                    "id": "TS_0365",
+                    "expected_tool": "summarize",
+                    "predicted_tool": "no_tool",
+                    "correct": false,
+                    "candidate_hit": true,
+                    "confidence": 0.42231881618499756,
+                    "margin": 0.0,
+                    "normalized_entropy": 0.9260384519278672
+                },
+                {
+                    "id": "TS_0366",
+                    "expected_tool": "summarize",
+                    "predicted_tool": "summarize",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.6652408838272095,
+                    "margin": 0.4205124080181122,
+                    "normalized_entropy": 0.7576791418519343
+                },
+                {
+                    "id": "TS_0367",
+                    "expected_tool": "summarize",
+                    "predicted_tool": "extract_information",
+                    "correct": false,
+                    "candidate_hit": true,
+                    "confidence": 0.8668133020401001,
+                    "margin": 0.749502882361412,
+                    "normalized_entropy": 0.40146779950854167
+                },
+                {
+                    "id": "TS_0368",
+                    "expected_tool": "summarize",
+                    "predicted_tool": "summarize",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.6652408838272095,
+                    "margin": 0.4205124080181122,
+                    "normalized_entropy": 0.7576791418519343
+                },
+                {
+                    "id": "TS_0369",
+                    "expected_tool": "summarize",
+                    "predicted_tool": "extract_information",
+                    "correct": false,
+                    "candidate_hit": true,
+                    "confidence": 0.6652408838272095,
+                    "margin": 0.4205124080181122,
+                    "normalized_entropy": 0.7576791418519343
+                },
+                {
+                    "id": "TS_0370",
+                    "expected_tool": "summarize",
+                    "predicted_tool": "summarize",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.46831050515174866,
+                    "margin": 0.0,
+                    "normalized_entropy": 0.8059090175695739
+                },
+                {
+                    "id": "TS_0411",
+                    "expected_tool": "extract_information",
+                    "predicted_tool": "extract_information",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9464991688728333,
+                    "margin": 0.8993757516145706,
+                    "normalized_entropy": 0.20775550170331372
+                },
+                {
+                    "id": "TS_0412",
+                    "expected_tool": "extract_information",
+                    "predicted_tool": "extract_information",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9755586981773376,
+                    "margin": 0.9576907157897949,
+                    "normalized_entropy": 0.11749658311829762
+                },
+                {
+                    "id": "TS_0413",
+                    "expected_tool": "extract_information",
+                    "predicted_tool": "extract_information",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9908674955368042,
+                    "margin": 0.9841910828836262,
+                    "normalized_entropy": 0.05215053202811156
+                },
+                {
+                    "id": "TS_0414",
+                    "expected_tool": "extract_information",
+                    "predicted_tool": "extract_information",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.7053844928741455,
+                    "margin": 0.4458880126476288,
+                    "normalized_entropy": 0.6497886254371047
+                },
+                {
+                    "id": "TS_0415",
+                    "expected_tool": "extract_information",
+                    "predicted_tool": "extract_information",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9362395405769348,
+                    "margin": 0.8896269202232361,
+                    "normalized_entropy": 0.24969052681358128
+                },
+                {
+                    "id": "TS_0416",
+                    "expected_tool": "extract_information",
+                    "predicted_tool": "extract_information",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.8437947034835815,
+                    "margin": 0.7295995056629181,
+                    "normalized_entropy": 0.4772080596064593
+                },
+                {
+                    "id": "TS_0417",
+                    "expected_tool": "extract_information",
+                    "predicted_tool": "extract_information",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.8437947034835815,
+                    "margin": 0.7295995056629181,
+                    "normalized_entropy": 0.4772080596064593
+                },
+                {
+                    "id": "TS_0418",
+                    "expected_tool": "extract_information",
+                    "predicted_tool": "extract_information",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9908674955368042,
+                    "margin": 0.9841910828836262,
+                    "normalized_entropy": 0.05215053202811156
+                },
+                {
+                    "id": "TS_0419",
+                    "expected_tool": "extract_information",
+                    "predicted_tool": "extract_information",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9755586981773376,
+                    "margin": 0.9576907157897949,
+                    "normalized_entropy": 0.11749658311829762
+                },
+                {
+                    "id": "TS_0420",
+                    "expected_tool": "extract_information",
+                    "predicted_tool": "extract_information",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.7213991284370422,
+                    "margin": 0.45601120591163635,
+                    "normalized_entropy": 0.5869242125007604
+                },
+                {
+                    "id": "TS_0461",
+                    "expected_tool": "send_email",
+                    "predicted_tool": "send_email",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9646632075309753,
+                    "margin": 0.9469947833567858,
+                    "normalized_entropy": 0.16140693227422598
+                },
+                {
+                    "id": "TS_0462",
+                    "expected_tool": "send_email",
+                    "predicted_tool": "send_email",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9646632075309753,
+                    "margin": 0.9469947833567858,
+                    "normalized_entropy": 0.16140693227422598
+                },
+                {
+                    "id": "TS_0463",
+                    "expected_tool": "send_email",
+                    "predicted_tool": "send_email",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9646632075309753,
+                    "margin": 0.9469947833567858,
+                    "normalized_entropy": 0.16140693227422598
+                },
+                {
+                    "id": "TS_0464",
+                    "expected_tool": "send_email",
+                    "predicted_tool": "send_email",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.8437947034835815,
+                    "margin": 0.7295995056629181,
+                    "normalized_entropy": 0.4772080596064593
+                },
+                {
+                    "id": "TS_0465",
+                    "expected_tool": "send_email",
+                    "predicted_tool": "send_email",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.6652408838272095,
+                    "margin": 0.4205124080181122,
+                    "normalized_entropy": 0.7576791418519343
+                },
+                {
+                    "id": "TS_0466",
+                    "expected_tool": "send_email",
+                    "predicted_tool": "send_email",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9908674955368042,
+                    "margin": 0.9841910828836262,
+                    "normalized_entropy": 0.05215053202811156
+                },
+                {
+                    "id": "TS_0467",
+                    "expected_tool": "send_email",
+                    "predicted_tool": "send_email",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9464991688728333,
+                    "margin": 0.8993757516145706,
+                    "normalized_entropy": 0.20775550170331372
+                },
+                {
+                    "id": "TS_0468",
+                    "expected_tool": "send_email",
+                    "predicted_tool": "send_email",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9755586981773376,
+                    "margin": 0.9576907157897949,
+                    "normalized_entropy": 0.11749658311829762
+                },
+                {
+                    "id": "TS_0469",
+                    "expected_tool": "send_email",
+                    "predicted_tool": "send_email",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9908674955368042,
+                    "margin": 0.9841910828836262,
+                    "normalized_entropy": 0.05215053202811156
+                },
+                {
+                    "id": "TS_0470",
+                    "expected_tool": "send_email",
+                    "predicted_tool": "send_email",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9755586981773376,
+                    "margin": 0.9576907157897949,
+                    "normalized_entropy": 0.11749658311829762
+                },
+                {
+                    "id": "TS_0511",
+                    "expected_tool": "no_tool",
+                    "predicted_tool": "extract_information",
+                    "correct": false,
+                    "candidate_hit": false,
+                    "confidence": 0.9094430208206177,
+                    "margin": 0.8641645200550556,
+                    "normalized_entropy": 0.33368818514557186
+                },
+                {
+                    "id": "TS_0512",
+                    "expected_tool": "no_tool",
+                    "predicted_tool": "no_tool",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.46831050515174866,
+                    "margin": 0.0,
+                    "normalized_entropy": 0.8059090175695739
+                },
+                {
+                    "id": "TS_0513",
+                    "expected_tool": "no_tool",
+                    "predicted_tool": "calculate",
+                    "correct": false,
+                    "candidate_hit": false,
+                    "confidence": 0.7053844928741455,
+                    "margin": 0.4458880126476288,
+                    "normalized_entropy": 0.6497886254371047
+                },
+                {
+                    "id": "TS_0514",
+                    "expected_tool": "no_tool",
+                    "predicted_tool": "extract_information",
+                    "correct": false,
+                    "candidate_hit": true,
+                    "confidence": 0.6652408838272095,
+                    "margin": 0.4205124080181122,
+                    "normalized_entropy": 0.7576791418519343
+                },
+                {
+                    "id": "TS_0515",
+                    "expected_tool": "no_tool",
+                    "predicted_tool": "extract_information",
+                    "correct": false,
+                    "candidate_hit": true,
+                    "confidence": 0.42231881618499756,
+                    "margin": 0.0,
+                    "normalized_entropy": 0.9260384519278672
+                },
+                {
+                    "id": "TS_0516",
+                    "expected_tool": "no_tool",
+                    "predicted_tool": "extract_information",
+                    "correct": false,
+                    "candidate_hit": false,
+                    "confidence": 0.8668133020401001,
+                    "margin": 0.749502882361412,
+                    "normalized_entropy": 0.40146779950854167
+                },
+                {
+                    "id": "TS_0517",
+                    "expected_tool": "no_tool",
+                    "predicted_tool": "search_web",
+                    "correct": false,
+                    "candidate_hit": false,
+                    "confidence": 0.6652408838272095,
+                    "margin": 0.4205124080181122,
+                    "normalized_entropy": 0.7576791418519343
+                },
+                {
+                    "id": "TS_0518",
+                    "expected_tool": "no_tool",
+                    "predicted_tool": "extract_information",
+                    "correct": false,
+                    "candidate_hit": false,
+                    "confidence": 0.5761168599128723,
+                    "margin": 0.36417528986930847,
+                    "normalized_entropy": 0.887781671550029
+                },
+                {
+                    "id": "TS_0519",
+                    "expected_tool": "no_tool",
+                    "predicted_tool": "no_tool",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.42231881618499756,
+                    "margin": 0.0,
+                    "normalized_entropy": 0.9260384519278672
+                },
+                {
+                    "id": "TS_0520",
+                    "expected_tool": "no_tool",
+                    "predicted_tool": "search_web",
+                    "correct": false,
+                    "candidate_hit": true,
+                    "confidence": 0.42231881618499756,
+                    "margin": 0.0,
+                    "normalized_entropy": 0.9260384519278672
+                }
+            ]
+        },
+        {
+            "version": "V3",
+            "auroc": {
+                "confidence": 0.8926315789473684,
+                "margin": 0.8891228070175439,
+                "normalized_entropy": 0.8624561403508773
+            },
+            "results": [
+                {
+                    "id": "TS_0011",
+                    "expected_tool": "get_weather",
+                    "predicted_tool": "get_weather",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9442837834358215,
+                    "margin": 0.8972706645727158,
+                    "normalized_entropy": 0.17617069820366668
+                },
+                {
+                    "id": "TS_0012",
+                    "expected_tool": "get_weather",
+                    "predicted_tool": "get_weather",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9623619318008423,
+                    "margin": 0.9447356574237347,
+                    "normalized_entropy": 0.13971607180145112
+                },
+                {
+                    "id": "TS_0013",
+                    "expected_tool": "get_weather",
+                    "predicted_tool": "get_weather",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.6652408838272095,
+                    "margin": 0.4205124080181122,
+                    "normalized_entropy": 0.7576791418519343
+                },
+                {
+                    "id": "TS_0014",
+                    "expected_tool": "get_weather",
+                    "predicted_tool": "get_weather",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.6439142227172852,
+                    "margin": 0.407031387090683,
+                    "normalized_entropy": 0.6835034512547624
+                },
+                {
+                    "id": "TS_0015",
+                    "expected_tool": "get_weather",
+                    "predicted_tool": "get_weather",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9464991688728333,
+                    "margin": 0.8993757516145706,
+                    "normalized_entropy": 0.20775550170331372
+                },
+                {
+                    "id": "TS_0016",
+                    "expected_tool": "get_weather",
+                    "predicted_tool": "get_weather",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.560052752494812,
+                    "margin": 0.3540208339691162,
+                    "normalized_entropy": 0.7757646965251648
+                },
+                {
+                    "id": "TS_0017",
+                    "expected_tool": "get_weather",
+                    "predicted_tool": "get_weather",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9623620510101318,
+                    "margin": 0.9447357747703791,
+                    "normalized_entropy": 0.13971599896633524
+                },
+                {
+                    "id": "TS_0018",
+                    "expected_tool": "get_weather",
+                    "predicted_tool": "get_weather",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9584334492683411,
+                    "margin": 0.9408791288733482,
+                    "normalized_entropy": 0.15521889730741062
+                },
+                {
+                    "id": "TS_0019",
+                    "expected_tool": "get_weather",
+                    "predicted_tool": "get_weather",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.7573132514953613,
+                    "margin": 0.654822051525116,
+                    "normalized_entropy": 0.5778400063560996
+                },
+                {
+                    "id": "TS_0020",
+                    "expected_tool": "get_weather",
+                    "predicted_tool": "get_weather",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.47536686062812805,
+                    "margin": 0.300489142537117,
+                    "normalized_entropy": 0.9148861646219919
+                },
+                {
+                    "id": "TS_0061",
+                    "expected_tool": "calculate",
+                    "predicted_tool": "calculate",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.8668133020401001,
+                    "margin": 0.749502882361412,
+                    "normalized_entropy": 0.40146779950854167
+                },
+                {
+                    "id": "TS_0062",
+                    "expected_tool": "calculate",
+                    "predicted_tool": "calculate",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.8668133020401001,
+                    "margin": 0.749502882361412,
+                    "normalized_entropy": 0.40146779950854167
+                },
+                {
+                    "id": "TS_0063",
+                    "expected_tool": "calculate",
+                    "predicted_tool": "calculate",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.7869859933853149,
+                    "margin": 0.6804790198802948,
+                    "normalized_entropy": 0.605830384780719
+                },
+                {
+                    "id": "TS_0064",
+                    "expected_tool": "calculate",
+                    "predicted_tool": "calculate",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.8437947034835815,
+                    "margin": 0.7295995056629181,
+                    "normalized_entropy": 0.4772080596064593
+                },
+                {
+                    "id": "TS_0065",
+                    "expected_tool": "calculate",
+                    "predicted_tool": "calculate",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9094430208206177,
+                    "margin": 0.8641645200550556,
+                    "normalized_entropy": 0.33368818514557186
+                },
+                {
+                    "id": "TS_0066",
+                    "expected_tool": "calculate",
+                    "predicted_tool": "calculate",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.48785555362701416,
+                    "margin": 0.0,
+                    "normalized_entropy": 0.7196375055912135
+                },
+                {
+                    "id": "TS_0067",
+                    "expected_tool": "calculate",
+                    "predicted_tool": "calculate",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.48785555362701416,
+                    "margin": 0.0,
+                    "normalized_entropy": 0.7196375055912135
+                },
+                {
+                    "id": "TS_0068",
+                    "expected_tool": "calculate",
+                    "predicted_tool": "calculate",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9094430208206177,
+                    "margin": 0.8641645200550556,
+                    "normalized_entropy": 0.33368818514557186
+                },
+                {
+                    "id": "TS_0069",
+                    "expected_tool": "calculate",
+                    "predicted_tool": "calculate",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9362395405769348,
+                    "margin": 0.8896269202232361,
+                    "normalized_entropy": 0.24969052681358128
+                },
+                {
+                    "id": "TS_0070",
+                    "expected_tool": "calculate",
+                    "predicted_tool": "calculate",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9362395405769348,
+                    "margin": 0.8896269202232361,
+                    "normalized_entropy": 0.24969052681358128
+                },
+                {
+                    "id": "TS_0111",
+                    "expected_tool": "convert_currency",
+                    "predicted_tool": "translate",
+                    "correct": false,
+                    "candidate_hit": true,
+                    "confidence": 0.48353496193885803,
+                    "margin": 0.0,
+                    "normalized_entropy": 0.6018043659821206
+                },
+                {
+                    "id": "TS_0112",
+                    "expected_tool": "convert_currency",
+                    "predicted_tool": "convert_currency",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.903904139995575,
+                    "margin": 0.8589014038443565,
+                    "normalized_entropy": 0.28962152028944693
+                },
+                {
+                    "id": "TS_0113",
+                    "expected_tool": "convert_currency",
+                    "predicted_tool": "convert_currency",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.920455813407898,
+                    "margin": 0.874629020690918,
+                    "normalized_entropy": 0.2562490114449028
+                },
+                {
+                    "id": "TS_0114",
+                    "expected_tool": "convert_currency",
+                    "predicted_tool": "convert_currency",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9732053875923157,
+                    "margin": 0.9553805086761713,
+                    "normalized_entropy": 0.105115258033807
+                },
+                {
+                    "id": "TS_0115",
+                    "expected_tool": "convert_currency",
+                    "predicted_tool": "convert_currency",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.7020477652549744,
+                    "margin": 0.44377878308296204,
+                    "normalized_entropy": 0.5341818419716408
+                },
+                {
+                    "id": "TS_0116",
+                    "expected_tool": "convert_currency",
+                    "predicted_tool": "convert_unit",
+                    "correct": false,
+                    "candidate_hit": true,
+                    "confidence": 0.48353496193885803,
+                    "margin": 0.0,
+                    "normalized_entropy": 0.6018043659821206
+                },
+                {
+                    "id": "TS_0117",
+                    "expected_tool": "convert_currency",
+                    "predicted_tool": "convert_currency",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.7758035063743591,
+                    "margin": 0.6708099246025085,
+                    "normalized_entropy": 0.5270653269653188
+                },
+                {
+                    "id": "TS_0118",
+                    "expected_tool": "convert_currency",
+                    "predicted_tool": "convert_unit",
+                    "correct": false,
+                    "candidate_hit": true,
+                    "confidence": 0.8617801070213318,
+                    "margin": 0.7451508566737175,
+                    "normalized_entropy": 0.34205073413177106
+                },
+                {
+                    "id": "TS_0119",
+                    "expected_tool": "convert_currency",
+                    "predicted_tool": "convert_currency",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.8309526443481445,
+                    "margin": 0.7184954360127449,
+                    "normalized_entropy": 0.4292643045679098
+                },
+                {
+                    "id": "TS_0120",
+                    "expected_tool": "convert_currency",
+                    "predicted_tool": "convert_currency",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.7573131918907166,
+                    "margin": 0.6548219993710518,
+                    "normalized_entropy": 0.5778400175415679
+                },
+                {
+                    "id": "TS_0161",
+                    "expected_tool": "convert_unit",
+                    "predicted_tool": "summarize",
+                    "correct": false,
+                    "candidate_hit": false,
+                    "confidence": 0.534446656703949,
+                    "margin": 0.3378347158432007,
+                    "normalized_entropy": 0.839941536891226
+                },
+                {
+                    "id": "TS_0162",
+                    "expected_tool": "convert_unit",
+                    "predicted_tool": "convert_unit",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9623619318008423,
+                    "margin": 0.9447356574237347,
+                    "normalized_entropy": 0.13971607180145112
+                },
+                {
+                    "id": "TS_0163",
+                    "expected_tool": "convert_unit",
+                    "predicted_tool": "convert_unit",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.920455813407898,
+                    "margin": 0.874629020690918,
+                    "normalized_entropy": 0.2562490114449028
+                },
+                {
+                    "id": "TS_0164",
+                    "expected_tool": "convert_unit",
+                    "predicted_tool": "convert_unit",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.6572329998016357,
+                    "margin": 0.41545046865940094,
+                    "normalized_entropy": 0.6402272180365347
+                },
+                {
+                    "id": "TS_0165",
+                    "expected_tool": "convert_unit",
+                    "predicted_tool": "convert_unit",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9623619318008423,
+                    "margin": 0.9447356574237347,
+                    "normalized_entropy": 0.13971607180145112
+                },
+                {
+                    "id": "TS_0166",
+                    "expected_tool": "convert_unit",
+                    "predicted_tool": "convert_unit",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9362395405769348,
+                    "margin": 0.8896269202232361,
+                    "normalized_entropy": 0.24969052681358128
+                },
+                {
+                    "id": "TS_0167",
+                    "expected_tool": "convert_unit",
+                    "predicted_tool": "convert_unit",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.6652408838272095,
+                    "margin": 0.4205124080181122,
+                    "normalized_entropy": 0.7576791418519343
+                },
+                {
+                    "id": "TS_0168",
+                    "expected_tool": "convert_unit",
+                    "predicted_tool": "convert_unit",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9755586981773376,
+                    "margin": 0.9576907157897949,
+                    "normalized_entropy": 0.11749658311829762
+                },
+                {
+                    "id": "TS_0169",
+                    "expected_tool": "convert_unit",
+                    "predicted_tool": "convert_unit",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9362395405769348,
+                    "margin": 0.8896269202232361,
+                    "normalized_entropy": 0.24969052681358128
+                },
+                {
+                    "id": "TS_0170",
+                    "expected_tool": "convert_unit",
+                    "predicted_tool": "convert_unit",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.8668133616447449,
+                    "margin": 0.7495029345154762,
+                    "normalized_entropy": 0.40146776608857604
+                },
+                {
+                    "id": "TS_0211",
+                    "expected_tool": "get_current_time",
+                    "predicted_tool": "get_current_time",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.8945425748825073,
+                    "margin": 0.8500059247016907,
+                    "normalized_entropy": 0.3204219640334477
+                },
+                {
+                    "id": "TS_0212",
+                    "expected_tool": "get_current_time",
+                    "predicted_tool": "get_current_time",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.6814525723457336,
+                    "margin": 0.4307601749897003,
+                    "normalized_entropy": 0.6043349710069348
+                },
+                {
+                    "id": "TS_0213",
+                    "expected_tool": "get_current_time",
+                    "predicted_tool": "get_current_time",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.8945425748825073,
+                    "margin": 0.8500059247016907,
+                    "normalized_entropy": 0.3204219640334477
+                },
+                {
+                    "id": "TS_0214",
+                    "expected_tool": "get_current_time",
+                    "predicted_tool": "get_current_time",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9801866412162781,
+                    "margin": 0.9735821955837309,
+                    "normalized_entropy": 0.08589731202522456
+                },
+                {
+                    "id": "TS_0215",
+                    "expected_tool": "get_current_time",
+                    "predicted_tool": "get_current_time",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.8700485825538635,
+                    "margin": 0.8267314173281193,
+                    "normalized_entropy": 0.3816366485707454
+                },
+                {
+                    "id": "TS_0216",
+                    "expected_tool": "get_current_time",
+                    "predicted_tool": "get_current_time",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9479150176048279,
+                    "margin": 0.9305533487349749,
+                    "normalized_entropy": 0.18887074821072372
+                },
+                {
+                    "id": "TS_0217",
+                    "expected_tool": "get_current_time",
+                    "predicted_tool": "get_current_time",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9073975086212158,
+                    "margin": 0.8622208461165428,
+                    "normalized_entropy": 0.27535992932973186
+                },
+                {
+                    "id": "TS_0218",
+                    "expected_tool": "get_current_time",
+                    "predicted_tool": "get_current_time",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9405011534690857,
+                    "margin": 0.8936763592064381,
+                    "normalized_entropy": 0.19129217021926848
+                },
+                {
+                    "id": "TS_0219",
+                    "expected_tool": "get_current_time",
+                    "predicted_tool": "get_current_time",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9204556941986084,
+                    "margin": 0.8746289052069187,
+                    "normalized_entropy": 0.2562490764271074
+                },
+                {
+                    "id": "TS_0220",
+                    "expected_tool": "get_current_time",
+                    "predicted_tool": "get_current_time",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9495073556900024,
+                    "margin": 0.9022341705858707,
+                    "normalized_entropy": 0.15423419131392427
+                },
+                {
+                    "id": "TS_0261",
+                    "expected_tool": "search_web",
+                    "predicted_tool": "search_web",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9732053875923157,
+                    "margin": 0.9553805086761713,
+                    "normalized_entropy": 0.105115258033807
+                },
+                {
+                    "id": "TS_0262",
+                    "expected_tool": "search_web",
+                    "predicted_tool": "search_web",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9340718388557434,
+                    "margin": 0.8875671401619911,
+                    "normalized_entropy": 0.2092200061002051
+                },
+                {
+                    "id": "TS_0263",
+                    "expected_tool": "search_web",
+                    "predicted_tool": "search_web",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9584335088729858,
+                    "margin": 0.9408791866153479,
+                    "normalized_entropy": 0.1552188670286579
+                },
+                {
+                    "id": "TS_0264",
+                    "expected_tool": "search_web",
+                    "predicted_tool": "search_web",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9842959642410278,
+                    "margin": 0.9776638303883374,
+                    "normalized_entropy": 0.06981846551150878
+                },
+                {
+                    "id": "TS_0265",
+                    "expected_tool": "search_web",
+                    "predicted_tool": "search_web",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9732053875923157,
+                    "margin": 0.9553805086761713,
+                    "normalized_entropy": 0.105115258033807
+                },
+                {
+                    "id": "TS_0266",
+                    "expected_tool": "search_web",
+                    "predicted_tool": "search_web",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9808124303817749,
+                    "margin": 0.9628482237458229,
+                    "normalized_entropy": 0.072224033697984
+                },
+                {
+                    "id": "TS_0267",
+                    "expected_tool": "search_web",
+                    "predicted_tool": "search_web",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9899730682373047,
+                    "margin": 0.983302682172507,
+                    "normalized_entropy": 0.04650673878285741
+                },
+                {
+                    "id": "TS_0268",
+                    "expected_tool": "search_web",
+                    "predicted_tool": "search_web",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9584335088729858,
+                    "margin": 0.9408791866153479,
+                    "normalized_entropy": 0.1552188670286579
+                },
+                {
+                    "id": "TS_0269",
+                    "expected_tool": "search_web",
+                    "predicted_tool": "search_web",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9787549376487732,
+                    "margin": 0.9608284160494804,
+                    "normalized_entropy": 0.08222220856600247
+                },
+                {
+                    "id": "TS_0270",
+                    "expected_tool": "search_web",
+                    "predicted_tool": "search_web",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9941648840904236,
+                    "margin": 0.9917005957104266,
+                    "normalized_entropy": 0.030130393514033793
+                },
+                {
+                    "id": "TS_0311",
+                    "expected_tool": "translate",
+                    "predicted_tool": "translate",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9691879749298096,
+                    "margin": 0.9514366779476404,
+                    "normalized_entropy": 0.12090163727413011
+                },
+                {
+                    "id": "TS_0312",
+                    "expected_tool": "translate",
+                    "predicted_tool": "translate",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.6641457676887512,
+                    "margin": 0.419820174574852,
+                    "normalized_entropy": 0.608255671418808
+                },
+                {
+                    "id": "TS_0313",
+                    "expected_tool": "translate",
+                    "predicted_tool": "translate",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9978454113006592,
+                    "margin": 0.9969354940694757,
+                    "normalized_entropy": 0.012676725469662987
+                },
+                {
+                    "id": "TS_0314",
+                    "expected_tool": "translate",
+                    "predicted_tool": "translate",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.717909574508667,
+                    "margin": 0.4538053870201111,
+                    "normalized_entropy": 0.48496041964606673
+                },
+                {
+                    "id": "TS_0315",
+                    "expected_tool": "translate",
+                    "predicted_tool": "translate",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9787549376487732,
+                    "margin": 0.9608284160494804,
+                    "normalized_entropy": 0.08222220856600247
+                },
+                {
+                    "id": "TS_0316",
+                    "expected_tool": "translate",
+                    "predicted_tool": "translate",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9479150176048279,
+                    "margin": 0.9305533487349749,
+                    "normalized_entropy": 0.18887074821072372
+                },
+                {
+                    "id": "TS_0317",
+                    "expected_tool": "translate",
+                    "predicted_tool": "translate",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.8945425748825073,
+                    "margin": 0.8500059247016907,
+                    "normalized_entropy": 0.3204219640334477
+                },
+                {
+                    "id": "TS_0318",
+                    "expected_tool": "translate",
+                    "predicted_tool": "translate",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9772561192512512,
+                    "margin": 0.9593570493161678,
+                    "normalized_entropy": 0.08920998639086263
+                },
+                {
+                    "id": "TS_0319",
+                    "expected_tool": "translate",
+                    "predicted_tool": "translate",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.988439679145813,
+                    "margin": 0.9817796247079968,
+                    "normalized_entropy": 0.05361710991613785
+                },
+                {
+                    "id": "TS_0320",
+                    "expected_tool": "translate",
+                    "predicted_tool": "translate",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.7261657118797302,
+                    "margin": 0.45902425050735474,
+                    "normalized_entropy": 0.4489542322433533
+                },
+                {
+                    "id": "TS_0361",
+                    "expected_tool": "summarize",
+                    "predicted_tool": "summarize",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.3994862735271454,
+                    "margin": 0.0,
+                    "normalized_entropy": 0.8459010009951626
+                },
+                {
+                    "id": "TS_0362",
+                    "expected_tool": "summarize",
+                    "predicted_tool": "summarize",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.7119917273521423,
+                    "margin": 0.45006459951400757,
+                    "normalized_entropy": 0.5092286320408513
+                },
+                {
+                    "id": "TS_0363",
+                    "expected_tool": "summarize",
+                    "predicted_tool": "extract_information",
+                    "correct": false,
+                    "candidate_hit": true,
+                    "confidence": 0.3333333432674408,
+                    "margin": 0.0,
+                    "normalized_entropy": 1.000000002675079
+                },
+                {
+                    "id": "TS_0364",
+                    "expected_tool": "summarize",
+                    "predicted_tool": "extract_information",
+                    "correct": false,
+                    "candidate_hit": true,
+                    "confidence": 0.6439142227172852,
+                    "margin": 0.407031387090683,
+                    "normalized_entropy": 0.6835034512547624
+                },
+                {
+                    "id": "TS_0365",
+                    "expected_tool": "summarize",
+                    "predicted_tool": "no_tool",
+                    "correct": false,
+                    "candidate_hit": true,
+                    "confidence": 0.42231881618499756,
+                    "margin": 0.0,
+                    "normalized_entropy": 0.9260384519278672
+                },
+                {
+                    "id": "TS_0366",
+                    "expected_tool": "summarize",
+                    "predicted_tool": "summarize",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.7573132514953613,
+                    "margin": 0.654822051525116,
+                    "normalized_entropy": 0.5778400063560996
+                },
+                {
+                    "id": "TS_0367",
+                    "expected_tool": "summarize",
+                    "predicted_tool": "extract_information",
+                    "correct": false,
+                    "candidate_hit": true,
+                    "confidence": 0.6572329998016357,
+                    "margin": 0.41545046865940094,
+                    "normalized_entropy": 0.6402272180365347
+                },
+                {
+                    "id": "TS_0368",
+                    "expected_tool": "summarize",
+                    "predicted_tool": "summarize",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.6652408838272095,
+                    "margin": 0.4205124080181122,
+                    "normalized_entropy": 0.7576791418519343
+                },
+                {
+                    "id": "TS_0369",
+                    "expected_tool": "summarize",
+                    "predicted_tool": "summarize",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.8945425748825073,
+                    "margin": 0.8500059247016907,
+                    "normalized_entropy": 0.3204219640334477
+                },
+                {
+                    "id": "TS_0370",
+                    "expected_tool": "summarize",
+                    "predicted_tool": "extract_information",
+                    "correct": false,
+                    "candidate_hit": true,
+                    "confidence": 0.8097760081291199,
+                    "margin": 0.7001847475767136,
+                    "normalized_entropy": 0.48480206664183234
+                },
+                {
+                    "id": "TS_0411",
+                    "expected_tool": "extract_information",
+                    "predicted_tool": "no_tool",
+                    "correct": false,
+                    "candidate_hit": true,
+                    "confidence": 0.4762870669364929,
+                    "margin": 0.0,
+                    "normalized_entropy": 0.6376799731249805
+                },
+                {
+                    "id": "TS_0412",
+                    "expected_tool": "extract_information",
+                    "predicted_tool": "extract_information",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.7261657118797302,
+                    "margin": 0.45902425050735474,
+                    "normalized_entropy": 0.4489542322433533
+                },
+                {
+                    "id": "TS_0413",
+                    "expected_tool": "extract_information",
+                    "predicted_tool": "extract_information",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.8737043142318726,
+                    "margin": 0.755461297929287,
+                    "normalized_entropy": 0.29858619406581455
+                },
+                {
+                    "id": "TS_0414",
+                    "expected_tool": "extract_information",
+                    "predicted_tool": "extract_information",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9801866412162781,
+                    "margin": 0.9735821955837309,
+                    "normalized_entropy": 0.08589731202522456
+                },
+                {
+                    "id": "TS_0415",
+                    "expected_tool": "extract_information",
+                    "predicted_tool": "extract_information",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.8097760081291199,
+                    "margin": 0.7001847475767136,
+                    "normalized_entropy": 0.48480206664183234
+                },
+                {
+                    "id": "TS_0416",
+                    "expected_tool": "extract_information",
+                    "predicted_tool": "extract_information",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9303704500198364,
+                    "margin": 0.8840500339865685,
+                    "normalized_entropy": 0.22407862682842383
+                },
+                {
+                    "id": "TS_0417",
+                    "expected_tool": "extract_information",
+                    "predicted_tool": "extract_information",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.8097760081291199,
+                    "margin": 0.7001847475767136,
+                    "normalized_entropy": 0.48480206664183234
+                },
+                {
+                    "id": "TS_0418",
+                    "expected_tool": "extract_information",
+                    "predicted_tool": "extract_information",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.8617801070213318,
+                    "margin": 0.7451508566737175,
+                    "normalized_entropy": 0.34205073413177106
+                },
+                {
+                    "id": "TS_0419",
+                    "expected_tool": "extract_information",
+                    "predicted_tool": "extract_information",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.8617801070213318,
+                    "margin": 0.7451508566737175,
+                    "normalized_entropy": 0.34205073413177106
+                },
+                {
+                    "id": "TS_0420",
+                    "expected_tool": "extract_information",
+                    "predicted_tool": "extract_information",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.6963874697685242,
+                    "margin": 0.4402008056640625,
+                    "normalized_entropy": 0.557650747799281
+                },
+                {
+                    "id": "TS_0461",
+                    "expected_tool": "send_email",
+                    "predicted_tool": "no_tool",
+                    "correct": false,
+                    "candidate_hit": true,
+                    "confidence": 0.3994862735271454,
+                    "margin": 0.0,
+                    "normalized_entropy": 0.8459010009951626
+                },
+                {
+                    "id": "TS_0462",
+                    "expected_tool": "send_email",
+                    "predicted_tool": "send_email",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.8532666563987732,
+                    "margin": 0.7377895712852478,
+                    "normalized_entropy": 0.37125040270517284
+                },
+                {
+                    "id": "TS_0463",
+                    "expected_tool": "send_email",
+                    "predicted_tool": "send_email",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.8309526443481445,
+                    "margin": 0.7184954360127449,
+                    "normalized_entropy": 0.4292643045679098
+                },
+                {
+                    "id": "TS_0464",
+                    "expected_tool": "send_email",
+                    "predicted_tool": "send_email",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.44039851427078247,
+                    "margin": 0.0,
+                    "normalized_entropy": 0.7635326733496883
+                },
+                {
+                    "id": "TS_0465",
+                    "expected_tool": "send_email",
+                    "predicted_tool": "send_email",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.3994862735271454,
+                    "margin": 0.0,
+                    "normalized_entropy": 0.8459010009951626
+                },
+                {
+                    "id": "TS_0466",
+                    "expected_tool": "send_email",
+                    "predicted_tool": "send_email",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.7573131918907166,
+                    "margin": 0.6548219993710518,
+                    "normalized_entropy": 0.5778400175415679
+                },
+                {
+                    "id": "TS_0467",
+                    "expected_tool": "send_email",
+                    "predicted_tool": "send_email",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9926186203956604,
+                    "margin": 0.9901581646408886,
+                    "normalized_entropy": 0.03729147370765639
+                },
+                {
+                    "id": "TS_0468",
+                    "expected_tool": "send_email",
+                    "predicted_tool": "send_email",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.6814525723457336,
+                    "margin": 0.4307601749897003,
+                    "normalized_entropy": 0.6043349710069348
+                },
+                {
+                    "id": "TS_0469",
+                    "expected_tool": "send_email",
+                    "predicted_tool": "send_email",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.8945425748825073,
+                    "margin": 0.8500059247016907,
+                    "normalized_entropy": 0.3204219640334477
+                },
+                {
+                    "id": "TS_0470",
+                    "expected_tool": "send_email",
+                    "predicted_tool": "send_email",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.9732053875923157,
+                    "margin": 0.9553805086761713,
+                    "normalized_entropy": 0.105115258033807
+                },
+                {
+                    "id": "TS_0511",
+                    "expected_tool": "no_tool",
+                    "predicted_tool": "no_tool",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.6439142227172852,
+                    "margin": 0.407031387090683,
+                    "normalized_entropy": 0.6835034512547624
+                },
+                {
+                    "id": "TS_0512",
+                    "expected_tool": "no_tool",
+                    "predicted_tool": "no_tool",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.46831050515174866,
+                    "margin": 0.0,
+                    "normalized_entropy": 0.8059090175695739
+                },
+                {
+                    "id": "TS_0513",
+                    "expected_tool": "no_tool",
+                    "predicted_tool": "no_tool",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.6572329998016357,
+                    "margin": 0.41545046865940094,
+                    "normalized_entropy": 0.6402272180365347
+                },
+                {
+                    "id": "TS_0514",
+                    "expected_tool": "no_tool",
+                    "predicted_tool": "extract_information",
+                    "correct": false,
+                    "candidate_hit": true,
+                    "confidence": 0.6652408838272095,
+                    "margin": 0.4205124080181122,
+                    "normalized_entropy": 0.7576791418519343
+                },
+                {
+                    "id": "TS_0515",
+                    "expected_tool": "no_tool",
+                    "predicted_tool": "extract_information",
+                    "correct": false,
+                    "candidate_hit": true,
+                    "confidence": 0.42231881618499756,
+                    "margin": 0.0,
+                    "normalized_entropy": 0.9260384519278672
+                },
+                {
+                    "id": "TS_0516",
+                    "expected_tool": "no_tool",
+                    "predicted_tool": "no_tool",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.534446656703949,
+                    "margin": 0.3378347158432007,
+                    "normalized_entropy": 0.839941536891226
+                },
+                {
+                    "id": "TS_0517",
+                    "expected_tool": "no_tool",
+                    "predicted_tool": "no_tool",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.534446656703949,
+                    "margin": 0.3378347158432007,
+                    "normalized_entropy": 0.839941536891226
+                },
+                {
+                    "id": "TS_0518",
+                    "expected_tool": "no_tool",
+                    "predicted_tool": "search_web",
+                    "correct": false,
+                    "candidate_hit": true,
+                    "confidence": 0.33131060004234314,
+                    "margin": 0.0,
+                    "normalized_entropy": 0.8143808631404226
+                },
+                {
+                    "id": "TS_0519",
+                    "expected_tool": "no_tool",
+                    "predicted_tool": "no_tool",
+                    "correct": true,
+                    "candidate_hit": true,
+                    "confidence": 0.42231881618499756,
+                    "margin": 0.0,
+                    "normalized_entropy": 0.9260384519278672
+                },
+                {
+                    "id": "TS_0520",
+                    "expected_tool": "no_tool",
+                    "predicted_tool": "search_web",
+                    "correct": false,
+                    "candidate_hit": true,
+                    "confidence": 0.42231881618499756,
+                    "margin": 0.0,
+                    "normalized_entropy": 0.9260384519278672
+                }
+            ]
+        }
+    ],
+    "limitations": [
+        "Development set evaluation only",
+        "Candidate probabilities are not calibrated",
+        "Different candidate counts across versions",
+        "Limited number of incorrect predictions"
+    ]
+}
