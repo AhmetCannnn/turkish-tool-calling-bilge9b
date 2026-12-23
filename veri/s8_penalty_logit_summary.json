@@ -1,0 +1,80 @@
+{
+  "selection_330": {
+    "baseline_penalty_1.1": 234,
+    "baseline_penalty_1.0": 234,
+    "hybrid": 290,
+    "same_tool_at_both_penalties": 330
+  },
+  "selection_baseline_1.0_vs_hybrid": {
+    "only_baseline": 15,
+    "only_hybrid": 71,
+    "p_unadjusted": 7.076057190944837e-10
+  },
+  "calls_baseline_1.0_vs_hybrid": {
+    "only_baseline": 13,
+    "only_hybrid": 104,
+    "p_unadjusted": 8.490021806129157e-19
+  },
+  "correct_tool_baseline_1.0_vs_hybrid": {
+    "only_baseline": 20,
+    "only_hybrid": 31,
+    "p_unadjusted": 0.16077960181198847
+  },
+  "baseline_1.0_responses_beginning_with_json_object": 176,
+  "identical_outputs": {
+    "penalty_1.1_vs_1.2_both_attempts": 220,
+    "penalty_1.05_vs_1.1_first_attempt": 206
+  },
+  "logit_measurement": {
+    "requests": 220,
+    "steps": 10275,
+    "vocabulary_size": 144000,
+    "texts_equal_to_recorded_first_attempts": 220,
+    "share_of_chosen_tokens_already_in_context_pct": 90.7,
+    "chosen_logit_p5_median_p95": [
+      209.0,
+      228.0,
+      239.0
+    ],
+    "vocabulary_mean_logit_median": 200.5,
+    "vocabulary_std_logit_median": 3.0,
+    "lead_over_best_unseen_token_p5_median_p95": [
+      2.0,
+      8.0,
+      12.0
+    ],
+    "share_of_integer_chosen_logits_pct": 99.96,
+    "per_penalty": {
+      "1.01": {
+        "requests_changed_at_first_token": 0,
+        "requests_changed_at_any_step": 196,
+        "median_logit_reduction_of_chosen_token": 2.26,
+        "changed_steps_choosing_unseen_token_pct": 100.0
+      },
+      "1.02": {
+        "requests_changed_at_first_token": 109,
+        "requests_changed_at_any_step": 218,
+        "median_logit_reduction_of_chosen_token": 4.47,
+        "changed_steps_choosing_unseen_token_pct": 100.0
+      },
+      "1.05": {
+        "requests_changed_at_first_token": 220,
+        "requests_changed_at_any_step": 220,
+        "median_logit_reduction_of_chosen_token": 10.86,
+        "changed_steps_choosing_unseen_token_pct": 100.0
+      },
+      "1.1": {
+        "requests_changed_at_first_token": 220,
+        "requests_changed_at_any_step": 220,
+        "median_logit_reduction_of_chosen_token": 20.73,
+        "changed_steps_choosing_unseen_token_pct": 100.0
+      },
+      "1.2": {
+        "requests_changed_at_first_token": 220,
+        "requests_changed_at_any_step": 220,
+        "median_logit_reduction_of_chosen_token": 38.0,
+        "changed_steps_choosing_unseen_token_pct": 100.0
+      }
+    }
+  }
+}

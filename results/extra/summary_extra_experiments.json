@@ -1,0 +1,72 @@
+{
+  "selection": {
+    "temel, ceza 1,1 (kayıtlı)": 234,
+    "temel, ceza 1,0 (E1)": 234,
+    "hibrit (kayıtlı)": 290
+  },
+  "end_to_end": {
+    "temel, ceza 1,1 (kayıtlı)": {
+      "doğru araç": 158,
+      "ilk uyum": 0,
+      "son uyum": 0,
+      "doğru çağrı": 0,
+      "ortalama gecikme": 6.534684069777296,
+      "yanıt JSON nesnesiyle başlıyor": 0,
+      "baştaki nesne beklenen çağrıya eşit": 0
+    },
+    "temel, ceza 1,0 (E2)": {
+      "doğru araç": 162,
+      "ilk uyum": 88,
+      "son uyum": 88,
+      "doğru çağrı": 80,
+      "ortalama gecikme": 8.698528700922722,
+      "yanıt JSON nesnesiyle başlıyor": 176,
+      "baştaki nesne beklenen çağrıya eşit": 91
+    },
+    "hibrit, ceza 1,0 (A0)": {
+      "doğru araç": 173,
+      "ilk uyum": 173,
+      "son uyum": 220,
+      "doğru çağrı": 171,
+      "ortalama gecikme": 4.208681192718183
+    },
+    "hibrit, ceza 1,05": {
+      "doğru araç": 173,
+      "ilk uyum": 0,
+      "son uyum": 211,
+      "doğru çağrı": 14,
+      "ortalama gecikme": 10.726361973618207
+    },
+    "hibrit, ceza 1,1 (A10)": {
+      "doğru araç": 173,
+      "ilk uyum": 0,
+      "son uyum": 214,
+      "doğru çağrı": 14,
+      "ortalama gecikme": 10.727531391704558
+    },
+    "hibrit, ceza 1,2": {
+      "doğru araç": 173,
+      "ilk uyum": 0,
+      "son uyum": 214,
+      "doğru çağrı": 14,
+      "ortalama gecikme": 10.759787965772707
+    }
+  },
+  "paired": {
+    "seçim: temel 1,1 → temel 1,0": {
+      "yalnız ilki": 0,
+      "yalnız ikincisi": 0,
+      "p": 1.0
+    },
+    "seçim: temel 1,0 → hibrit": {
+      "yalnız ilki": 15,
+      "yalnız ikincisi": 71,
+      "p": 7.076057190944836e-10
+    },
+    "çağrı: temel 1,0 → hibrit 1,0": {
+      "yalnız ilki": 13,
+      "yalnız ikincisi": 104,
+      "p": 8.490021806129161e-19
+    }
+  }
+}

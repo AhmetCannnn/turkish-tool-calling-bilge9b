@@ -1,0 +1,4 @@
+system,tool_correct,json_valid,first_schema_valid,final_schema_valid,strict_correct,semantic_correct,semantic_correct_pct,wilson95_low,wilson95_high,mean_latency_s
+"baseline, penalty 1.1 (model default)",158,0,0,0,0,0,0.0,0.0,1.72,6.53
+"baseline, penalty 1.0",162,123,88,88,78,80,36.36,30.29,42.9,8.7
+"hybrid, penalty 1.0",173,220,173,220,170,171,77.73,71.78,82.72,4.21

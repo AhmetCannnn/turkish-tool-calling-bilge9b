@@ -1,6 +1,7 @@
 """BİLGE 216: the five manuscript figures in one design language.
 Reads recorded results from veri/ (no experiment is run) and checks them
 against the values reported in the manuscript before drawing.
+Figure 7 (F5) shows six repetition penalties since release v1.1; run extra_analysis.py first (it writes veri/s6_penalty_sweep.csv).
 Output: output/F1..F5_{TR,EN}.{pdf,svg,png} and BILGE_216_Sekiller_{TR,EN}.pdf
 Python 3.10+, reportlab 4.4.10, PyMuPDF 1.26.6."""
 import csv, json, math, os
@@ -54,12 +55,11 @@ retry = [(k, int(s4[c]["first_semantic_correct"]), int(s4[c]["final_semantic_cor
          for k, c in [("A0", "nf4_hybrid_few_shot"), ("A5", "nf4_A5_zero_shot"), ("A6", "nf4_A6_no_json_stopping"), ("A10", "nf4_A10_penalty_1.1")]]
 assert retry == [("A0", 158, 171), ("A5", 100, 165), ("A6", 38, 167), ("A10", 0, 14)], retry
 
-waffle = []
-for k, c, pen in [("A0", "nf4_hybrid", 1.0), ("A10", "nf4_A10_penalty_1.1", 1.1)]:
-    correct = int(s4["nf4_hybrid_few_shot" if k == "A0" else "nf4_A10_penalty_1.1"]["final_semantic_correct"])
-    valid = int(s3[c]["final_schema_valid"])
-    waffle.append((k, pen, correct, valid))
-assert waffle == [("A0", 1.0, 171, 220), ("A10", 1.1, 14, 214)], waffle
+s6 = rows("s6_penalty_sweep.csv")          # written by extra_analysis.py from results/ablation and results/extra (release v1.1)
+waffle = [(float(r["penalty"]), int(r["semantic_correct"]), int(r["final_schema_valid"]), int(r["first_schema_valid"])) for r in s6]
+assert waffle == [(1.0, 171, 220, 173), (1.01, 162, 220, 122), (1.02, 112, 219, 65), (1.05, 14, 211, 0), (1.1, 14, 214, 0), (1.2, 14, 214, 0)], waffle
+for (pen, cor, val, _), k, c in [(waffle[0], "nf4_hybrid_few_shot", "nf4_hybrid"), (waffle[4], "nf4_A10_penalty_1.1", "nf4_A10_penalty_1.1")]:
+    assert (cor, val) == (int(s4[k]["final_semantic_correct"]), int(s3[c]["final_schema_valid"])), pen   # same values as the A0/A10 report tables
 
 # ---------------------------------------------------------------- drawing helpers (y measured from top)
 def start(key, h):
@@ -215,18 +215,21 @@ for lang in ("TR", "EN"):
     axis(X(0), X(220), 372, [(v, str(v)) for v in (0, 55, 110, 165, 220)], X, t("Anlamsal olarak doğru çağrı (220 istek)", "Semantically correct calls (220 requests)"))
     end()
 
-    # F5 — final responses under two repetition penalties
-    start(f"F5_{lang}", 500)
+    # F5 — final responses under six repetition penalties (1.0 = A0, 1.1 = A10, the others are the additional runs)
+    start(f"F5_{lang}", 760)
     title(t("Tekrar cezası ve nihai yanıtlar", "Repetition penalty and final responses"))
     legend([(t("Doğru", "Correct"), "square", PETROL), (t("Şemaya uygun, yanlış", "Schema-valid, incorrect"), "square", PEACH),
             (t("Şema geçersiz", "Schema-invalid"), "square", LAV)], 132)
-    for x, (k, pen, cor, val) in zip([70, 650], waffle):
-        txt(x, 205, f"{k}  ·  " + t("ceza ", "penalty ") + num(pen, 1), 24, "b")
-        txt(x + 480, 205, f"{cor} " + t("doğru", "correct"), 28, "h", PETROL, "r")
+    pnum = lambda x: (f"{x:.2f}".rstrip("0") if x != 1.0 else "1.0").replace(".", t(",", "."))
+    for j, (pen, cor, val, first) in enumerate(waffle):
+        x = [50, 430, 810][j % 3]; y0 = [0, 290][j // 3]
+        txt(x, 205 + y0, t("Ceza ", "Penalty ") + pnum(pen), 24, "b")
+        txt(x + 340, 205 + y0, f"{cor} " + t("doğru", "correct"), 28, "h", PETROL, "r")
         for n in range(220):
             col = PETROL if n < cor else PEACH if n < val else LAV
-            box(x + n % 22 * 21.9, 225 + n // 22 * 21.9, 18, 18, col, 4)
-        txt(x, 478, f"{val - cor} " + t("yanlış", "incorrect") + "  ·  " + f"{220 - val} " + t("geçersiz", "invalid"), 22, "s", MUTED)
+            box(x + n % 22 * 15.45, 225 + y0 + n // 22 * 15.45, 12.6, 12.6, col, 3)
+        txt(x, 410 + y0, f"{val - cor} " + t("yanlış", "incorrect") + "  ·  " + f"{220 - val} " + t("geçersiz", "invalid"), 22, "s", MUTED)
+        txt(x, 440 + y0, t("İlk denemede uygun: ", "Valid on first attempt: ") + str(first), 22, "s", MUTED)
     end()
 
     with pdf.open() as book:
