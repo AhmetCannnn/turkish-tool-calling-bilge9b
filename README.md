@@ -1,6 +1,6 @@
 # Fine-Tuning-Free Tool Calling with Bilge-9B-base: code and results
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25484232.svg)](https://doi.org/10.5281/zenodo.25484232)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25484231.svg)](https://doi.org/10.5281/zenodo.25484231)
 
 This repository contains the code, recorded results and figures for the study of hybrid tool selection,
 quantization (BF16, INT8, NF4) and decoding sensitivity in Turkish tool calling with a frozen
@@ -78,6 +78,6 @@ Code: MIT (`LICENSE`). Datasets, results and figures: CC BY 4.0 (`DATA_LICENSE.m
 ## Citation
 
 If you use this code or data, please cite the accompanying article (citation to be added on publication) and the archived release.
-The DOI below is that of release v1.0; later releases are listed on the same Zenodo record.
+The DOI below represents all versions and resolves to the latest release. Release v1.1: 10.5281/zenodo.25576493; release v1.0: 10.5281/zenodo.25484232.
 
-> Çıtak, A. C. (2026). turkish-tool-calling-bilge9b [Software]. Zenodo. https://doi.org/10.5281/zenodo.25484232
+> Çıtak, A. C. (2026). turkish-tool-calling-bilge9b [Software]. Zenodo. https://doi.org/10.5281/zenodo.25484231
